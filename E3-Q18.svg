@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 780" font-family="sans-serif">
+<rect x="0" y="0" width="660" height="780" fill="white"/>
+<!-- ground -->
+<line x1="20" y1="720" x2="640" y2="720" stroke="#111" stroke-width="3"/>
+<!-- open parking structure, left -->
+<g stroke="#111" stroke-width="2.5" fill="none">
+  <line x1="55" y1="330" x2="55" y2="720"/>
+  <line x1="200" y1="330" x2="200" y2="720"/>
+  <rect x="40" y="322" width="175" height="9" fill="#ddd"/>
+  <rect x="40" y="397" width="175" height="9" fill="#ddd"/>
+  <rect x="40" y="472" width="175" height="9" fill="#ddd"/>
+  <rect x="40" y="547" width="175" height="9" fill="#ddd"/>
+  <rect x="40" y="622" width="175" height="9" fill="#ddd"/>
+  <path d="M45 322 v-18 M75 322 v-18 M105 322 v-18 M135 322 v-18 M165 322 v-18 M195 322 v-18 M45 304 h155"/>
+</g>
+<text x="48" y="752" font-size="15" fill="#111">Open parking structure</text>
+<!-- car at street level -->
+<g stroke="#111" stroke-width="2.5" fill="none">
+  <path d="M62 706 q4 -14 22 -16 l14 -12 q4 -4 12 -4 h26 q8 0 13 5 l12 11 q18 2 21 16 z" fill="white"/>
+  <circle cx="86" cy="708" r="9" fill="white"/>
+  <circle cx="156" cy="708" r="9" fill="white"/>
+  <line x1="95" y1="706" x2="147" y2="706"/>
+</g>
+<!-- building outline -->
+<g stroke="#111" stroke-width="3" fill="none">
+  <path d="M240 720 V150 L410 58 L580 150 V720" fill="white"/>
+</g>
+<!-- roof shading -->
+<g stroke="#111" stroke-width="1.5" fill="none" opacity="0.6">
+  <path d="M262 138 L410 66 M300 128 L420 74 M348 116 L438 84 M520 116 L446 84 M558 138 L462 76"/>
+</g>
+<!-- attic smoke and flames -->
+<g fill="#bbb" stroke="none" opacity="0.85">
+  <ellipse cx="330" cy="140" rx="55" ry="20"/>
+  <ellipse cx="420" cy="118" rx="70" ry="24"/>
+  <ellipse cx="500" cy="142" rx="52" ry="19"/>
+</g>
+<g stroke="#111" stroke-width="2" fill="#eee">
+  <path d="M392 148 q6 -22 14 -30 q2 12 8 16 q6 -8 6 -18 q14 14 12 32 z"/>
+  <path d="M452 150 q4 -16 10 -22 q2 9 6 12 q4 -6 5 -13 q10 10 8 23 z"/>
+</g>
+<text x="492" y="182" font-size="15" fill="#111">Attic</text>
+<!-- floor separators -->
+<g stroke="#111" stroke-width="2">
+  <line x1="240" y1="205" x2="580" y2="205"/>
+  <line x1="240" y1="290" x2="580" y2="290"/>
+  <line x1="240" y1="375" x2="580" y2="375"/>
+  <line x1="240" y1="460" x2="580" y2="460"/>
+  <line x1="240" y1="545" x2="580" y2="545"/>
+  <line x1="240" y1="630" x2="580" y2="630"/>
+</g>
+<!-- stair shaft -->
+<rect x="240" y="205" width="92" height="425" fill="#f4f4f4" stroke="#111" stroke-width="2"/>
+<rect x="240" y="630" width="92" height="90" fill="#f4f4f4" stroke="#111" stroke-width="2"/>
+<g stroke="#111" stroke-width="2" fill="none">
+  <path d="M246 282 l80 -68 M246 367 l80 -68 M246 452 l80 -68 M246 537 l80 -68 M246 622 l80 -68 M246 712 l80 -68"/>
+</g>
+<!-- smoke in stairway -->
+<g fill="#999" stroke="none" opacity="0.8">
+  <ellipse cx="286" cy="238" rx="34" ry="13"/>
+  <ellipse cx="286" cy="322" rx="34" ry="13"/>
+  <ellipse cx="286" cy="407" rx="34" ry="13"/>
+  <ellipse cx="286" cy="492" rx="34" ry="13"/>
+  <ellipse cx="286" cy="577" rx="34" ry="13"/>
+</g>
+<text x="252" y="228" font-size="12" fill="#111">Stairway</text>
+<!-- basement fire at foot of stairs -->
+<g stroke="#111" stroke-width="2" fill="#eee">
+  <path d="M258 714 q4 -26 12 -38 q3 14 10 20 q5 -12 6 -24 q16 18 14 42 z"/>
+  <path d="M292 714 q3 -18 9 -26 q2 10 7 14 q4 -8 4 -16 q11 12 10 28 z"/>
+</g>
+<text x="352" y="700" font-size="15" fill="#111">Basement — fire at foot of stairs</text>
+<!-- living room furniture, one set per floor -->
+<g stroke="#111" stroke-width="2" fill="white">
+  <!-- floor 1 (below attic) -->
+  <rect x="440" y="252" width="105" height="20"/><rect x="440" y="238" width="105" height="16"/>
+  <rect x="356" y="262" width="46" height="10"/>
+  <path d="M368 238 v24 M356 238 h24 l-4 10 h-16 z"/>
+  <!-- floor 2 -->
+  <rect x="440" y="337" width="105" height="20"/><rect x="440" y="323" width="105" height="16"/>
+  <rect x="356" y="347" width="46" height="10"/>
+  <path d="M368 323 v24 M356 323 h24 l-4 10 h-16 z"/>
+  <!-- floor 3 -->
+  <rect x="440" y="422" width="105" height="20"/><rect x="440" y="408" width="105" height="16"/>
+  <rect x="356" y="432" width="46" height="10"/>
+  <path d="M368 408 v24 M356 408 h24 l-4 10 h-16 z"/>
+  <!-- floor 4 -->
+  <rect x="440" y="507" width="105" height="20"/><rect x="440" y="493" width="105" height="16"/>
+  <rect x="356" y="517" width="46" height="10"/>
+  <path d="M368 493 v24 M356 493 h24 l-4 10 h-16 z"/>
+  <!-- floor 5 (first floor) -->
+  <rect x="440" y="592" width="105" height="20"/><rect x="440" y="578" width="105" height="16"/>
+  <rect x="356" y="602" width="46" height="10"/>
+  <path d="M368 578 v24 M356 578 h24 l-4 10 h-16 z"/>
+</g>
+<text x="470" y="470" font-size="15" fill="#111">Living rooms</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 62" font-family="sans-serif">
+  <rect x="0" y="0" width="330" height="62" fill="#ffffff"/>
+  <g font-size="30" fill="#111">
+    <text x="10" y="44">√</text>
+    <text x="38" y="44">289</text>
+    <text x="100" y="44">+ 87 − 26 =</text>
+  </g>
+  <!-- vinculum (bar over the radicand 289) -->
+  <line x1="34" y1="16" x2="98" y2="16" stroke="#111" stroke-width="2"/>
+</svg>

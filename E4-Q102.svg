@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 168" font-family="sans-serif">
+  <rect x="0" y="0" width="600" height="168" fill="#ffffff"/>
+  <!-- cols x=10,300,590 ; header y=10 h=34 ; rows h=28 -->
+  <g stroke="#111" stroke-width="1.5">
+    <rect x="10" y="10" width="580" height="146" fill="none"/>
+    <line x1="300" y1="10" x2="300" y2="156"/>
+    <line x1="10" y1="44" x2="590" y2="44" stroke-width="2.5"/>
+    <line x1="10" y1="72" x2="590" y2="72"/>
+    <line x1="10" y1="100" x2="590" y2="100"/>
+    <line x1="10" y1="128" x2="590" y2="128"/>
+  </g>
+  <g font-size="14.5" font-weight="bold" fill="#111">
+    <text x="18" y="33">Distance from Load to Pivot Point</text>
+    <text x="308" y="33">Force Required to Lift Load</text>
+  </g>
+  <g font-size="14.5" fill="#111">
+    <text x="18" y="63">1 foot</text>
+    <text x="308" y="63">40 pounds</text>
+    <text x="18" y="91">2 feet</text>
+    <text x="308" y="91">100 pounds</text>
+    <text x="18" y="119">3 feet</text>
+    <text x="308" y="119">200 pounds</text>
+    <text x="18" y="147">4 feet</text>
+    <text x="308" y="147">400 pounds</text>
+  </g>
+</svg>

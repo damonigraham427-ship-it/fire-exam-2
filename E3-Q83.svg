@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+<circle cx="160" cy="160" r="135" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<line x1="74.1" y1="227.1" x2="53.6" y2="243.1" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="91.4" y="219.6" font-family="sans-serif" font-size="21" text-anchor="middle" fill="#111">Empty</text>
+<line x1="79.0" y1="87.1" x2="59.7" y2="69.7" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95.3" y="107.8" font-family="sans-serif" font-size="21" text-anchor="middle" fill="#111">¼</text>
+<line x1="160.0" y1="51.0" x2="160.0" y2="25.0" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="160.0" y="79.0" font-family="sans-serif" font-size="21" text-anchor="middle" fill="#111">½</text>
+<line x1="249.3" y1="97.5" x2="270.6" y2="82.6" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="231.3" y="116.1" font-family="sans-serif" font-size="21" text-anchor="middle" fill="#111">¾</text>
+<line x1="245.9" y1="227.1" x2="266.4" y2="243.1" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="228.6" y="219.6" font-family="sans-serif" font-size="21" text-anchor="middle" fill="#111">Full</text>
+<line x1="160" y1="160" x2="211.6" y2="86.3" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+<circle cx="160" cy="160" r="10" fill="#111"/>
+<text x="160" y="238" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#111">Air</text>
+<text x="160" y="264" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#111">gauge</text>
+</svg>
