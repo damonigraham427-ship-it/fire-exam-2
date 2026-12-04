@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fire exam #2 — Pamphlets</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.pm-wrap { max-width: 760px; margin: 0 auto; padding: 12px; }
+.pm-exams { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.pm-exam-btn { padding: 8px 12px; border: 1px solid #8884; border-radius: 10px; background: none; color: inherit; cursor: pointer; font-size: 15px; }
+.pm-exam-btn.on { border-color: #7c5cff; color: #7c5cff; font-weight: 700; }
+.pm-bar { display: flex; align-items: center; gap: 10px; margin: 12px 0; }
+.pm-bar button { padding: 6px 14px; border: 1px solid #8884; border-radius: 8px; background: none; color: inherit; cursor: pointer; font-size: 15px; }
+.pm-bar button:disabled { opacity: .35; cursor: default; }
+.pm-bar .pm-label { flex: 1; text-align: center; font-weight: 700; }
+.pm-page { position: relative; border: 1px solid #8884; border-radius: 12px; padding: 18px 16px 14px; }
+.pm-page.crossed .pm-body { opacity: .38; text-decoration: line-through; }
+.pm-x { position: absolute; top: 8px; right: 10px; width: 34px; height: 34px; border-radius: 50%; border: 1px solid #8886; background: none; color: inherit; font-size: 18px; cursor: pointer; line-height: 1; }
+.pm-page.crossed .pm-x { background: #c0392b; border-color: #c0392b; color: #fff; }
+.pm-qn { font-weight: 700; margin: 0 26px 8px 0; }
+.pm-dir { font-size: 13.5px; opacity: .75; margin: 0 0 10px; }
+.pm-stem { margin: 0 0 12px; white-space: pre-wrap; }
+.pm-fig { margin: 8px 0 12px; text-align: center; }
+.pm-fig img { max-width: 100%; height: auto; background: #fff; border-radius: 6px; }
+.pm-choices { list-style: none; margin: 0; padding: 0; }
+.pm-choices li { margin: 6px 0; }
+.pm-table { border-collapse: collapse; margin: 8px 0 12px; }
+.pm-table td, .pm-table th { border: 1px solid #8886; padding: 4px 10px; }
+.pm-read { white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div class="pm-wrap">
+<p><a href="https://damonigraham427-ship-it.github.io/exams/exams.html">&larr; Exams</a> &nbsp;·&nbsp; <a href="topics.html">fire exam #2 book</a></p>
+<h1>fire exam #2 — Pamphlets</h1>
+<p class="check-note">The four practice exams from <i>Firefighter Exam For Dummies</i>, one pamphlet per exam. Reading Comprehension (Part 1 of Exams 1–2) is not included. No answering here — tap the X on a page to cross it out; tap again to restore. Crossed pages save and sync.</p>
+<div class="pm-exams" id="pm-exams"></div>
+<div class="pm-bar"><button id="pm-sec-prev">&larr;</button><span class="pm-label" id="pm-sec-label"></span><button id="pm-sec-next">&rarr;</button></div>
+<div class="pm-page" id="pm-page"></div>
+<div class="pm-bar"><button id="pm-prev">&larr; Page</button><span class="pm-label" id="pm-count"></span><button id="pm-next">Page &rarr;</button></div>
+</div>
+<script src="sync.js?v=1"></script>
+<script src="pamphlet.js?v=1"></script>
+</body>
+</html>

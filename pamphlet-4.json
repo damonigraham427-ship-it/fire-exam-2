@@ -1,0 +1,1502 @@
+{
+ "exam": 4,
+ "title": "Practice Exam 4",
+ "sections": [
+  {
+   "name": "Practice Exam 4 — all questions",
+   "pages": [
+    {
+     "id": "E4-Q1",
+     "kind": "q",
+     "n": 1,
+     "stem": "How much time elapsed between the time that Engine 8 arrived at the scene and the time that the passenger of the midsize car was loaded into the ambulance?",
+     "choices": [
+      "19 minutes",
+      "20 minutes",
+      "21 minutes",
+      "22 minutes",
+      "23 minutes"
+     ],
+     "directions": "Questions 1–3 are based on the following passage.",
+     "passage": "Engine 8 is dispatched at 8:46 p.m. to the scene of a car accident on Grove. Firefighters arrive at the scene at 8:59 p.m. and find that a Jeep swerved to miss a deer and hit a midsize car head on. A passenger in the midsize car, a male in his twenties, is trapped in the car. Firefighters Sanchez and O’Rourke extricate the passenger from the vehicle. Firefighter Kane checks on the driver of the midsize car, a female in her twenties. She is sitting on the curb and appears dazed but uninjured. Firefighter Harris checks on the driver of the Jeep, a female in her forties. The police arrive at the accident scene at 9:08 p.m., and an ambulance arrives at 9:12 p.m. Firefighters Sanchez and O’Rourke remove the passenger side door from the midsize car and successfully free the passenger by 9:20 p.m. The passenger in the midsize car is loaded into the ambulance at 9:21 p.m. and arrives at St. Johns Hospital at 9:32 p.m. He is admitted. Neither the driver of the midsize car nor the driver of the Jeep suffered any injuries."
+    },
+    {
+     "id": "E4-Q2",
+     "kind": "q",
+     "n": 2,
+     "stem": "Who checked on the driver of the Jeep?",
+     "choices": [
+      "Firefighter Harris",
+      "Firefighter Kane",
+      "Firefighter O’Rourke",
+      "Firefighter St. Johns",
+      "Firefighter Sanchez"
+     ],
+     "passage": "Engine 8 is dispatched at 8:46 p.m. to the scene of a car accident on Grove. Firefighters arrive at the scene at 8:59 p.m. and find that a Jeep swerved to miss a deer and hit a midsize car head on. A passenger in the midsize car, a male in his twenties, is trapped in the car. Firefighters Sanchez and O’Rourke extricate the passenger from the vehicle. Firefighter Kane checks on the driver of the midsize car, a female in her twenties. She is sitting on the curb and appears dazed but uninjured. Firefighter Harris checks on the driver of the Jeep, a female in her forties. The police arrive at the accident scene at 9:08 p.m., and an ambulance arrives at 9:12 p.m. Firefighters Sanchez and O’Rourke remove the passenger side door from the midsize car and successfully free the passenger by 9:20 p.m. The passenger in the midsize car is loaded into the ambulance at 9:21 p.m. and arrives at St. Johns Hospital at 9:32 p.m. He is admitted. Neither the driver of the midsize car nor the driver of the Jeep suffered any injuries."
+    },
+    {
+     "id": "E4-Q3",
+     "kind": "q",
+     "n": 3,
+     "stem": "At what time did the ambulance arrive at the scene?",
+     "choices": [
+      "8:59 p.m.",
+      "9:08 p.m.",
+      "9:12 p.m.",
+      "9:20 p.m.",
+      "9:21 p.m."
+     ],
+     "passage": "Engine 8 is dispatched at 8:46 p.m. to the scene of a car accident on Grove. Firefighters arrive at the scene at 8:59 p.m. and find that a Jeep swerved to miss a deer and hit a midsize car head on. A passenger in the midsize car, a male in his twenties, is trapped in the car. Firefighters Sanchez and O’Rourke extricate the passenger from the vehicle. Firefighter Kane checks on the driver of the midsize car, a female in her twenties. She is sitting on the curb and appears dazed but uninjured. Firefighter Harris checks on the driver of the Jeep, a female in her forties. The police arrive at the accident scene at 9:08 p.m., and an ambulance arrives at 9:12 p.m. Firefighters Sanchez and O’Rourke remove the passenger side door from the midsize car and successfully free the passenger by 9:20 p.m. The passenger in the midsize car is loaded into the ambulance at 9:21 p.m. and arrives at St. Johns Hospital at 9:32 p.m. He is admitted. Neither the driver of the midsize car nor the driver of the Jeep suffered any injuries."
+    },
+    {
+     "id": "E4-Q4",
+     "kind": "q",
+     "n": 4,
+     "stem": "How did the fire most likely start?",
+     "choices": [
+      "A group of campers intentionally started the fire.",
+      "A group of campers failed to properly extinguish their campfire.",
+      "A group of store owners did not change filters in heating units.",
+      "A motorist in an SUV accidentally started the fire.",
+      "There is no apparent cause for the fire."
+     ],
+     "directions": "Question 4 is based on the following passage.",
+     "passage": "Firefighters were called to the scene of a brush fire on East Mountain this morning. The fire had spread to only a few acres when crews with the Department of Conservation began dropping water onto the flames from helicopters. However, despite their efforts, by noon the fire had spread to nearly 100 acres, and firefighters are still working to contain it. Businesses in the area, including a mall with more than 50 stores, were concerned that the heavy smoke might damage merchandise and drive away customers. The fire marshal suggested that the stores change filters in air conditioning and heating units to prevent problems indoors. The cause of the fire is under investigation. Firefighter Martin spoke to a motorist traveling in an SUV near East Mountain around the time the fire started. The motorist reported seeing smoke from a campfire before the flames erupted."
+    },
+    {
+     "id": "E4-Q5",
+     "kind": "q",
+     "n": 5,
+     "stem": "Which is an accurate description of the driver of the Volkswagen?",
+     "choices": [
+      "a man in his early fifties",
+      "a young man in his late teens",
+      "a woman in her late twenties",
+      "a woman in her late thirties",
+      "a woman in her early forties"
+     ],
+     "directions": "Use the information in the following passage to answer questions 5–9.",
+     "passage": "The driver of a blue pickup truck is weaving in and out of his lane on an interstate. He tailgates the car in front of him and then dangerously passes the car. He then collides with a car in the right lane, a black Volkswagen. Several drivers who witness the accident pull over to assist those involved in the accident. A young man in his late teens uses his cell phone to call 911. Firefighters arrive at the scene and assess the situation. They find the driver of the pickup truck, a man in his early fifties, unconscious and bleeding. He smells like alcohol. The driver of the Volkswagen, a woman in her late thirties, is conscious but is bleeding and complaining of head pain. The driver-side window is smashed, and she is covered in small pieces of glass. A passenger in the car, a woman in her late twenties, appears uninjured and has exited the vehicle. The firefighters determine that the driver of the Volkswagen must be extricated so that her injuries can be assessed and treated. They cautiously remove the driver and discover that she has several deep cuts on her face and head. Shortly after firefighters assess the driver of the Volkswagen, the driver of the pickup truck regains consciousness and is able to communicate how he feels. He staggers when he walks, and his speech is slurred. He appears to have broken his right arm. Firefighters monitor his condition until an ambulance arrives. Both drivers are transported to the hospital. The driver of the pickup truck is treated and released. The driver of the Volkswagen is treated and admitted for observation."
+    },
+    {
+     "id": "E4-Q6",
+     "kind": "q",
+     "n": 6,
+     "stem": "What is the MOST likely reason that the driver of the pickup truck collided with the Volkswagen?",
+     "choices": [
+      "He was on his cell phone.",
+      "He fell asleep.",
+      "He was speeding.",
+      "He hit the median.",
+      "He was drunk."
+     ],
+     "passage": "The driver of a blue pickup truck is weaving in and out of his lane on an interstate. He tailgates the car in front of him and then dangerously passes the car. He then collides with a car in the right lane, a black Volkswagen. Several drivers who witness the accident pull over to assist those involved in the accident. A young man in his late teens uses his cell phone to call 911. Firefighters arrive at the scene and assess the situation. They find the driver of the pickup truck, a man in his early fifties, unconscious and bleeding. He smells like alcohol. The driver of the Volkswagen, a woman in her late thirties, is conscious but is bleeding and complaining of head pain. The driver-side window is smashed, and she is covered in small pieces of glass. A passenger in the car, a woman in her late twenties, appears uninjured and has exited the vehicle. The firefighters determine that the driver of the Volkswagen must be extricated so that her injuries can be assessed and treated. They cautiously remove the driver and discover that she has several deep cuts on her face and head. Shortly after firefighters assess the driver of the Volkswagen, the driver of the pickup truck regains consciousness and is able to communicate how he feels. He staggers when he walks, and his speech is slurred. He appears to have broken his right arm. Firefighters monitor his condition until an ambulance arrives. Both drivers are transported to the hospital. The driver of the pickup truck is treated and released. The driver of the Volkswagen is treated and admitted for observation."
+    },
+    {
+     "id": "E4-Q7",
+     "kind": "q",
+     "n": 7,
+     "stem": "What injury did the driver of the pickup truck suffer?",
+     "choices": [
+      "several deep cuts on his head.",
+      "several deep cuts on his face",
+      "a broken left arm",
+      "a broken right arm",
+      "an abdominal injury"
+     ],
+     "passage": "The driver of a blue pickup truck is weaving in and out of his lane on an interstate. He tailgates the car in front of him and then dangerously passes the car. He then collides with a car in the right lane, a black Volkswagen. Several drivers who witness the accident pull over to assist those involved in the accident. A young man in his late teens uses his cell phone to call 911. Firefighters arrive at the scene and assess the situation. They find the driver of the pickup truck, a man in his early fifties, unconscious and bleeding. He smells like alcohol. The driver of the Volkswagen, a woman in her late thirties, is conscious but is bleeding and complaining of head pain. The driver-side window is smashed, and she is covered in small pieces of glass. A passenger in the car, a woman in her late twenties, appears uninjured and has exited the vehicle. The firefighters determine that the driver of the Volkswagen must be extricated so that her injuries can be assessed and treated. They cautiously remove the driver and discover that she has several deep cuts on her face and head. Shortly after firefighters assess the driver of the Volkswagen, the driver of the pickup truck regains consciousness and is able to communicate how he feels. He staggers when he walks, and his speech is slurred. He appears to have broken his right arm. Firefighters monitor his condition until an ambulance arrives. Both drivers are transported to the hospital. The driver of the pickup truck is treated and released. The driver of the Volkswagen is treated and admitted for observation."
+    },
+    {
+     "id": "E4-Q8",
+     "kind": "q",
+     "n": 8,
+     "stem": "What is MOST likely to have caused the Volkswagen driver’s injuries?",
+     "choices": [
+      "the steering wheel",
+      "the driver’s side window",
+      "the airbag",
+      "the driver’s side door",
+      "the dashboard"
+     ],
+     "passage": "The driver of a blue pickup truck is weaving in and out of his lane on an interstate. He tailgates the car in front of him and then dangerously passes the car. He then collides with a car in the right lane, a black Volkswagen. Several drivers who witness the accident pull over to assist those involved in the accident. A young man in his late teens uses his cell phone to call 911. Firefighters arrive at the scene and assess the situation. They find the driver of the pickup truck, a man in his early fifties, unconscious and bleeding. He smells like alcohol. The driver of the Volkswagen, a woman in her late thirties, is conscious but is bleeding and complaining of head pain. The driver-side window is smashed, and she is covered in small pieces of glass. A passenger in the car, a woman in her late twenties, appears uninjured and has exited the vehicle. The firefighters determine that the driver of the Volkswagen must be extricated so that her injuries can be assessed and treated. They cautiously remove the driver and discover that she has several deep cuts on her face and head. Shortly after firefighters assess the driver of the Volkswagen, the driver of the pickup truck regains consciousness and is able to communicate how he feels. He staggers when he walks, and his speech is slurred. He appears to have broken his right arm. Firefighters monitor his condition until an ambulance arrives. Both drivers are transported to the hospital. The driver of the pickup truck is treated and released. The driver of the Volkswagen is treated and admitted for observation."
+    },
+    {
+     "id": "E4-Q9",
+     "kind": "q",
+     "n": 9,
+     "stem": "What is an appropriate title for this passage?",
+     "choices": [
+      "“The Dangers of Passing”",
+      "“The Dangers of Speeding”",
+      "“Assessing Accident Victims’ Injuries”",
+      "“The Dangers of Driving Drunk”",
+      "“Witnesses Can Save Lives”"
+     ],
+     "passage": "The driver of a blue pickup truck is weaving in and out of his lane on an interstate. He tailgates the car in front of him and then dangerously passes the car. He then collides with a car in the right lane, a black Volkswagen. Several drivers who witness the accident pull over to assist those involved in the accident. A young man in his late teens uses his cell phone to call 911. Firefighters arrive at the scene and assess the situation. They find the driver of the pickup truck, a man in his early fifties, unconscious and bleeding. He smells like alcohol. The driver of the Volkswagen, a woman in her late thirties, is conscious but is bleeding and complaining of head pain. The driver-side window is smashed, and she is covered in small pieces of glass. A passenger in the car, a woman in her late twenties, appears uninjured and has exited the vehicle. The firefighters determine that the driver of the Volkswagen must be extricated so that her injuries can be assessed and treated. They cautiously remove the driver and discover that she has several deep cuts on her face and head. Shortly after firefighters assess the driver of the Volkswagen, the driver of the pickup truck regains consciousness and is able to communicate how he feels. He staggers when he walks, and his speech is slurred. He appears to have broken his right arm. Firefighters monitor his condition until an ambulance arrives. Both drivers are transported to the hospital. The driver of the pickup truck is treated and released. The driver of the Volkswagen is treated and admitted for observation."
+    },
+    {
+     "id": "E4-Q10",
+     "kind": "q",
+     "n": 10,
+     "stem": "Firefighters are called to a fire in a house. The fire began in the kitchen, where the homeowner was cooking. When the food on the stove caught fire, the homeowner tried to put out the fire with water, which made the fire spread. Which type of fire extinguisher should the homeowner have used?",
+     "choices": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D",
+      "Class K"
+     ],
+     "directions": "Use the information in the following passage to answer questions 10–12.",
+     "passage": "Portable fire extinguishers are classified into five categories based on their intended use. The following is a description of each category. ✓ Class A: Class A fire extinguishers are used on fires involving common combustibles such as paper, wood, cardboard, and cloth. These fire extinguishers have a numerical rating of 1-A, 2-A, 3-A, 4-A, 6-A, 10-A, 20-A, 30-A, and 40-A. The higher the number, the more square feet of fire the extinguisher can extinguish. ✓ Class B: This type of fire extinguisher is used to fight flammable or combustible liquids, greases, and gases, including gasoline, kerosene, and oil. Class B fire extinguishers have a numerical rating, which can be 1-B, 2-B, 5-B, 10-B, 20-B, 30-B, 40-B, or any number up to 640-B. The higher the number, the more square feet of fire the extinguisher can extinguish. ✓ Class C: Class C fire extinguishers are used to fight fire involving electrical equipment, such as appliances and computers. They should be used to fight electrical fires involving wires, outlets, and circuit breakers. Water can’t be used to fight such fires because of the risk of shock. Class C fire extinguishers don’t have a numerical rating. ✓ Class D: These fire extinguishers are used to fight metal fires. The agent inside the extinguisher depends on the metal for which it was designed. Before using a Class D fire extinguisher, check the faceplate to see which type of metal the extinguisher should be used for. Class D fire extinguishers are commonly kept in chemical laboratories and are used to fight fires involving metals such as magnesium, sodium, titanium, and potassium. These fire extinguishers do not have a numerical rating. ✓ Class K: Class K extinguishers are used to fight fires involving cooking oil. These extinguishers are designed for use on products found in kitchens, such as peanut oil and canola oil. Although a Class B extinguisher can be used, a Class K extinguisher is more effective for these types of fires."
+    },
+    {
+     "id": "E4-Q11",
+     "kind": "q",
+     "n": 11,
+     "stem": "Firefighters are called to a fire in a large warehouse filled with crates of paper. Which fire extinguisher rating would be best to fight this fire?",
+     "choices": [
+      "2-A",
+      "10-A",
+      "40-A",
+      "40-B",
+      "640-B"
+     ],
+     "passage": "Portable fire extinguishers are classified into five categories based on their intended use. The following is a description of each category. ✓ Class A: Class A fire extinguishers are used on fires involving common combustibles such as paper, wood, cardboard, and cloth. These fire extinguishers have a numerical rating of 1-A, 2-A, 3-A, 4-A, 6-A, 10-A, 20-A, 30-A, and 40-A. The higher the number, the more square feet of fire the extinguisher can extinguish. ✓ Class B: This type of fire extinguisher is used to fight flammable or combustible liquids, greases, and gases, including gasoline, kerosene, and oil. Class B fire extinguishers have a numerical rating, which can be 1-B, 2-B, 5-B, 10-B, 20-B, 30-B, 40-B, or any number up to 640-B. The higher the number, the more square feet of fire the extinguisher can extinguish. ✓ Class C: Class C fire extinguishers are used to fight fire involving electrical equipment, such as appliances and computers. They should be used to fight electrical fires involving wires, outlets, and circuit breakers. Water can’t be used to fight such fires because of the risk of shock. Class C fire extinguishers don’t have a numerical rating. ✓ Class D: These fire extinguishers are used to fight metal fires. The agent inside the extinguisher depends on the metal for which it was designed. Before using a Class D fire extinguisher, check the faceplate to see which type of metal the extinguisher should be used for. Class D fire extinguishers are commonly kept in chemical laboratories and are used to fight fires involving metals such as magnesium, sodium, titanium, and potassium. These fire extinguishers do not have a numerical rating. ✓ Class K: Class K extinguishers are used to fight fires involving cooking oil. These extinguishers are designed for use on products found in kitchens, such as peanut oil and canola oil. Although a Class B extinguisher can be used, a Class K extinguisher is more effective for these types of fires."
+    },
+    {
+     "id": "E4-Q12",
+     "kind": "q",
+     "n": 12,
+     "stem": "Firefighters are called to a fire in a chemical laboratory involving magnesium. Firefighter Ross grabs a Class D fire extinguisher. What should he do before using it?",
+     "choices": [
+      "read the faceplate",
+      "check the numerical rating",
+      "make sure it is the right size",
+      "see whether it contains water",
+      "find the square footage"
+     ],
+     "passage": "Portable fire extinguishers are classified into five categories based on their intended use. The following is a description of each category. ✓ Class A: Class A fire extinguishers are used on fires involving common combustibles such as paper, wood, cardboard, and cloth. These fire extinguishers have a numerical rating of 1-A, 2-A, 3-A, 4-A, 6-A, 10-A, 20-A, 30-A, and 40-A. The higher the number, the more square feet of fire the extinguisher can extinguish. ✓ Class B: This type of fire extinguisher is used to fight flammable or combustible liquids, greases, and gases, including gasoline, kerosene, and oil. Class B fire extinguishers have a numerical rating, which can be 1-B, 2-B, 5-B, 10-B, 20-B, 30-B, 40-B, or any number up to 640-B. The higher the number, the more square feet of fire the extinguisher can extinguish. ✓ Class C: Class C fire extinguishers are used to fight fire involving electrical equipment, such as appliances and computers. They should be used to fight electrical fires involving wires, outlets, and circuit breakers. Water can’t be used to fight such fires because of the risk of shock. Class C fire extinguishers don’t have a numerical rating. ✓ Class D: These fire extinguishers are used to fight metal fires. The agent inside the extinguisher depends on the metal for which it was designed. Before using a Class D fire extinguisher, check the faceplate to see which type of metal the extinguisher should be used for. Class D fire extinguishers are commonly kept in chemical laboratories and are used to fight fires involving metals such as magnesium, sodium, titanium, and potassium. These fire extinguishers do not have a numerical rating. ✓ Class K: Class K extinguishers are used to fight fires involving cooking oil. These extinguishers are designed for use on products found in kitchens, such as peanut oil and canola oil. Although a Class B extinguisher can be used, a Class K extinguisher is more effective for these types of fires."
+    },
+    {
+     "id": "E4-Q13",
+     "kind": "q",
+     "n": 13,
+     "stem": "Firefighters respond to a fire near a silo on a farm. There is a strong odor. They find a man who says his throat is burning. What toxic atmosphere might he have been exposed to?",
+     "choices": [
+      "carbon monoxide",
+      "hydrogen chloride",
+      "hydrogen cyanide",
+      "nitrogen dioxide",
+      "none of the above"
+     ],
+     "directions": "Use the following table to answer questions 13 and 14.",
+     "passage": "Toxic Atmospheres Associated with Fire Toxic Atmosphere Traits Cause Effect Carbon monoxide Colorless; odorless Incomplete combustion Cause of most firerelated deaths Hydrogen chloride Slightly yellow; strong odor Burning plastics Irritated eyes and respiratory tract Hydrogen cyanide Colorless; bitter odor Burning of rubber, foam, and paper Difficulty breathing Nitrogen dioxide Reddish-brown; strong odor Burning of grains Irritated nose and throat"
+    },
+    {
+     "id": "E4-Q14",
+     "kind": "q",
+     "n": 14,
+     "stem": "Firefighters respond to a fire at a carpet factory. Several employees are finding it difficult to breathe. What toxic atmosphere might they have been exposed to?",
+     "choices": [
+      "carbon monoxide",
+      "hydrogen chloride",
+      "hydrogen cyanide",
+      "nitrogen dioxide",
+      "none of the above"
+     ],
+     "passage": "Toxic Atmospheres Associated with Fire Toxic Atmosphere Traits Cause Effect Carbon monoxide Colorless; odorless Incomplete combustion Cause of most firerelated deaths Hydrogen chloride Slightly yellow; strong odor Burning plastics Irritated eyes and respiratory tract Hydrogen cyanide Colorless; bitter odor Burning of rubber, foam, and paper Difficulty breathing Nitrogen dioxide Reddish-brown; strong odor Burning of grains Irritated nose and throat"
+    },
+    {
+     "id": "E4-Q15",
+     "kind": "q",
+     "n": 15,
+     "stem": "According to the two-firefighter method, the first firefighter places one hand on the _________ and the other hand on the hose. The second firefighter stands about _________ feet behind the first firefighter.",
+     "choices": [
+      "nozzle; 2",
+      "nozzle; 3",
+      "knee; 3",
+      "line; 2",
+      "line; 3"
+     ],
+     "directions": "Use the information in the following passage to answer questions 15–19.",
+     "passage": "Firefighters must know how to operate and control a hose line to fight fires effectively. When firefighters use a large-size attack line, they have several methods to choose from in terms of operation. Although it is strongly recommended that two or three firefighters work together to control a large-size attack line, sometimes this is not an option and a single firefighter must accomplish the task. When this is the case, the firefighter should follow the one-firefighter method of operation. The firefighter secures slack from the line and uses the slack to create a circle with the nozzle at one end and the line extending to the truck at the other end. The firefighter then sits on the part where the nozzle crosses the line extending to the truck. The firefighter has control of the line this way but only limited control of the nozzle. The two-firefighter method is a better way to maintain control of the nozzle. When using this method, one firefighter holds the nozzle in one hand and holds the hose behind the nozzle in the other hand. This firefighter may rest the hose line against the waist and across the hip. The second firefighter gets into position about 3 feet behind the first. This firefighter places one knee on the line and both hands on the hose line. The three-firefighter method is the best method to use when operating a large-size attack line. When using this method, the first firefighter holds the nozzle in the position described in the two-firefighter method. The second firefighter, called the backup firefighter, stands behind the first and holds the hose in both hands. The third firefighter kneels on the hose and holds it in both hands. Some departments prefer all three firefighters to use hose straps and remain standing, an option that offers better mobility."
+    },
+    {
+     "id": "E4-Q16",
+     "kind": "q",
+     "n": 16,
+     "stem": "What is the best title for this passage?",
+     "choices": [
+      "“Methods for Using a Large-Size Attack Line”",
+      "“Why the Three-Person Firefighter Method Is Best”",
+      "“How to Hold the Nozzle”",
+      "“Firefighting Techniques”",
+      "“Gaining Control of the Attack Line”"
+     ],
+     "passage": "Firefighters must know how to operate and control a hose line to fight fires effectively. When firefighters use a large-size attack line, they have several methods to choose from in terms of operation. Although it is strongly recommended that two or three firefighters work together to control a large-size attack line, sometimes this is not an option and a single firefighter must accomplish the task. When this is the case, the firefighter should follow the one-firefighter method of operation. The firefighter secures slack from the line and uses the slack to create a circle with the nozzle at one end and the line extending to the truck at the other end. The firefighter then sits on the part where the nozzle crosses the line extending to the truck. The firefighter has control of the line this way but only limited control of the nozzle. The two-firefighter method is a better way to maintain control of the nozzle. When using this method, one firefighter holds the nozzle in one hand and holds the hose behind the nozzle in the other hand. This firefighter may rest the hose line against the waist and across the hip. The second firefighter gets into position about 3 feet behind the first. This firefighter places one knee on the line and both hands on the hose line. The three-firefighter method is the best method to use when operating a large-size attack line. When using this method, the first firefighter holds the nozzle in the position described in the two-firefighter method. The second firefighter, called the backup firefighter, stands behind the first and holds the hose in both hands. The third firefighter kneels on the hose and holds it in both hands. Some departments prefer all three firefighters to use hose straps and remain standing, an option that offers better mobility."
+    },
+    {
+     "id": "E4-Q17",
+     "kind": "q",
+     "n": 17,
+     "stem": "Which of the following was NOT a method described for using a fire hose?",
+     "choices": [
+      "the one-firefighter method",
+      "the two-firefighter method",
+      "the three-firefighter method without hose straps",
+      "the three-firefighter method with hose straps",
+      "the four-firefighter method"
+     ],
+     "passage": "Firefighters must know how to operate and control a hose line to fight fires effectively. When firefighters use a large-size attack line, they have several methods to choose from in terms of operation. Although it is strongly recommended that two or three firefighters work together to control a large-size attack line, sometimes this is not an option and a single firefighter must accomplish the task. When this is the case, the firefighter should follow the one-firefighter method of operation. The firefighter secures slack from the line and uses the slack to create a circle with the nozzle at one end and the line extending to the truck at the other end. The firefighter then sits on the part where the nozzle crosses the line extending to the truck. The firefighter has control of the line this way but only limited control of the nozzle. The two-firefighter method is a better way to maintain control of the nozzle. When using this method, one firefighter holds the nozzle in one hand and holds the hose behind the nozzle in the other hand. This firefighter may rest the hose line against the waist and across the hip. The second firefighter gets into position about 3 feet behind the first. This firefighter places one knee on the line and both hands on the hose line. The three-firefighter method is the best method to use when operating a large-size attack line. When using this method, the first firefighter holds the nozzle in the position described in the two-firefighter method. The second firefighter, called the backup firefighter, stands behind the first and holds the hose in both hands. The third firefighter kneels on the hose and holds it in both hands. Some departments prefer all three firefighters to use hose straps and remain standing, an option that offers better mobility."
+    },
+    {
+     "id": "E4-Q18",
+     "kind": "q",
+     "n": 18,
+     "stem": "Which firefighter would most likely kneel on the hose line?",
+     "choices": [
+      "a firefighter using the one-firefighter method",
+      "the first firefighter in the two-firefighter method",
+      "the second firefighter in the twofirefighter method",
+      "the first firefighter in the threefirefighter method",
+      "the second firefighter in the threefirefighter method"
+     ],
+     "passage": "Firefighters must know how to operate and control a hose line to fight fires effectively. When firefighters use a large-size attack line, they have several methods to choose from in terms of operation. Although it is strongly recommended that two or three firefighters work together to control a large-size attack line, sometimes this is not an option and a single firefighter must accomplish the task. When this is the case, the firefighter should follow the one-firefighter method of operation. The firefighter secures slack from the line and uses the slack to create a circle with the nozzle at one end and the line extending to the truck at the other end. The firefighter then sits on the part where the nozzle crosses the line extending to the truck. The firefighter has control of the line this way but only limited control of the nozzle. The two-firefighter method is a better way to maintain control of the nozzle. When using this method, one firefighter holds the nozzle in one hand and holds the hose behind the nozzle in the other hand. This firefighter may rest the hose line against the waist and across the hip. The second firefighter gets into position about 3 feet behind the first. This firefighter places one knee on the line and both hands on the hose line. The three-firefighter method is the best method to use when operating a large-size attack line. When using this method, the first firefighter holds the nozzle in the position described in the two-firefighter method. The second firefighter, called the backup firefighter, stands behind the first and holds the hose in both hands. The third firefighter kneels on the hose and holds it in both hands. Some departments prefer all three firefighters to use hose straps and remain standing, an option that offers better mobility."
+    },
+    {
+     "id": "E4-Q19",
+     "kind": "q",
+     "n": 19,
+     "stem": "Which method should a firefighter use if he needs to have good control of the hose and needs to move from place to place?",
+     "choices": [
+      "the one-firefighter method",
+      "the two-firefighter method",
+      "the two-firefighter method with hose straps",
+      "the three-firefighter method without hose straps",
+      "the three-firefighter method with hose straps"
+     ],
+     "passage": "Firefighters must know how to operate and control a hose line to fight fires effectively. When firefighters use a large-size attack line, they have several methods to choose from in terms of operation. Although it is strongly recommended that two or three firefighters work together to control a large-size attack line, sometimes this is not an option and a single firefighter must accomplish the task. When this is the case, the firefighter should follow the one-firefighter method of operation. The firefighter secures slack from the line and uses the slack to create a circle with the nozzle at one end and the line extending to the truck at the other end. The firefighter then sits on the part where the nozzle crosses the line extending to the truck. The firefighter has control of the line this way but only limited control of the nozzle. The two-firefighter method is a better way to maintain control of the nozzle. When using this method, one firefighter holds the nozzle in one hand and holds the hose behind the nozzle in the other hand. This firefighter may rest the hose line against the waist and across the hip. The second firefighter gets into position about 3 feet behind the first. This firefighter places one knee on the line and both hands on the hose line. The three-firefighter method is the best method to use when operating a large-size attack line. When using this method, the first firefighter holds the nozzle in the position described in the two-firefighter method. The second firefighter, called the backup firefighter, stands behind the first and holds the hose in both hands. The third firefighter kneels on the hose and holds it in both hands. Some departments prefer all three firefighters to use hose straps and remain standing, an option that offers better mobility."
+    },
+    {
+     "id": "E4-Q20",
+     "kind": "q",
+     "n": 20,
+     "stem": "Who reported the fire?",
+     "choices": [
+      "a teacher in the parking lot",
+      "a secretary of the school",
+      "the principal of the school",
+      "a student in the parking lot",
+      "a secretary in the parking lot"
+     ],
+     "directions": "Use the information in the following passage to answer questions 20–23.",
+     "passage": "Engine Company 10 was dispatched to a fire at 9:25 a.m. at an elementary school. A teacher in the parking lot called 911 and reported that he saw smoke pouring from some windows. The elementary school is located on Spring Street. Because class isn’t in session yet, no children were in the building at the time. Engine Company 10 arrived at the scene about 9:38 a.m. Firefighters saw the smoke and determined that it was coming from the windows of the teachers’ lounge. The teachers and secretaries in the lounge had already evacuated the building. The firefighters proceeded into the building to look for the source of the smoke. They found a small fire inside a microwave in the teachers’ lounge. The firefighters were able to quickly put out the fire in the microwave using a handheld fire extinguisher in the lounge. The fire was out by 9:45 a.m. Firefighter Rollins spoke to the teachers and secretaries who were in the lounge when the fire started. One of the teachers explained that she tried to heat food in an aluminum container. Before she knew it, flames were shooting from the microwave. She was unable to get close enough to the microwave to pull out the plug. Engine Company 10 left the elementary school and returned to the station at 11:03 p.m."
+    },
+    {
+     "id": "E4-Q21",
+     "kind": "q",
+     "n": 21,
+     "stem": "What did the firefighters do BEFORE they entered the building?",
+     "choices": [
+      "put out the fire in the microwave",
+      "determined the location of the fire",
+      "talked to the teachers who were in the lounge",
+      "extinguished the flames",
+      "looked for the microwave"
+     ],
+     "passage": "Engine Company 10 was dispatched to a fire at 9:25 a.m. at an elementary school. A teacher in the parking lot called 911 and reported that he saw smoke pouring from some windows. The elementary school is located on Spring Street. Because class isn’t in session yet, no children were in the building at the time. Engine Company 10 arrived at the scene about 9:38 a.m. Firefighters saw the smoke and determined that it was coming from the windows of the teachers’ lounge. The teachers and secretaries in the lounge had already evacuated the building. The firefighters proceeded into the building to look for the source of the smoke. They found a small fire inside a microwave in the teachers’ lounge. The firefighters were able to quickly put out the fire in the microwave using a handheld fire extinguisher in the lounge. The fire was out by 9:45 a.m. Firefighter Rollins spoke to the teachers and secretaries who were in the lounge when the fire started. One of the teachers explained that she tried to heat food in an aluminum container. Before she knew it, flames were shooting from the microwave. She was unable to get close enough to the microwave to pull out the plug. Engine Company 10 left the elementary school and returned to the station at 11:03 p.m."
+    },
+    {
+     "id": "E4-Q22",
+     "kind": "q",
+     "n": 22,
+     "stem": "What time did the firefighters extinguish the fire?",
+     "choices": [
+      "9:25 a.m.",
+      "9:38 a.m.",
+      "9:45 a.m.",
+      "10:02 a.m.",
+      "11:03 p.m."
+     ],
+     "passage": "Engine Company 10 was dispatched to a fire at 9:25 a.m. at an elementary school. A teacher in the parking lot called 911 and reported that he saw smoke pouring from some windows. The elementary school is located on Spring Street. Because class isn’t in session yet, no children were in the building at the time. Engine Company 10 arrived at the scene about 9:38 a.m. Firefighters saw the smoke and determined that it was coming from the windows of the teachers’ lounge. The teachers and secretaries in the lounge had already evacuated the building. The firefighters proceeded into the building to look for the source of the smoke. They found a small fire inside a microwave in the teachers’ lounge. The firefighters were able to quickly put out the fire in the microwave using a handheld fire extinguisher in the lounge. The fire was out by 9:45 a.m. Firefighter Rollins spoke to the teachers and secretaries who were in the lounge when the fire started. One of the teachers explained that she tried to heat food in an aluminum container. Before she knew it, flames were shooting from the microwave. She was unable to get close enough to the microwave to pull out the plug. Engine Company 10 left the elementary school and returned to the station at 11:03 p.m."
+    },
+    {
+     "id": "E4-Q23",
+     "kind": "q",
+     "n": 23,
+     "stem": "How much time elapsed from the time the firefighters were dispatched to the fire and the time they arrived at the scene?",
+     "choices": [
+      "3 minutes",
+      "12 minutes",
+      "13 minutes",
+      "20 minutes",
+      "23 minutes"
+     ],
+     "passage": "Engine Company 10 was dispatched to a fire at 9:25 a.m. at an elementary school. A teacher in the parking lot called 911 and reported that he saw smoke pouring from some windows. The elementary school is located on Spring Street. Because class isn’t in session yet, no children were in the building at the time. Engine Company 10 arrived at the scene about 9:38 a.m. Firefighters saw the smoke and determined that it was coming from the windows of the teachers’ lounge. The teachers and secretaries in the lounge had already evacuated the building. The firefighters proceeded into the building to look for the source of the smoke. They found a small fire inside a microwave in the teachers’ lounge. The firefighters were able to quickly put out the fire in the microwave using a handheld fire extinguisher in the lounge. The fire was out by 9:45 a.m. Firefighter Rollins spoke to the teachers and secretaries who were in the lounge when the fire started. One of the teachers explained that she tried to heat food in an aluminum container. Before she knew it, flames were shooting from the microwave. She was unable to get close enough to the microwave to pull out the plug. Engine Company 10 left the elementary school and returned to the station at 11:03 p.m."
+    },
+    {
+     "id": "E4-Q24",
+     "kind": "q",
+     "n": 24,
+     "stem": "Firefighters are fighting a fire in a four-story apartment building. They need an extremely strong rope that does not stretch to rescue a burn victim. What type of rope will they most likely use?",
+     "choices": [
+      "static kernmantle",
+      "braided",
+      "dynamic kernmantle",
+      "braid-on-braid",
+      "laid"
+     ],
+     "directions": "Use the information in the following passage to answer questions 24–27.",
+     "passage": "Firefighters use rope to haul tools, support rescuers, and rescue fire victims. The four common types of rope used by firefighters are laid, braided, braid-on-braid, and kernmantle. Here is a description of each of these types. ✓ Laid rope: This type of rope is made of strands of yarn, usually three, that are twisted together to create rope strands. It is flexible, stretchy, easy to splice, and inexpensive. However, because the strands are exposed, laid rope is subject to abrasion and is easily damaged. Laid rope is used primarily as utility rope. ✓ Braided rope: Braided rope is usually made of synthetic fibers that are intertwined or braided together. Braided rope is harder to splice than laid rope and is more expensive. It is less stretchy and is less likely to tangle than laid rope. Like laid rope, braided rope is typically used as utility rope. ✓ Braid-on-braid rope: This type of rope is also called double-braided rope. It has an outer sheath and an inner core, and both the sheath and the core are braided, which makes the rope strong. It does not stretch, but the sheath and core have a tendency to slide. Firefighters usually use braid-on-braid rope for utility applications. ✓ Kernmantle rope: Kernmantle rope is a jacketed rope, which means it has a covering over the load-bearing strands. The outer jacket is called the sheath, and the load-bearing strands are called the kern. Kernmantle is the strongest type of rope and is not susceptible to abrasion. Dynamic kernmantle rope stretches, whereas static kernmantle rope doesn’t. Fire departments frequently use static kernmantle rope for rescue operations."
+    },
+    {
+     "id": "E4-Q25",
+     "kind": "q",
+     "n": 25,
+     "stem": "At the fire station, firefighters use an inexpensive rope that is easy to splice so they can attach it to hooks. What type of rope do they most likely use?",
+     "choices": [
+      "static kernmantle",
+      "braided",
+      "dynamic kernmantle",
+      "braid on braid",
+      "laid"
+     ],
+     "passage": "Firefighters use rope to haul tools, support rescuers, and rescue fire victims. The four common types of rope used by firefighters are laid, braided, braid-on-braid, and kernmantle. Here is a description of each of these types. ✓ Laid rope: This type of rope is made of strands of yarn, usually three, that are twisted together to create rope strands. It is flexible, stretchy, easy to splice, and inexpensive. However, because the strands are exposed, laid rope is subject to abrasion and is easily damaged. Laid rope is used primarily as utility rope. ✓ Braided rope: Braided rope is usually made of synthetic fibers that are intertwined or braided together. Braided rope is harder to splice than laid rope and is more expensive. It is less stretchy and is less likely to tangle than laid rope. Like laid rope, braided rope is typically used as utility rope. ✓ Braid-on-braid rope: This type of rope is also called double-braided rope. It has an outer sheath and an inner core, and both the sheath and the core are braided, which makes the rope strong. It does not stretch, but the sheath and core have a tendency to slide. Firefighters usually use braid-on-braid rope for utility applications. ✓ Kernmantle rope: Kernmantle rope is a jacketed rope, which means it has a covering over the load-bearing strands. The outer jacket is called the sheath, and the load-bearing strands are called the kern. Kernmantle is the strongest type of rope and is not susceptible to abrasion. Dynamic kernmantle rope stretches, whereas static kernmantle rope doesn’t. Fire departments frequently use static kernmantle rope for rescue operations."
+    },
+    {
+     "id": "E4-Q26",
+     "kind": "q",
+     "n": 26,
+     "stem": "Braid-on-braid rope has an outer braid called a(n) _________ and an inner braid called a(n) _________.",
+     "choices": [
+      "jacket; kern",
+      "jacket; core",
+      "sheath; core",
+      "outer; inner",
+      "sheath; kern"
+     ],
+     "passage": "Firefighters use rope to haul tools, support rescuers, and rescue fire victims. The four common types of rope used by firefighters are laid, braided, braid-on-braid, and kernmantle. Here is a description of each of these types. ✓ Laid rope: This type of rope is made of strands of yarn, usually three, that are twisted together to create rope strands. It is flexible, stretchy, easy to splice, and inexpensive. However, because the strands are exposed, laid rope is subject to abrasion and is easily damaged. Laid rope is used primarily as utility rope. ✓ Braided rope: Braided rope is usually made of synthetic fibers that are intertwined or braided together. Braided rope is harder to splice than laid rope and is more expensive. It is less stretchy and is less likely to tangle than laid rope. Like laid rope, braided rope is typically used as utility rope. ✓ Braid-on-braid rope: This type of rope is also called double-braided rope. It has an outer sheath and an inner core, and both the sheath and the core are braided, which makes the rope strong. It does not stretch, but the sheath and core have a tendency to slide. Firefighters usually use braid-on-braid rope for utility applications. ✓ Kernmantle rope: Kernmantle rope is a jacketed rope, which means it has a covering over the load-bearing strands. The outer jacket is called the sheath, and the load-bearing strands are called the kern. Kernmantle is the strongest type of rope and is not susceptible to abrasion. Dynamic kernmantle rope stretches, whereas static kernmantle rope doesn’t. Fire departments frequently use static kernmantle rope for rescue operations."
+    },
+    {
+     "id": "E4-Q27",
+     "kind": "q",
+     "n": 27,
+     "stem": "Firefighters are using braid-on-braid rope to lift tools to the upper story of a building. What is the primary concern in using this type of rope?",
+     "choices": [
+      "It will splice.",
+      "It will tangle.",
+      "It will stretch.",
+      "It will slide.",
+      "It will abrade."
+     ],
+     "passage": "Firefighters use rope to haul tools, support rescuers, and rescue fire victims. The four common types of rope used by firefighters are laid, braided, braid-on-braid, and kernmantle. Here is a description of each of these types. ✓ Laid rope: This type of rope is made of strands of yarn, usually three, that are twisted together to create rope strands. It is flexible, stretchy, easy to splice, and inexpensive. However, because the strands are exposed, laid rope is subject to abrasion and is easily damaged. Laid rope is used primarily as utility rope. ✓ Braided rope: Braided rope is usually made of synthetic fibers that are intertwined or braided together. Braided rope is harder to splice than laid rope and is more expensive. It is less stretchy and is less likely to tangle than laid rope. Like laid rope, braided rope is typically used as utility rope. ✓ Braid-on-braid rope: This type of rope is also called double-braided rope. It has an outer sheath and an inner core, and both the sheath and the core are braided, which makes the rope strong. It does not stretch, but the sheath and core have a tendency to slide. Firefighters usually use braid-on-braid rope for utility applications. ✓ Kernmantle rope: Kernmantle rope is a jacketed rope, which means it has a covering over the load-bearing strands. The outer jacket is called the sheath, and the load-bearing strands are called the kern. Kernmantle is the strongest type of rope and is not susceptible to abrasion. Dynamic kernmantle rope stretches, whereas static kernmantle rope doesn’t. Fire departments frequently use static kernmantle rope for rescue operations."
+    },
+    {
+     "id": "E4-Q28",
+     "kind": "q",
+     "n": 28,
+     "stem": "What would be the most appropriate title for the preceding passage?",
+     "choices": [
+      "“Problems at the Fire Station”",
+      "“Keeping the Fire Station Clean”",
+      "“Preparing for Visitors at the Station”",
+      "“Avoiding Back Strain at the Fire Station”",
+      "“Minimizing Safety Hazards at the Station”"
+     ],
+     "directions": "Use the information in the following passage to answer questions 28–30.",
+     "passage": "Firefighters spend a great deal of time at the fire station waiting to be dispatched to fires. It is important that they minimize or eliminate safety hazards at the fire station, both for their own safety and the safety of visitors. They should make every effort to eliminate conditions that could cause trips, slips, and falls. Firefighters should take care to eliminate slippery surfaces by cleaning up spills as soon as they occur. This also holds true for water tracked in by visitors. Firefighters should mop up water right away. They should keep floors clean and pick up and put away loose items. They should ensure that aisles and stairways are unobstructed and that stairs and hallways are well lit. They should inspect hand rails, slide poles, and slides to make sure that they are clean and in good condition. Firefighters should take extra care when cleaning and maintaining tools and equipment. They should always use appropriate personal protective equipment (PPE) and remove jewelry, such as watches and rings, at the start of each shift. They should inspect tools before using them to make sure they are in good working condition. Back strains are a common injury among firefighters and are most often caused by improper lifting. Firefighter should learn how to lift equipment correctly at the fire station. They should not attempt to lift heavy equipment alone. In addition to injuring themselves, they risk dropping and breaking expensive equipment."
+    },
+    {
+     "id": "E4-Q29",
+     "kind": "q",
+     "n": 29,
+     "stem": "Which is NOT discussed as a safety concern at the fire station?",
+     "choices": [
+      "taking care when cleaning equipment",
+      "keeping floors clean and dry",
+      "lifting equipment correctly",
+      "walking, not running, on floors",
+      "inspecting hand rails, slide poles, and slides"
+     ],
+     "passage": "Firefighters spend a great deal of time at the fire station waiting to be dispatched to fires. It is important that they minimize or eliminate safety hazards at the fire station, both for their own safety and the safety of visitors. They should make every effort to eliminate conditions that could cause trips, slips, and falls. Firefighters should take care to eliminate slippery surfaces by cleaning up spills as soon as they occur. This also holds true for water tracked in by visitors. Firefighters should mop up water right away. They should keep floors clean and pick up and put away loose items. They should ensure that aisles and stairways are unobstructed and that stairs and hallways are well lit. They should inspect hand rails, slide poles, and slides to make sure that they are clean and in good condition. Firefighters should take extra care when cleaning and maintaining tools and equipment. They should always use appropriate personal protective equipment (PPE) and remove jewelry, such as watches and rings, at the start of each shift. They should inspect tools before using them to make sure they are in good working condition. Back strains are a common injury among firefighters and are most often caused by improper lifting. Firefighter should learn how to lift equipment correctly at the fire station. They should not attempt to lift heavy equipment alone. In addition to injuring themselves, they risk dropping and breaking expensive equipment."
+    },
+    {
+     "id": "E4-Q30",
+     "kind": "q",
+     "n": 30,
+     "stem": "Why is it important for firefighters to learn how to lift equipment correctly?",
+     "choices": [
+      "because if they lift something incorrectly, they might injure their backs",
+      "because they must often lift equipment alone",
+      "because if they lift something incorrectly, they might drop and break equipment",
+      "both A and B",
+      "both A and C"
+     ],
+     "passage": "Firefighters spend a great deal of time at the fire station waiting to be dispatched to fires. It is important that they minimize or eliminate safety hazards at the fire station, both for their own safety and the safety of visitors. They should make every effort to eliminate conditions that could cause trips, slips, and falls. Firefighters should take care to eliminate slippery surfaces by cleaning up spills as soon as they occur. This also holds true for water tracked in by visitors. Firefighters should mop up water right away. They should keep floors clean and pick up and put away loose items. They should ensure that aisles and stairways are unobstructed and that stairs and hallways are well lit. They should inspect hand rails, slide poles, and slides to make sure that they are clean and in good condition. Firefighters should take extra care when cleaning and maintaining tools and equipment. They should always use appropriate personal protective equipment (PPE) and remove jewelry, such as watches and rings, at the start of each shift. They should inspect tools before using them to make sure they are in good working condition. Back strains are a common injury among firefighters and are most often caused by improper lifting. Firefighter should learn how to lift equipment correctly at the fire station. They should not attempt to lift heavy equipment alone. In addition to injuring themselves, they risk dropping and breaking expensive equipment."
+    },
+    {
+     "id": "E4-Q31",
+     "kind": "q",
+     "n": 31,
+     "stem": "Load that refers to the weight of building materials along with equipment that is permanently attached to the building is called _________ load.",
+     "choices": [
+      "live",
+      "distributed",
+      "concentrated",
+      "impact",
+      "dead"
+     ],
+     "directions": "Use the information in the following passage to answer questions 31–33.",
+     "passage": "To avoid becoming trapped in a collapsed building, firefighters must understand how buildings are constructed. Houses and buildings are built to withstand weather conditions, such as wind, snow, and rain. These extra weather-resistant materials make the building heavy. The intended use of the building can also weigh it down. For example, an office building might be filled with heavy furniture, equipment, and many people. These factors all create stress on the building’s ability to resist gravity and collapse. This stress is called building load. Load is divided into two broad types: dead load and live load. Dead load refers to the weight of building materials and any equipment permanently attached to the building. Live load includes movable equipment, furniture, people — anything not attached to the structure. Dead and live load can be further broken down into these categories: distributed load, concentrated load, and impact load. Distributed load, such as snow on a roof, is a load that is applied equally to a large area. Concentrated load is a load applied to a small area. An airconditioning unit on a roof is an example of a concentrated load. Impact load is load that is in motion, such as people moving in an office building."
+    },
+    {
+     "id": "E4-Q32",
+     "kind": "q",
+     "n": 32,
+     "stem": "A fire chief is concerned that part of a building that is on fire might collapse. This part of the building has a heavy heating unit on a top floor that is not permanently attached to the building. What type of load is this?",
+     "choices": [
+      "building",
+      "dead",
+      "distributed",
+      "concentrated",
+      "impact"
+     ],
+     "passage": "To avoid becoming trapped in a collapsed building, firefighters must understand how buildings are constructed. Houses and buildings are built to withstand weather conditions, such as wind, snow, and rain. These extra weather-resistant materials make the building heavy. The intended use of the building can also weigh it down. For example, an office building might be filled with heavy furniture, equipment, and many people. These factors all create stress on the building’s ability to resist gravity and collapse. This stress is called building load. Load is divided into two broad types: dead load and live load. Dead load refers to the weight of building materials and any equipment permanently attached to the building. Live load includes movable equipment, furniture, people — anything not attached to the structure. Dead and live load can be further broken down into these categories: distributed load, concentrated load, and impact load. Distributed load, such as snow on a roof, is a load that is applied equally to a large area. Concentrated load is a load applied to a small area. An airconditioning unit on a roof is an example of a concentrated load. Impact load is load that is in motion, such as people moving in an office building."
+    },
+    {
+     "id": "E4-Q33",
+     "kind": "q",
+     "n": 33,
+     "stem": "Which is an example of a live load?",
+     "choices": [
+      "office furniture in a building",
+      "a wind gust hitting a building",
+      "a house’s roof",
+      "a house’s windows",
+      "people outside the building"
+     ],
+     "passage": "To avoid becoming trapped in a collapsed building, firefighters must understand how buildings are constructed. Houses and buildings are built to withstand weather conditions, such as wind, snow, and rain. These extra weather-resistant materials make the building heavy. The intended use of the building can also weigh it down. For example, an office building might be filled with heavy furniture, equipment, and many people. These factors all create stress on the building’s ability to resist gravity and collapse. This stress is called building load. Load is divided into two broad types: dead load and live load. Dead load refers to the weight of building materials and any equipment permanently attached to the building. Live load includes movable equipment, furniture, people — anything not attached to the structure. Dead and live load can be further broken down into these categories: distributed load, concentrated load, and impact load. Distributed load, such as snow on a roof, is a load that is applied equally to a large area. Concentrated load is a load applied to a small area. An airconditioning unit on a roof is an example of a concentrated load. Impact load is load that is in motion, such as people moving in an office building."
+    },
+    {
+     "id": "E4-Q34",
+     "kind": "q",
+     "n": 34,
+     "stem": "What is the logical order of the above statements?",
+     "choices": [
+      "3, 2, 5, 1, 4",
+      "2, 4, 1, 5, 3",
+      "4, 3, 5, 1, 4",
+      "3, 5, 2, 4, 1",
+      "2, 3, 1, 5, 4"
+     ],
+     "directions": "Use the following passage to answer questions 34–35.",
+     "passage": "Firefighters sometimes have to break a glass panel in a door to unlock the door and enter a home to fight a fire. Here are the steps for breaking a glass door panel in no particular order. 1. Use the tool to clear away the broken glass in the doorframe. 2. Stand to the side of the glass panel that you need to break. 3. Choose the most appropriate tool to break the glass. 4. Using a gloved hand, reach inside and unlock the door. 5. Strike the glass as close to the top of the pane as you can."
+    },
+    {
+     "id": "E4-Q35",
+     "kind": "q",
+     "n": 35,
+     "stem": "According to the above statements, what should firefighters do after they clear away the broken glass?",
+     "choices": [
+      "choose the correct tool",
+      "unlock the door",
+      "strike the glass close to the top of the pane",
+      "break the glass",
+      "stand to the side of the glass pane"
+     ],
+     "passage": "Firefighters sometimes have to break a glass panel in a door to unlock the door and enter a home to fight a fire. Here are the steps for breaking a glass door panel in no particular order. 1. Use the tool to clear away the broken glass in the doorframe. 2. Stand to the side of the glass panel that you need to break. 3. Choose the most appropriate tool to break the glass. 4. Using a gloved hand, reach inside and unlock the door. 5. Strike the glass as close to the top of the pane as you can."
+    },
+    {
+     "id": "E4-Q36",
+     "kind": "q",
+     "n": 36,
+     "stem": "Which of the following classifications has a flash point below 73°F?",
+     "choices": [
+      "Class IB",
+      "Class IC",
+      "Class II",
+      "Class IIIA",
+      "Class IIIB"
+     ],
+     "directions": "Use the information in the table to answer questions 36–39.",
+     "passage": "Classification of Flammable and Combustible Liquids Classification Term Flash Point*; Boiling Point Examples Class IA Flammable Below 73°F; Below 100°F Ethyl ether, ethyl chloride, petroleum ether Class IB Flammable Below 73°F; Above 100°F Acetone, ethyl alcohol, gasoline Class IC Flammable Above 73°F; Below 100°F Turpentine, methyl alcohol, isopropanol Class II Combustible At or above 100°F; NA Kerosene, Camphor oil, acetic acid Class IIIA Combustible At or above 140°F; NA Naphthalene, octyl alcohol Class IIIB Combustible At or above 200°F; NA Glycerine, propylene glycol *Flash point is the minimum temperature at which a liquid gives off a vapor that can ignite."
+    },
+    {
+     "id": "E4-Q37",
+     "kind": "q",
+     "n": 37,
+     "stem": "Which of the following liquids will boil at a temperature below 100°F?",
+     "choices": [
+      "kerosene",
+      "acetic acid",
+      "turpentine",
+      "camphor oil",
+      "glycerine"
+     ],
+     "passage": "Classification of Flammable and Combustible Liquids Classification Term Flash Point*; Boiling Point Examples Class IA Flammable Below 73°F; Below 100°F Ethyl ether, ethyl chloride, petroleum ether Class IB Flammable Below 73°F; Above 100°F Acetone, ethyl alcohol, gasoline Class IC Flammable Above 73°F; Below 100°F Turpentine, methyl alcohol, isopropanol Class II Combustible At or above 100°F; NA Kerosene, Camphor oil, acetic acid Class IIIA Combustible At or above 140°F; NA Naphthalene, octyl alcohol Class IIIB Combustible At or above 200°F; NA Glycerine, propylene glycol *Flash point is the minimum temperature at which a liquid gives off a vapor that can ignite."
+    },
+    {
+     "id": "E4-Q38",
+     "kind": "q",
+     "n": 38,
+     "stem": "Firefighters may use aqueous film forming foam, called AFFF/Class B, to attack flammable liquid fires. Which of the following is considered a flammable liquid?",
+     "choices": [
+      "petroleum ether",
+      "kerosene",
+      "octyl alcohol",
+      "naphthalene",
+      "acetic acid"
+     ],
+     "passage": "Classification of Flammable and Combustible Liquids Classification Term Flash Point*; Boiling Point Examples Class IA Flammable Below 73°F; Below 100°F Ethyl ether, ethyl chloride, petroleum ether Class IB Flammable Below 73°F; Above 100°F Acetone, ethyl alcohol, gasoline Class IC Flammable Above 73°F; Below 100°F Turpentine, methyl alcohol, isopropanol Class II Combustible At or above 100°F; NA Kerosene, Camphor oil, acetic acid Class IIIA Combustible At or above 140°F; NA Naphthalene, octyl alcohol Class IIIB Combustible At or above 200°F; NA Glycerine, propylene glycol *Flash point is the minimum temperature at which a liquid gives off a vapor that can ignite."
+    },
+    {
+     "id": "E4-Q39",
+     "kind": "q",
+     "n": 39,
+     "stem": "Firefighters are called to the scene of an overturned tanker truck on an interstate that has resulted in a gasoline spill. At what temperature will the gasoline start to boil?",
+     "choices": [
+      "70°F",
+      "75°F",
+      "80°F",
+      "95°F",
+      "105°F"
+     ],
+     "passage": "Classification of Flammable and Combustible Liquids Classification Term Flash Point*; Boiling Point Examples Class IA Flammable Below 73°F; Below 100°F Ethyl ether, ethyl chloride, petroleum ether Class IB Flammable Below 73°F; Above 100°F Acetone, ethyl alcohol, gasoline Class IC Flammable Above 73°F; Below 100°F Turpentine, methyl alcohol, isopropanol Class II Combustible At or above 100°F; NA Kerosene, Camphor oil, acetic acid Class IIIA Combustible At or above 140°F; NA Naphthalene, octyl alcohol Class IIIB Combustible At or above 200°F; NA Glycerine, propylene glycol *Flash point is the minimum temperature at which a liquid gives off a vapor that can ignite.",
+     "svg": "E4-Q39.svg"
+    },
+    {
+     "id": "E4-Q40",
+     "kind": "q",
+     "n": 40,
+     "stem": "Based on the information given in the passage, what is most likely the reason for Firefighter Hogan’s behavior?",
+     "choices": [
+      "financial problems",
+      "marital problems",
+      "alcohol problems",
+      "physical illness",
+      "boredom"
+     ],
+     "directions": "Use the information in the following passage to answer question 40.",
+     "passage": "Firefighter Torres is concerned with the odd behavior of Firefighter Hogan. Although Firefighter Hogan has been a responsible employee in the past, his behavior has changed. He is often late to work and looks ill. He says he is going home after his shift, but then his wife calls looking for him. Firefighter Torres knows that his wife has threatened to leave him if he doesn’t stop drinking, but Firefighter Hogan says he only drinks occasionally."
+    },
+    {
+     "id": "E4-Q41",
+     "kind": "q",
+     "n": 41,
+     "stem": "Which fire caused the most damage?",
+     "choices": [
+      "multifamily dwelling",
+      "house 1",
+      "office building",
+      "house 2",
+      "restaurant"
+     ],
+     "directions": "Use the information in the following passage to answer questions 41–43.",
+     "passage": "There have been a large number of fires in the area recently. The following are descriptions of each fire: ✓ Multifamily dwelling: (February 10) The cause of the fire was determined to be a portable heater that was left on near newspapers and magazines. There was some damage to three apartments. Two other apartments suffered smoke and water damage. ✓ House 1: (February 15) The cause of the fire was determined to be soot buildup in the chimney. Damage was limited to the living and dining rooms because firefighters were able to contain the fire. ✓ Office building: (February 23) The cause of the fire has not yet been determined. Much of the office furniture and electronic equipment was destroyed, but the building structure remains intact. ✓ House 2: (February 24) The cause of the fire is believed to be faulty wiring. The house and its contents were destroyed because the fire spread very quickly and the house was engulfed before firefighters arrived. The fire also spread to a nearby double-block, destroying one side. The second side suffered smoke and water damage. ✓ Restaurant: (March 1) The cause of the fire was determined to be grease in the kitchen. Only the kitchen sustained damage because the manager put out the fire with a handheld extinguisher. The fire was out before firefighters arrived at the scene."
+    },
+    {
+     "id": "E4-Q42",
+     "kind": "q",
+     "n": 42,
+     "stem": "What was the cause of the fire in House 2?",
+     "choices": [
+      "grease in the kitchen",
+      "soot buildup in the chimney",
+      "faulty wiring",
+      "a portable heater",
+      "the cause has not yet been determined"
+     ],
+     "passage": "There have been a large number of fires in the area recently. The following are descriptions of each fire: ✓ Multifamily dwelling: (February 10) The cause of the fire was determined to be a portable heater that was left on near newspapers and magazines. There was some damage to three apartments. Two other apartments suffered smoke and water damage. ✓ House 1: (February 15) The cause of the fire was determined to be soot buildup in the chimney. Damage was limited to the living and dining rooms because firefighters were able to contain the fire. ✓ Office building: (February 23) The cause of the fire has not yet been determined. Much of the office furniture and electronic equipment was destroyed, but the building structure remains intact. ✓ House 2: (February 24) The cause of the fire is believed to be faulty wiring. The house and its contents were destroyed because the fire spread very quickly and the house was engulfed before firefighters arrived. The fire also spread to a nearby double-block, destroying one side. The second side suffered smoke and water damage. ✓ Restaurant: (March 1) The cause of the fire was determined to be grease in the kitchen. Only the kitchen sustained damage because the manager put out the fire with a handheld extinguisher. The fire was out before firefighters arrived at the scene."
+    },
+    {
+     "id": "E4-Q43",
+     "kind": "q",
+     "n": 43,
+     "stem": "Which fire was put out before firefighters arrived?",
+     "choices": [
+      "multifamily dwelling",
+      "house 1",
+      "office building",
+      "house 2",
+      "restaurant"
+     ],
+     "passage": "There have been a large number of fires in the area recently. The following are descriptions of each fire: ✓ Multifamily dwelling: (February 10) The cause of the fire was determined to be a portable heater that was left on near newspapers and magazines. There was some damage to three apartments. Two other apartments suffered smoke and water damage. ✓ House 1: (February 15) The cause of the fire was determined to be soot buildup in the chimney. Damage was limited to the living and dining rooms because firefighters were able to contain the fire. ✓ Office building: (February 23) The cause of the fire has not yet been determined. Much of the office furniture and electronic equipment was destroyed, but the building structure remains intact. ✓ House 2: (February 24) The cause of the fire is believed to be faulty wiring. The house and its contents were destroyed because the fire spread very quickly and the house was engulfed before firefighters arrived. The fire also spread to a nearby double-block, destroying one side. The second side suffered smoke and water damage. ✓ Restaurant: (March 1) The cause of the fire was determined to be grease in the kitchen. Only the kitchen sustained damage because the manager put out the fire with a handheld extinguisher. The fire was out before firefighters arrived at the scene."
+    },
+    {
+     "id": "E4-Q44",
+     "kind": "q",
+     "n": 44,
+     "stem": "What is the main advantage of masonry in a fire?",
+     "choices": [
+      "It can be cooled with water.",
+      "It expands but continues to support.",
+      "It retains its form in high temperatures.",
+      "It contains a great deal of moisture.",
+      "It contains fire retardants."
+     ],
+     "directions": "Use the information in the following passage to answer questions 44–46.",
+     "passage": "When attacking a fire, firefighters should be aware of the type of materials used to construct the building. Knowing this can help them stay safe and effectively fight the fire. Most structures contain wood. The way in which wood reacts to fire depends on the size of the wood and the amount of moisture it contains. Smaller pieces of wood burn much more quickly than larger pieces, such as wooden beams. It is not uncommon for wooden beams to retain their shape during a fire. Wood that contains a great deal of moisture burns more slowly than very dry wood. Wood sometimes contains fire retardants designed to slow burning. Concrete, brick, and stone are referred to as masonry. Masonry usually retains its form, even when exposed to fire for many hours. This is why masonry is used to build firewalls, structures designed to stop the spread of fire. Although concrete blocks and bricks may crack, they usually retain their structure and continue to provide support. Most modern buildings have steel supports. Steel elongates in high temperatures. At about 900°F, steel weakens, and at 1,100°F it completely fails. Different types of steel react differently to fire, however, so firefighters should find out which type of steel was used in a structure. Firefighters can also use water to cool the steel and keep it from expanding and possibly collapsing."
+    },
+    {
+     "id": "E4-Q45",
+     "kind": "q",
+     "n": 45,
+     "stem": "What is a disadvantage of steel in a fire?",
+     "choices": [
+      "It will fail at high temperatures.",
+      "It often cracks and breaks.",
+      "It needs moisture not to burn.",
+      "Small pieces burn very quickly.",
+      "Large pieces lose their shape."
+     ],
+     "passage": "When attacking a fire, firefighters should be aware of the type of materials used to construct the building. Knowing this can help them stay safe and effectively fight the fire. Most structures contain wood. The way in which wood reacts to fire depends on the size of the wood and the amount of moisture it contains. Smaller pieces of wood burn much more quickly than larger pieces, such as wooden beams. It is not uncommon for wooden beams to retain their shape during a fire. Wood that contains a great deal of moisture burns more slowly than very dry wood. Wood sometimes contains fire retardants designed to slow burning. Concrete, brick, and stone are referred to as masonry. Masonry usually retains its form, even when exposed to fire for many hours. This is why masonry is used to build firewalls, structures designed to stop the spread of fire. Although concrete blocks and bricks may crack, they usually retain their structure and continue to provide support. Most modern buildings have steel supports. Steel elongates in high temperatures. At about 900°F, steel weakens, and at 1,100°F it completely fails. Different types of steel react differently to fire, however, so firefighters should find out which type of steel was used in a structure. Firefighters can also use water to cool the steel and keep it from expanding and possibly collapsing."
+    },
+    {
+     "id": "E4-Q46",
+     "kind": "q",
+     "n": 46,
+     "stem": "What influences the speed at which a fire in a wooden structure spreads?",
+     "choices": [
+      "the age of the wood",
+      "the shape of the wood",
+      "the type of wood",
+      "the color of the wood",
+      "the moisture content of the wood"
+     ],
+     "passage": "When attacking a fire, firefighters should be aware of the type of materials used to construct the building. Knowing this can help them stay safe and effectively fight the fire. Most structures contain wood. The way in which wood reacts to fire depends on the size of the wood and the amount of moisture it contains. Smaller pieces of wood burn much more quickly than larger pieces, such as wooden beams. It is not uncommon for wooden beams to retain their shape during a fire. Wood that contains a great deal of moisture burns more slowly than very dry wood. Wood sometimes contains fire retardants designed to slow burning. Concrete, brick, and stone are referred to as masonry. Masonry usually retains its form, even when exposed to fire for many hours. This is why masonry is used to build firewalls, structures designed to stop the spread of fire. Although concrete blocks and bricks may crack, they usually retain their structure and continue to provide support. Most modern buildings have steel supports. Steel elongates in high temperatures. At about 900°F, steel weakens, and at 1,100°F it completely fails. Different types of steel react differently to fire, however, so firefighters should find out which type of steel was used in a structure. Firefighters can also use water to cool the steel and keep it from expanding and possibly collapsing."
+    },
+    {
+     "id": "E4-Q47",
+     "kind": "q",
+     "n": 47,
+     "stem": "Tools and _________ are vital to a firefighter’s job.",
+     "choices": [
+      "equiptment",
+      "equitment",
+      "equipment",
+      "equipmint",
+      "equiptmant"
+     ],
+     "directions": "Choose the word that is spelled correctly to complete the following sentences."
+    },
+    {
+     "id": "E4-Q48",
+     "kind": "q",
+     "n": 48,
+     "stem": "The road was closed to _________ fire crews.",
+     "choices": [
+      "accommodate",
+      "acommodate",
+      "accomodate",
+      "accommadate",
+      "acomodate"
+     ]
+    },
+    {
+     "id": "E4-Q49",
+     "kind": "q",
+     "n": 49,
+     "stem": "Becoming physically fit requires _________ and determination.",
+     "choices": [
+      "dicipline",
+      "dicspline",
+      "disipline",
+      "discipline",
+      "discapline"
+     ]
+    },
+    {
+     "id": "E4-Q50",
+     "kind": "q",
+     "n": 50,
+     "stem": "It takes practice to _________ a fire hose effectively.",
+     "choices": [
+      "meneuver",
+      "maneuver",
+      "manuver",
+      "maneuvar",
+      "meneuvar"
+     ]
+    },
+    {
+     "id": "E4-Q51",
+     "kind": "q",
+     "n": 51,
+     "stem": "A Class C fire _________ is designed to put out an energized electrical fire.",
+     "choices": [
+      "extinguasher",
+      "extinguisher",
+      "extiguisher",
+      "ecstingwisher",
+      "extinguicher"
+     ]
+    },
+    {
+     "id": "E4-Q52",
+     "kind": "q",
+     "n": 52,
+     "stem": "When inspecting a self-contained breathing apparatus, you should always make sure that the air _________ is full.",
+     "choices": [
+      "cilinder",
+      "sylinder",
+      "cylinder",
+      "silinder",
+      "cylander"
+     ]
+    },
+    {
+     "id": "E4-Q53",
+     "kind": "q",
+     "n": 53,
+     "stem": "The bowline is a _________ knot that can serve many functions during fire operations.",
+     "choices": [
+      "versatile",
+      "versatal",
+      "versatel",
+      "versetal",
+      "versatle"
+     ]
+    },
+    {
+     "id": "E4-Q54",
+     "kind": "q",
+     "n": 54,
+     "stem": "Vertical _________ allows gases, smoke, and heat to escape from a point above a fire.",
+     "choices": [
+      "ventalation",
+      "ventalashun",
+      "ventilasion",
+      "ventelation",
+      "ventilation"
+     ]
+    },
+    {
+     "id": "E4-Q55",
+     "kind": "q",
+     "n": 55,
+     "stem": "The transmission of heat from one area to another can occur via three mechanisms: conducsion, convection, or radiation.",
+     "choices": [
+      "transmission",
+      "area",
+      "mechanisms",
+      "conducsion",
+      "radiation"
+     ],
+     "directions": "For questions 55–56, please identify which one of the underline words is spelled incorrectly."
+    },
+    {
+     "id": "E4-Q56",
+     "kind": "q",
+     "n": 56,
+     "stem": "Some common elements of a firefighter’s personal protective equipment are a helmet, a spesially designed coat and pants, gloves, and a self-contained breathing apparatus.",
+     "choices": [
+      "elements",
+      "equipment",
+      "spesially",
+      "designed",
+      "apparatus"
+     ]
+    },
+    {
+     "id": "E4-Q57",
+     "kind": "q",
+     "n": 57,
+     "stem": "Forward, reverse, and split _________ three basic types of supply hose lays.",
+     "choices": [
+      "is",
+      "are",
+      "was",
+      "has",
+      "am"
+     ],
+     "directions": "Choose the appropriate word or phrase to complete the following sentences."
+    },
+    {
+     "id": "E4-Q58",
+     "kind": "q",
+     "n": 58,
+     "stem": "After climbing a ladder to the second story, the firefighter _________ the window so he could enter the home and rescue the child.",
+     "choices": [
+      "broke",
+      "break",
+      "broken",
+      "breaked",
+      "broked"
+     ]
+    },
+    {
+     "id": "E4-Q59",
+     "kind": "q",
+     "n": 59,
+     "stem": "The firefighters developed a program about fire safety and prevention, which they plan to present _________ local elementary school students.",
+     "choices": [
+      "from",
+      "by",
+      "to",
+      "of",
+      "at"
+     ]
+    },
+    {
+     "id": "E4-Q60",
+     "kind": "q",
+     "n": 60,
+     "stem": "The second fire engine _________ more hard-suction hose, so now we have enough to reach the creek at the bottom the embankment and draft some water.",
+     "choices": [
+      "has brung",
+      "brang",
+      "has brought",
+      "bring",
+      "has brang"
+     ]
+    },
+    {
+     "id": "E4-Q61",
+     "kind": "q",
+     "n": 61,
+     "stem": "After the fire was extinguished, the firefighters _________ to the fire station.",
+     "choices": [
+      "will return",
+      "returned",
+      "return",
+      "is returned",
+      "are returning"
+     ]
+    },
+    {
+     "id": "E4-Q62",
+     "kind": "q",
+     "n": 62,
+     "stem": "Dried wood burns _________ than wood with a high moisture content does.",
+     "choices": [
+      "quicklier",
+      "quickly",
+      "quickest",
+      "more quickly",
+      "most quickly"
+     ]
+    },
+    {
+     "id": "E4-Q63",
+     "kind": "q",
+     "n": 63,
+     "stem": "Victor changed _________ mind about switching from a ladder company to an engine company.",
+     "choices": [
+      "their",
+      "its",
+      "he",
+      "his",
+      "him"
+     ]
+    },
+    {
+     "id": "E4-Q64",
+     "kind": "q",
+     "n": 64,
+     "stem": "The cause of the fire that destroyed the home _________ faulty wiring.",
+     "choices": [
+      "be",
+      "are",
+      "was",
+      "were",
+      "will be"
+     ]
+    },
+    {
+     "id": "E4-Q65",
+     "kind": "q",
+     "n": 65,
+     "stem": "The siren on the fire truck _________ drivers, who pulled to the side of the road and allowed the truck to pass.",
+     "choices": [
+      "alerted",
+      "will have alerted",
+      "will alert",
+      "will have been alerting",
+      "is alerting"
+     ]
+    },
+    {
+     "id": "E4-Q66",
+     "kind": "q",
+     "n": 66,
+     "stem": "The abandoned warehouse began to _________ early in the morning.",
+     "choices": [
+      "burning",
+      "burned",
+      "burnt",
+      "burns",
+      "burn"
+     ]
+    },
+    {
+     "id": "E4-Q67",
+     "kind": "q",
+     "n": 67,
+     "stem": "The larger brush truck could maneuver the rough terrain better _________ the smaller brush truck could.",
+     "choices": [
+      "that",
+      "from",
+      "then",
+      "for",
+      "than"
+     ]
+    },
+    {
+     "id": "E4-Q68",
+     "kind": "q",
+     "n": 68,
+     "stem": "The wind _________ from the west all evening, which caused the wildland fire to spread ever farther.",
+     "choices": [
+      "blew",
+      "blown",
+      "blow",
+      "blowed",
+      "blue"
+     ]
+    },
+    {
+     "id": "E4-Q69",
+     "kind": "q",
+     "n": 69,
+     "stem": "The chief arrived at the fire faster than _________.",
+     "choices": [
+      "us",
+      "them",
+      "me",
+      "I",
+      "him"
+     ]
+    },
+    {
+     "id": "E4-Q70",
+     "kind": "q",
+     "n": 70,
+     "stem": "Chief Samuels leads tours for the children who visit the fire station on field trips because he is _________ than the other firefighters.",
+     "choices": [
+      "more friendlier",
+      "friendly",
+      "most friendly",
+      "friendlier",
+      "friendliest"
+     ]
+    },
+    {
+     "id": "E4-Q71",
+     "kind": "q",
+     "n": 71,
+     "stem": "The city council finished _________ budget, which includes a grant to the three local fire stations.",
+     "choices": [
+      "their",
+      "its",
+      "there",
+      "they’re",
+      "it’s"
+     ]
+    },
+    {
+     "id": "E4-Q72",
+     "kind": "q",
+     "n": 72,
+     "stem": "The jacket of the 1-inch woven-jacket hose was _________, so the hose had to be replaced.",
+     "choices": [
+      "been torn",
+      "torn",
+      "tear",
+      "tore",
+      "tears"
+     ]
+    },
+    {
+     "id": "E4-Q73",
+     "kind": "q",
+     "n": 73,
+     "stem": "A tanker truck responds to a barn fire in a farmer’s field. The truck travels at an average speed of 40 mph. It will take the truck 15 minutes to reach the fire. How far away is the barn?",
+     "choices": [
+      "5 miles",
+      "7 miles",
+      "10 miles",
+      "12 miles",
+      "14 miles"
+     ],
+     "directions": "Please calculate the correct answers to the following questions."
+    },
+    {
+     "id": "E4-Q74",
+     "kind": "q",
+     "n": 74,
+     "stem": "What is the square root of 1,600?",
+     "choices": [
+      "20",
+      "25",
+      "30",
+      "35",
+      "40"
+     ]
+    },
+    {
+     "id": "E4-Q75",
+     "kind": "q",
+     "n": 75,
+     "stem": "A fire has damaged part of a one-bedroom apartment. The apartment has a living room that is 10 feet by 12 feet, a bedroom that is 10 feet by 16 feet, a bathroom that is 6 feet by 6 feet, a kitchen that is 8 feet by 10 feet, and a dining room that is 6 feet by 6 feet. Firefighters contained the fire, so the smoke and water damaged only the kitchen and the dining room. How many square feet of the house were damaged?",
+     "choices": [
+      "90 square feet",
+      "116 square feet",
+      "152 square feet",
+      "312 square feet",
+      "432 square feet"
+     ]
+    },
+    {
+     "id": "E4-Q76",
+     "kind": "q",
+     "n": 76,
+     "stem": "A fire department is dispatched to a car accident 5 miles from the fire station. The fire truck can travel to the accident scene at an average speed of 30 mph. What is the minimum amount of time it will take the fire truck to reach the car accident?",
+     "choices": [
+      "10 minutes",
+      "12 minutes",
+      "16 minutes",
+      "20 minutes",
+      "25 minutes"
+     ]
+    },
+    {
+     "id": "E4-Q77",
+     "kind": "q",
+     "n": 77,
+     "stem": "Firefighters respond to a fire in a garage. The garage is 16 feet long by 20 feet wide. What is the area of the garage?",
+     "choices": [
+      "36 square feet",
+      "48 square feet",
+      "72 square feet",
+      "120 square feet",
+      "320 square feet"
+     ]
+    },
+    {
+     "id": "E4-Q78",
+     "kind": "q",
+     "n": 78,
+     "stem": "Firefighters request a ladder truck at a fire in an apartment complex. The apartment complex has 12 stories. Each story has a height of 15 feet. How tall is the apartment complex?",
+     "choices": [
+      "70 feet",
+      "100 feet",
+      "180 feet",
+      "215 feet",
+      "265 feet"
+     ]
+    },
+    {
+     "id": "E4-Q79",
+     "kind": "q",
+     "n": 79,
+     "stem": "During a training exercise, a firefighter must climb eight flights of steps in full bunker gear. Each flight has 12 steps. How many total steps must the firefighter climb to complete the training exercise?",
+     "choices": [
+      "60",
+      "72",
+      "84",
+      "96",
+      "108"
+     ]
+    },
+    {
+     "id": "E4-Q80",
+     "kind": "q",
+     "n": 80,
+     "stem": "Your fire engine includes six hoses that are 125 feet long, two hoses that are 75 feet long, and one hose that is 150 feet long. If you attach all these hoses together, what would the total length of the hose be?",
+     "choices": [
+      "325 feet",
+      "425 feet",
+      "975 feet",
+      "1,050 feet",
+      "1,200 feet"
+     ]
+    },
+    {
+     "id": "E4-Q81",
+     "kind": "q",
+     "n": 81,
+     "stem": "A fire alarm is tripped at the movie theater on the opposite end of town, which is 12 miles away. The fire engine arrives at the movie theater 20 minutes after leaving the station. What is the average speed the engine traveled between the station and the movie theater?",
+     "choices": [
+      "25 mph",
+      "30 mph",
+      "32 mph",
+      "34 mph",
+      "36 mph"
+     ]
+    },
+    {
+     "id": "E4-Q82",
+     "kind": "q",
+     "n": 82,
+     "stem": "For ladders that are 35 feet in length or less, the ladder’s reach is about 1 foot less than the overall length. For ladders that are more than 35 feet in length, the ladder’s reach is about 2 feet less than the overall length. What is the reach of a ladder that has a length of 40 feet?",
+     "choices": [
+      "38 feet",
+      "39 feet",
+      "40 feet",
+      "41 feet",
+      "42 feet"
+     ]
+    },
+    {
+     "id": "E4-Q83",
+     "kind": "q",
+     "n": 83,
+     "stem": "The hose dryer at your fire station is drying several lengths of hose. Four of the hoses are 125 feet long, two of the hoses are 150 feet long, and one of the hoses is 175 feet long. What is the approximate average length of the hoses?",
+     "choices": [
+      "64 feet",
+      "116 feet",
+      "139 feet",
+      "150 feet",
+      "161 feet"
+     ]
+    },
+    {
+     "id": "E4-Q84",
+     "kind": "q",
+     "n": 84,
+     "stem": "A fire alarm awoke a sleeping family at 2:43 a.m. At 2:47 a.m., the fire department was dispatched to the residence to put out a chimney fire. At 2:51 a.m., the fire engine left the station to respond to the call. The engine arrived at the home by 2:58 a.m. By 3:37 a.m., the fire department had successfully extinguished the fire. How much time elapsed between the time the fire engine left the station and the time the fire department extinguished the fire?",
+     "choices": [
+      "39 minutes",
+      "46 minutes",
+      "50 minutes",
+      "54 minutes",
+      "57 minutes"
+     ]
+    },
+    {
+     "id": "E4-Q85",
+     "kind": "q",
+     "n": 85,
+     "stem": "Based on the information provided in the table, what is the total cost for all of the items Lieutenant Hernandez wants to order?",
+     "choices": [
+      "$1,485.00",
+      "$1,507.00",
+      "$1,529.00",
+      "$1,550.00",
+      "$1,557.00"
+     ],
+     "directions": "Use the following information to answer questions 85–86.",
+     "passage": "Lieutenant Hernandez has to order items to distribute to children at the local elementary school during Fire Safety Week. The following is a list of items that Lieutenant Hernandez wants to order, along with the price for each item. Item Price Reflective stickers (500 count) $125.00 Plastic fire helmets (100 count) $550.00 Lollipops with department logo (500 count) $375.00 Fire safety coloring books (100 count) $435.00 Fire safety DVD $22.00"
+    },
+    {
+     "id": "E4-Q86",
+     "kind": "q",
+     "n": 86,
+     "stem": "After making some calculations, Lieutenant Hernandez determines that the department does not have enough money to order all these items. He decides to order everything except the plastic fire helmets and the fire safety DVD. What is the total cost of his order?",
+     "choices": [
+      "$935.00",
+      "$957.00",
+      "$1,050.00",
+      "$1,110.00",
+      "$1,485.00"
+     ],
+     "passage": "Lieutenant Hernandez has to order items to distribute to children at the local elementary school during Fire Safety Week. The following is a list of items that Lieutenant Hernandez wants to order, along with the price for each item. Item Price Reflective stickers (500 count) $125.00 Plastic fire helmets (100 count) $550.00 Lollipops with department logo (500 count) $375.00 Fire safety coloring books (100 count) $435.00 Fire safety DVD $22.00"
+    },
+    {
+     "id": "E4-Q87",
+     "kind": "q",
+     "n": 87,
+     "stem": "",
+     "choices": [
+      "61",
+      "78",
+      "89",
+      "176",
+      "350"
+     ],
+     "svg": "E4-Q87.svg"
+    },
+    {
+     "id": "E4-Q88",
+     "kind": "q",
+     "n": 88,
+     "stem": "Firefighter Marshall has loaded five lengths of 75-foot hose on the fire engine. The hoses are connected by four couplings, each of which is 4 inches long. He wants the engine to carry 500 feet of hose. Approximately how much more hose does he need?",
+     "choices": [
+      "109.0 feet",
+      "116.4 feet",
+      "123.7 feet",
+      "125.0 feet",
+      "127.3 feet"
+     ]
+    },
+    {
+     "id": "E4-Q89",
+     "kind": "q",
+     "n": 89,
+     "stem": "How many vehicle fires occurred in 2008?",
+     "choices": [
+      "7",
+      "9",
+      "11",
+      "14",
+      "17"
+     ],
+     "directions": "Please calculate the correct answers to the following questions. Use the following table to answer questions 89–91.",
+     "passage": "Types of Fire Call by Year. Type of Fire Call — 2007, 2008, 2009. Structure fire: 13, 6, 9. Wildland fire: 27, 44, 21. Vehicle fire: 10, ?, 11. Vehicle accident: 35, 28, 41. Total: 85, 87, ?."
+    },
+    {
+     "id": "E4-Q90",
+     "kind": "q",
+     "n": 90,
+     "stem": "What was the total number of fire calls in 2009?",
+     "choices": [
+      "73",
+      "77",
+      "82",
+      "85",
+      "87"
+     ],
+     "passage": "Types of Fire Call by Year. Type of Fire Call — 2007, 2008, 2009. Structure fire: 13, 6, 9. Wildland fire: 27, 44, 21. Vehicle fire: 10, ?, 11. Vehicle accident: 35, 28, 41. Total: 85, 87, ?."
+    },
+    {
+     "id": "E4-Q91",
+     "kind": "q",
+     "n": 91,
+     "stem": "Approximately what percentage of the total fires in 2007 were wildland fires?",
+     "choices": [
+      "12 percent",
+      "15 percent",
+      "27 percent",
+      "32 percent",
+      "41 percent"
+     ],
+     "passage": "Types of Fire Call by Year. Type of Fire Call — 2007, 2008, 2009. Structure fire: 13, 6, 9. Wildland fire: 27, 44, 21. Vehicle fire: 10, ?, 11. Vehicle accident: 35, 28, 41. Total: 85, 87, ?."
+    },
+    {
+     "id": "E4-Q92",
+     "kind": "q",
+     "n": 92,
+     "stem": "Methane has an upper flammable limit that is five times less than the upper flammable limit for hydrogen. If hydrogen’s upper flammable limit is 75.0, what is the upper flammable limit for methane?",
+     "choices": [
+      "5.0",
+      "7.5",
+      "15.0",
+      "25.0",
+      "27.5"
+     ]
+    },
+    {
+     "id": "E4-Q93",
+     "kind": "q",
+     "n": 93,
+     "stem": "0.375 is equivalent to what fraction?",
+     "choices": [],
+     "svg": "E4-Q93.svg"
+    },
+    {
+     "id": "E4-Q94",
+     "kind": "q",
+     "n": 94,
+     "stem": "The maximum heat release rate for an upholstered sofa is 3,033.0 BTUs. The maximum heat release rate for a mattress is 37.9 BTUs. Approximately how many times greater is the maximum heat release rate for an upholstered sofa than for a mattress?",
+     "choices": [
+      "80.0",
+      "85.4",
+      "87.3",
+      "90.0",
+      "91.3"
+     ],
+     "directions": "Please calculate the correct answers to the following questions."
+    },
+    {
+     "id": "E4-Q95",
+     "kind": "q",
+     "n": 95,
+     "stem": "Use the table below to determine which statement most accurately describes the relationship between the number of hours a wildland fire burns and the number of acres the fire consumes.",
+     "choices": [
+      "As the number of hours increases by 1, the number of acres burned doubles.",
+      "As the number of hours increases by 1, the number of acres burned increases by 10 percent.",
+      "As the number of hours increases, the number of acres burned decreases.",
+      "As the number of hours increases, the number of acres burned decreases by half.",
+      "As the number of hours increases, the number of acres burned increases by 25 percent."
+     ],
+     "table": {
+      "head": [
+       "Number of Hours",
+       "Number of Acres Burned"
+      ],
+      "rows": [
+       [
+        "1",
+        "25"
+       ],
+       [
+        "2",
+        "27.5"
+       ],
+       [
+        "3",
+        "30.25"
+       ],
+       [
+        "4",
+        "33.275"
+       ]
+      ]
+     },
+     "svg": "E4-Q95.svg"
+    },
+    {
+     "id": "E4-Q96",
+     "kind": "q",
+     "n": 96,
+     "stem": "Which type of school had the greatest percentage of decrease?",
+     "choices": [
+      "Daycare/preschool",
+      "Elementary school",
+      "Middle school",
+      "High school",
+      "Vocational school"
+     ],
+     "directions": "Use the following table to answer questions 96–98. Information from the table has been purposefully omitted. Please calculate the missing information, if needed, to answer the questions.",
+     "passage": "The fire department keeps records of the number of students in each type of school in its coverage area and uses this information to plan for fire safety programs such as fire drills and fire prevention week. Recently the number of students in all types of schools has decreased. School Type — 2008, 2009, Decrease. Daycare/preschool: 137, 127, 10. Elementary school: 1,263, ?, 196. Middle school: 1,971, 1,726, 245. High school: 2,807, 2,688, 119. Vocational school: 216, 192, 24."
+    },
+    {
+     "id": "E4-Q97",
+     "kind": "q",
+     "n": 97,
+     "stem": "How many elementary school students were there in 2009?",
+     "choices": [
+      "1,067",
+      "1,113",
+      "1,208",
+      "1,317",
+      "1,459"
+     ],
+     "passage": "The fire department keeps records of the number of students in each type of school in its coverage area and uses this information to plan for fire safety programs such as fire drills and fire prevention week. Recently the number of students in all types of schools has decreased. School Type — 2008, 2009, Decrease. Daycare/preschool: 137, 127, 10. Elementary school: 1,263, ?, 196. Middle school: 1,971, 1,726, 245. High school: 2,807, 2,688, 119. Vocational school: 216, 192, 24."
+    },
+    {
+     "id": "E4-Q98",
+     "kind": "q",
+     "n": 98,
+     "stem": "In 2009, what was the ratio of students in vocational schools to students in high schools?",
+     "choices": [
+      "1:5",
+      "1:3",
+      "5:17",
+      "1:20",
+      "1:14"
+     ],
+     "passage": "The fire department keeps records of the number of students in each type of school in its coverage area and uses this information to plan for fire safety programs such as fire drills and fire prevention week. Recently the number of students in all types of schools has decreased. School Type — 2008, 2009, Decrease. Daycare/preschool: 137, 127, 10. Elementary school: 1,263, ?, 196. Middle school: 1,971, 1,726, 245. High school: 2,807, 2,688, 119. Vocational school: 216, 192, 24."
+    },
+    {
+     "id": "E4-Q99",
+     "kind": "q",
+     "n": 99,
+     "stem": "Your department has a set amount of money that it spends on fuel for each of five trucks: a small brush truck, a heavy brush truck, a ladder truck, a fire engine, and a cascade unit. Last year, 17 percent of that budget paid for fuel in the small brush truck; 22 percent paid for fuel in the heavy brush truck; 13 percent paid for fuel in the ladder truck; 36 percent paid for fuel in the engine. What percentage paid for fuel in the cascade unit?",
+     "choices": [
+      "12 percent",
+      "14 percent",
+      "17 percent",
+      "18 percent",
+      "20 percent"
+     ],
+     "directions": "Please calculate the correct answers to the following questions."
+    },
+    {
+     "id": "E4-Q100",
+     "kind": "q",
+     "n": 100,
+     "stem": "You inspect an office building with a floor area of 42,000 square feet. According to the fire code, the office building should have one 10-pound ABC dry chemical fire extinguisher for every 6,000 square feet of floor area. The office building currently has four fire extinguishers. How many more must it purchase?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "none"
+     ]
+    },
+    {
+     "id": "E4-Q101",
+     "kind": "q",
+     "n": 101,
+     "stem": "Use the table below to determine which statement most accurately describes the relationship between the number of hoses firefighters load onto a truck and the time required to load them. Number of Hoses Total Time 34 seconds 1 minute, 8 seconds 1 minute, 42 seconds 2 minutes, 16 seconds",
+     "choices": [
+      "As the time increases by 34 seconds, firefighters are able to load an additional hose onto the truck.",
+      "As the time increases by 34 seconds, firefighters are able to double the number of hoses they load onto the truck.",
+      "As the number of hoses increases by 1, the time required to load them doubles.",
+      "As the number of hoses increases by 1, the time required to load them decreases.",
+      "As the number of hoses increases by 1, the time required to load them triples."
+     ],
+     "table": {
+      "head": [
+       "Number of Hoses",
+       "Total Time"
+      ],
+      "rows": [
+       [
+        "1",
+        "34 seconds"
+       ],
+       [
+        "2",
+        "1 minute, 8 seconds"
+       ],
+       [
+        "3",
+        "1 minute, 42 seconds"
+       ],
+       [
+        "4",
+        "2 minutes, 16 seconds"
+       ]
+      ]
+     },
+     "svg": "E4-Q101.svg"
+    },
+    {
+     "id": "E4-Q102",
+     "kind": "q",
+     "n": 102,
+     "stem": "Use the table below to determine which statement most accurately describes the relationship between the distance from a heavy load to the pivot point of a lever (in feet) and the force required to lift the load (in pounds). Distance from Load to Pivot Point Force Required to Lift Load 1 foot 40 pounds 2 feet 100 pounds 3 feet 200 pounds 4 feet 400 pounds",
+     "choices": [
+      "After the first foot, as the number of feet increases by 1, the force required to lift the load triples.",
+      "After the first foot, as the number of feet increases by 1, the force required to lift the load decreases.",
+      "After the first foot, as the number of feet increases by 1, the force required to lift the load increases by half.",
+      "After the first foot, as the number of feet increases by 1, the force required to lift the load doubles.",
+      "After the first foot, as the number of feet increases by 1, the force required to lift the load increases by 75 percent."
+     ],
+     "svg": "E4-Q102.svg"
+    },
+    {
+     "id": "E4-Q103",
+     "kind": "q",
+     "n": 103,
+     "stem": "Canonburg Fire Department responded to 55 calls in January, 47 calls in February, 53 calls in March, and 49 calls in April. Based on the department’s average number of calls each month, about how many calls can Canonburg Fire Department expect in May?",
+     "choices": [
+      "41",
+      "43",
+      "48",
+      "51",
+      "58"
+     ]
+    },
+    {
+     "id": "E4-Q104",
+     "kind": "q",
+     "n": 104,
+     "stem": "Firefighter O’Hare responded to 48 fires last month. At 12 fires, he manned the nozzle. At 27 fires, he conducted search and rescue operations. At 9 fires, he created ventilation. At what percentage of the fires did Firefighter O’Hare perform tasks other than manning the nozzle?",
+     "choices": [
+      "9 percent",
+      "25 percent",
+      "36 percent",
+      "55 percent",
+      "75 percent"
+     ]
+    },
+    {
+     "id": "E4-Q105",
+     "kind": "q",
+     "n": 105,
+     "stem": "Nylon rope will melt at 480°F. Polyethylene rope will melt at 275°F. How many times hotter must the temperature be for a nylon rope to melt than for a polyethylene rope to melt? Round your answer to the nearest tenth.",
+     "choices": [
+      "0.4",
+      "0.6",
+      "1.6",
+      "1.7",
+      "2.7"
+     ]
+    }
+   ]
+  }
+ ]
+}

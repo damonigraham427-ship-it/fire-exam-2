@@ -1,0 +1,1519 @@
+{
+ "exam": 1,
+ "title": "Practice Exam 1",
+ "sections": [
+  {
+   "name": "Part 2: Verbal Expression",
+   "pages": [
+    {
+     "id": "E1-Q31",
+     "kind": "q",
+     "n": 31,
+     "stem": "For a fire to continue burning, it needs __________, heat, and fuel.",
+     "choices": [
+      "oxigen",
+      "oxigin",
+      "oxygen",
+      "oxygin"
+     ],
+     "directions": "Directions: This section tests your verbal expression skills. Read each question and choose the answer that most correctly answers it. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice. For questions 31–33, choose the word that is spelled correctly to complete the following sentences."
+    },
+    {
+     "id": "E1-Q32",
+     "kind": "q",
+     "n": 32,
+     "stem": "When entering a burning structure, look for an open door or window before resorting to __________ entry.",
+     "choices": [
+      "forcible",
+      "forcable",
+      "forsible",
+      "forsable"
+     ]
+    },
+    {
+     "id": "E1-Q33",
+     "kind": "q",
+     "n": 33,
+     "stem": "Overloading an __________ socket can result in a fire.",
+     "choices": [
+      "electricel",
+      "elektrical",
+      "elektricle",
+      "electrical"
+     ]
+    },
+    {
+     "id": "E1-Q34",
+     "kind": "q",
+     "n": 34,
+     "stem": "By inserting wooden wedges into the loop of a sprinkler head assembly, firefighters can impede the deluge of water that occurs when a sprinkler system is actavated and prevent water damage.",
+     "choices": [
+      "assembly",
+      "impede",
+      "deluge",
+      "actavated"
+     ],
+     "directions": "For questions 34–35, please identify which of the underlined words is spelled incorrectly."
+    },
+    {
+     "id": "E1-Q35",
+     "kind": "q",
+     "n": 35,
+     "stem": "Vaporization is the transformation of a liquid to its gasious state. It occurs when molecules of the substance escape from the liquid’s surface and rise into the atmosphere.",
+     "choices": [
+      "transformation",
+      "gasious",
+      "molecules",
+      "atmosphere"
+     ]
+    },
+    {
+     "id": "E1-Q36",
+     "kind": "q",
+     "n": 36,
+     "stem": "Department 61 __________ fire code inspections at local businesses starting next week.",
+     "choices": [
+      "performs",
+      "will perform",
+      "performed",
+      "has performed"
+     ],
+     "directions": "Choose the appropriate word or phrase to complete the following sentences."
+    },
+    {
+     "id": "E1-Q37",
+     "kind": "q",
+     "n": 37,
+     "stem": "The firefighters from the local volunteer fire department hold a golf tournament each summer to raise money for __________ station.",
+     "choices": [
+      "there",
+      "their",
+      "they",
+      "they’re"
+     ]
+    },
+    {
+     "id": "E1-Q38",
+     "kind": "q",
+     "n": 38,
+     "stem": "A tanker truck bearing two hazardous materials placards __________ in an accident on the interstate.",
+     "choices": [
+      "were involved",
+      "involved",
+      "was involved",
+      "had been involve"
+     ]
+    },
+    {
+     "id": "E1-Q39",
+     "kind": "q",
+     "n": 39,
+     "stem": "The department made __________ decision regarding the equipment that needed to be replaced.",
+     "choices": [
+      "their",
+      "its",
+      "our",
+      "them"
+     ]
+    },
+    {
+     "id": "E1-Q40",
+     "kind": "q",
+     "n": 40,
+     "stem": "Chief Redding posted the new schedule __________ the bulletin board in the conference room.",
+     "choices": [
+      "to",
+      "from",
+      "at",
+      "for"
+     ]
+    },
+    {
+     "id": "E1-Q41",
+     "kind": "q",
+     "n": 41,
+     "stem": "Any lapse in fire department safety standards might jeopardize firefighters on duty.",
+     "choices": [
+      "relieve",
+      "endanger",
+      "criticize",
+      "defend"
+     ],
+     "directions": "For questions 41–44, choose the word has nearly the same meaning as the word in italics."
+    },
+    {
+     "id": "E1-Q42",
+     "kind": "q",
+     "n": 42,
+     "stem": "The investigator began to scrutinize the burned building for any evidence of arson.",
+     "choices": [
+      "report",
+      "abandon",
+      "contest",
+      "examine"
+     ]
+    },
+    {
+     "id": "E1-Q43",
+     "kind": "q",
+     "n": 43,
+     "stem": "Concerned neighbors rushed to the house fire and tried to interrogate firefighters about what had happened.",
+     "choices": [
+      "question",
+      "assist",
+      "encourage",
+      "educate"
+     ]
+    },
+    {
+     "id": "E1-Q44",
+     "kind": "q",
+     "n": 44,
+     "stem": "Months of tough training were required to make the rookie firefighters proficient at their tasks.",
+     "choices": [
+      "alert",
+      "restricted",
+      "weary",
+      "skilled"
+     ]
+    },
+    {
+     "id": "E1-Q45",
+     "kind": "q",
+     "n": 45,
+     "stem": "Using fire trucks in parades may help a community notice and to appreciate the presence of the local fire department.",
+     "choices": [
+      "community notice and to appreciate to the presence",
+      "community notice and appreciate the presence",
+      "community notice, and to appreciate, the presence",
+      "community, notice and appreciate, the presence"
+     ],
+     "directions": "For questions 45–47, choose the phrase that would best replace the underlined part of the sentence."
+    },
+    {
+     "id": "E1-Q46",
+     "kind": "q",
+     "n": 46,
+     "stem": "The most successful firefighters, they should have a basic knowledge of emergency medical care to help victims.",
+     "choices": [
+      "firefighters they should have",
+      "firefighters, should have",
+      "firefighters should have",
+      "firefighters that should have"
+     ]
+    },
+    {
+     "id": "E1-Q47",
+     "kind": "q",
+     "n": 47,
+     "stem": "Fire prevention inspections, and fire safety talks, are important ways for firefighters to help prevent future emergencies.",
+     "choices": [
+      "inspections and fire safety talks, are important ways",
+      "inspections and fire safety talks; are important ways",
+      "inspections and fire safety talks is an important way",
+      "inspections and fire safety talks are important ways"
+     ]
+    },
+    {
+     "id": "E1-Q48",
+     "kind": "q",
+     "n": 48,
+     "stem": "Most fire departments judge firefighting candidates by a set list of __________ having to do with their abilities.",
+     "choices": [
+      "criteria",
+      "complaints",
+      "annotations",
+      "emergencies"
+     ],
+     "directions": "For questions 48–50, choose the word that best completes the sentence."
+    },
+    {
+     "id": "E1-Q49",
+     "kind": "q",
+     "n": 49,
+     "stem": "Donations of time and money by local people were __________ in helping the small-town fire company operate.",
+     "choices": [
+      "residual",
+      "superficial",
+      "instrumental",
+      "controversial"
+     ]
+    },
+    {
+     "id": "E1-Q50",
+     "kind": "q",
+     "n": 50,
+     "stem": "The Springfield Fire Department recently __________ its new fire engine with a new rescue vehicle.",
+     "choices": [
+      "complicated",
+      "complemented",
+      "advanced",
+      "adjoined"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Memory Materials (Appendix)",
+   "pages": [
+    {
+     "id": "E1-M1",
+     "kind": "reading",
+     "title": "Water emergencies",
+     "text": "Firefighters respond to all manner of emergencies — motor vehicle accidents, wildland fires, and structure fires, just to name a few. Sometimes they assist ambulance personnel or police officers in transporting patients or directing traffic. Often they must rescue victims from dangerous situations, such as a burning building or a crushed vehicle. At many of these emergency scenes, firefighters use water from hoses to douse flames or to wash debris from a roadway. But what if you’re called to respond to an emergency in the water?\n\nWater emergencies can occur anywhere. Don’t think that just because you live in a relatively dry area that you don’t have to worry about water rescues. Water emergencies can occur in rivers, lakes, streams, ponds, and even swimming pools. Because fire departments may be dispatched to respond to a wide variety of water emergencies, it’s important to understand the different types of emergencies and the variety of methods you can use to help victims.\n\nTwo types of water emergencies are rescues and recoveries. A rescue typically involves a live victim — someone who is struggling in the water and needs help. A person who cannot swim and has fallen from a boat into a river is an example of a victim in need of a water rescue. A toddler who has fallen into a swimming pool is another example. The term recovery usually applies when firefighters must retrieve the remains of a person who has died as the result of a water emergency.\n\nWhen participating in water rescues, you’ll need to wear the proper equipment. Standard personal protective equipment, or PPE, is much too bulky to wear in the water. Rather, you’ll need to wear a helmet specifically designed for water rescues and a personal flotation device, or PFD. In addition, your department may require that you wear a thermal protective suit, called a dry suit, which protects your entire body except for your head and sometimes your feet when working in the water. It’s especially important to wear such a suit when working in or around cold water and ice, because it can prevent hypothermia. Hypothermia refers to a significant drop in body temperature.\n\nFirefighters use several methods to rescue victims from the water, depending on the conditions of the emergency. These methods (in order of preference) are as follows: reach, throw, row, and go. In the reach method, you extend a tool with a long handle, such as a pike pole or even the pole of a rake, toward a victim in need of rescue. If the victim is able, he or she can grab the pole, and you can pull him or her to safety. The reach method typically works only when the victim is close. In the throw method, you toss a flotation device with an attached rope, such as a life preserver or an inner tube, to the victim. If the victim is able, he or she can hold on to the flotation device and keep his or her head above water as you use the rope to pull him or her to safety.\n\nAs you might have guessed, the row method involves a boat, though not necessarily a rowboat. With this method, you maneuver a boat to the victim. When you reach the victim, you pull him or her into the boat and return safely to shore.\n\nThe last method is the go method. The go method requires you to swim to the victim’s aid. You hold on to the victim and try to keep his or her head above water as you swim back to shore, dragging the victim with you. Firefighters resort to the go method only when another method won’t work, because it has the potential to result in two drowning victims: the original victim and the rescuer."
+    },
+    {
+     "id": "E1-M2",
+     "kind": "illustration",
+     "title": "Davis Street fire scene",
+     "svg": "APP1-A.svg"
+    }
+   ]
+  },
+  {
+   "name": "Part 3: Observation and Memory",
+   "pages": [
+    {
+     "id": "E1-Q51",
+     "kind": "q",
+     "n": 51,
+     "stem": "What is firefighters’ preferred order for the different water rescue methods?",
+     "choices": [
+      "go, row, throw, reach",
+      "throw, go, reach, row",
+      "reach, throw, row, go",
+      "row, go, reach, throw"
+     ],
+     "directions": "Directions: This section tests your observation and memory skills. In this section, you’ll need a timer and a partner. Follow the directions before each passage or image in this section. Listening and memory. Directions for questions 51–60: In this part, you’ll be tested on your listening and memory skills, including your ability to hear, understand, and interpret information. Ask a partner to read aloud the passage in the appendix about water emergencies. DO NOT READ THE PASSAGE YOURSELF. DO NOT TAKE NOTES DURING THE READING. Immediately after your partner has finished reading, answer questions 51–60 based only on what you can remember from the reading. Choose the answer that most correctly answers each question. You may look at the passage only when checking your answers at the completion of Practice Exam 1."
+    },
+    {
+     "id": "E1-Q52",
+     "kind": "q",
+     "n": 52,
+     "stem": "Which of the following is a situation that requires firefighters to conduct a water recovery?",
+     "choices": [
+      "A fisherman discovers the remains of a drowning victim in a pond.",
+      "A child overturns a kayak in a lake and is struggling to swim to shore.",
+      "A flash flood washes a victim into a river, where she holds a tree branch to stay afloat.",
+      "An elderly man swimming in a lake begins to experience symptoms of a heart attack."
+     ]
+    },
+    {
+     "id": "E1-Q53",
+     "kind": "q",
+     "n": 53,
+     "stem": "A firefighter swims to the middle of a lake to rescue a woman. What water rescue method is the firefighter using?",
+     "choices": [
+      "reach",
+      "throw",
+      "row",
+      "go"
+     ]
+    },
+    {
+     "id": "E1-Q54",
+     "kind": "q",
+     "n": 54,
+     "stem": "What is hypothermia?",
+     "choices": [
+      "a suit that protects the human body in water",
+      "a drop in body temperature",
+      "a flotation device",
+      "a method used to rescue victims from water"
+     ]
+    },
+    {
+     "id": "E1-Q55",
+     "kind": "q",
+     "n": 55,
+     "stem": "All of the following are appropriate for water rescue EXCEPT a",
+     "choices": [
+      "specially designed helmet.",
+      "personal flotation device.",
+      "standard set of PPE.",
+      "dry suit. Visual Memory"
+     ]
+    },
+    {
+     "id": "E1-Q56",
+     "kind": "q",
+     "n": 56,
+     "stem": "The purpose of a dry suit is to",
+     "choices": [
+      "warm up a victim suffering from hypothermia.",
+      "protect the body when working in the water.",
+      "serve as a flotation device for drowning victims.",
+      "protect standard PPE during water rescues."
+     ]
+    },
+    {
+     "id": "E1-Q57",
+     "kind": "q",
+     "n": 57,
+     "stem": "Tossing a lifeguard’s rescue can with an attached rope to a struggling swimmer is an example of the",
+     "choices": [
+      "reach method.",
+      "throw method.",
+      "row method.",
+      "go method."
+     ]
+    },
+    {
+     "id": "E1-Q58",
+     "kind": "q",
+     "n": 58,
+     "stem": "The purpose of a PFD is to",
+     "choices": [
+      "keep a person in the water afloat.",
+      "prevent hypothermia in cold water.",
+      "protect the head during water rescues.",
+      "reach the victim of a water emergency."
+     ]
+    },
+    {
+     "id": "E1-Q59",
+     "kind": "q",
+     "n": 59,
+     "stem": "If firefighters cannot extend a tool far enough to reach a victim in need of water rescue, their next step would most likely be to",
+     "choices": [
+      "ask a passing boater to help the victim.",
+      "swim to the victim’s aid.",
+      "use a boat to reach the victim.",
+      "toss a life preserver to the victim."
+     ]
+    },
+    {
+     "id": "E1-Q60",
+     "kind": "q",
+     "n": 60,
+     "stem": "What is the main risk associated with the go method?",
+     "choices": [
+      "The rescuer may end up with hypothermia.",
+      "The rescuer won’t reach the victim in time.",
+      "The rescuer could easily become a victim.",
+      "The rescuer can’t stay in the water very long."
+     ]
+    },
+    {
+     "id": "E1-Q61",
+     "kind": "q",
+     "n": 61,
+     "stem": "Which building or buildings in the drawing are made of brick?",
+     "choices": [
+      "Midtown Movies only",
+      "Midtown Movies and Davis Street Apartments",
+      "Belle Maria Dance Studio only",
+      "Davis Street Apartments and Belle Maria Dance Studio"
+     ],
+     "directions": "Visual Memory. Directions for questions 61–70: In this part, you’ll be tested on your observational and memory skills, including your ability to see, understand, and interpret information. Study the Davis Street fire scene in the appendix for 5 minutes. DO NOT TAKE NOTES ABOUT THE IMAGE AS YOU STUDY IT. At the end of 5 minutes, answer questions 61–70 based only on what you can remember from the image. DO NOT LOOK AT THE IMAGE AS YOU ANSWER THE QUESTIONS. Choose the answer that most correctly answers each question. You may look at the image only when checking your answers at the completion of Practice Exam 1. Set your timer for 5 minutes and begin studying the image.",
+     "svg": "E1-Q61.svg"
+    },
+    {
+     "id": "E1-Q62",
+     "kind": "q",
+     "n": 62,
+     "stem": "The greatest number of bystanders is located near",
+     "choices": [
+      "the trees.",
+      "the car.",
+      "Troy’s Hardware.",
+      "Midtown Movies."
+     ]
+    },
+    {
+     "id": "E1-Q63",
+     "kind": "q",
+     "n": 63,
+     "stem": "The fire appears to be concentrated in which part of Belle Maria Dance Studio?",
+     "choices": [
+      "the roof",
+      "the first floor",
+      "the northwest corner",
+      "the southeast corner"
+     ]
+    },
+    {
+     "id": "E1-Q64",
+     "kind": "q",
+     "n": 64,
+     "stem": "How many front windows does Belle Maria Dance Studio have?",
+     "choices": [
+      "3",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "id": "E1-Q65",
+     "kind": "q",
+     "n": 65,
+     "stem": "The parked vehicle is facing",
+     "choices": [
+      "the viewer.",
+      "the fire.",
+      "Midtown Movies.",
+      "Troy’s Hardware."
+     ]
+    },
+    {
+     "id": "E1-Q66",
+     "kind": "q",
+     "n": 66,
+     "stem": "How many visible ground-level entrances does the Belle Maria Dance Studio have?",
+     "choices": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "svg": "E1-Q66.svg"
+    },
+    {
+     "id": "E1-Q67",
+     "kind": "q",
+     "n": 67,
+     "stem": "Flames are visible in how many windows of the Belle Maria Dance Studio?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    {
+     "id": "E1-Q68",
+     "kind": "q",
+     "n": 68,
+     "stem": "Which building has the most visible windows?",
+     "choices": [
+      "Davis Street Apartments",
+      "Belle Maria Dance Studio",
+      "Troy’s Hardware",
+      "Midtown Movies"
+     ]
+    },
+    {
+     "id": "E1-Q69",
+     "kind": "q",
+     "n": 69,
+     "stem": "How many people are standing by the car?",
+     "choices": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "id": "E1-Q70",
+     "kind": "q",
+     "n": 70,
+     "stem": "Which is the tallest building in the picture?",
+     "choices": [
+      "Davis Street Apartments",
+      "Belle Maria Dance Studio",
+      "Troy’s Hardware",
+      "Midtown Movies"
+     ],
+     "svg": "E1-Q70.svg"
+    }
+   ]
+  },
+  {
+   "name": "Part 4: Spatial Orientation",
+   "pages": [
+    {
+     "id": "E1-Q71",
+     "kind": "q",
+     "n": 71,
+     "stem": "A fire truck faces east when it leaves the fire department. The driver makes a right onto Prince St., a left onto Brian Rd., another left onto Baron Blvd., and a right onto Bailey Ave. From there, the driver makes a right into the parking lot of the church. What direction is the fire truck facing?",
+     "choices": [
+      "north",
+      "south",
+      "east",
+      "west"
+     ],
+     "directions": "Directions: This section tests your spatial orientation skills. Follow the directions before each map, floor plan, or image. Then read each question and choose the answer that most correctly answers it. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice. You may look at the image as often as you’d like as you answer the questions. Use the following town map to answer questions 71–75.",
+     "svg": "E1-Q75.svg"
+    },
+    {
+     "id": "E1-Q72",
+     "kind": "q",
+     "n": 72,
+     "stem": "The fire engine is traveling north on Chance Ct. when it is dispatched to respond to an activated fire alarm at the pharmacy near the hospital. What is the most direct legal route the engine can take to get to the pharmacy?",
+     "choices": [
+      "Turn east on Kira Ave., turn north on Baron Blvd., turn east on Shelby St., and arrive at the pharmacy.",
+      "Turn west on Kira Ave., turn north on Mazie Way, turn west on Brian Rd., turn north on Prince St., turn southeast on King Blvd., turn north on Baron Blvd., turn east on Shelby St., and arrive at the pharmacy.",
+      "Turn east on Kira Ave., turn north on Baron Blvd., turn northwest on King Blvd., turn east on Shelby St., and arrive at the pharmacy.",
+      "Turn west on Kira Ave., turn north on Mazie Way, turn east on Brian Rd., turn north on Baron Blvd., turn east on Shelby St., and arrive at the pharmacy."
+     ],
+     "svg": "E1-Q75.svg"
+    },
+    {
+     "id": "E1-Q73",
+     "kind": "q",
+     "n": 73,
+     "stem": "A building is bordered by Kira Ave. to the south, Mazie Way to the west, Brian Rd. to the north, and Baron Blvd. to the east. What is the building?",
+     "choices": [
+      "the post office",
+      "the café",
+      "the library",
+      "the dog park"
+     ],
+     "svg": "E1-Q75.svg"
+    },
+    {
+     "id": "E1-Q74",
+     "kind": "q",
+     "n": 74,
+     "stem": "The townhouses have a parking lot with one entrance/exit on the western side of Lily St. You live in the townhouses and work for the fire department as a firefighter. Today you have to stop at the post office on your way to work. If you leave from the parking lot of the townhouses, what is the most direct legal route you can take to go by the post office on your way to work?",
+     "choices": [
+      "Turn right on Lily St. Turn right on Shelby St. Turn left on Prince St.",
+      "Turn right on Lily St. Turn left on Shelby St. Turn right on Baron Blvd. Turn right on Kira Ave. Turn right on Prince St.",
+      "Turn right on Lily St. Turn left on Shelby St. Turn right on Baron Blvd. Turn right on Kira Ave. Turn right on Mazie Way. Turn right on Brian Rd. Turn left on King Blvd. Turn left on Shelby St. Turn left on Prince St.",
+      "Turn right on Lily St. Turn right on Shelby St. Turn left on King Blvd. Turn right on Brian Rd. Turn left on Mazie Way. Turn left on Kira St. Turn left on Baron Blvd. Turn left on Shelby St. Turn left on Prince St."
+     ],
+     "svg": "E1-Q75.svg"
+    },
+    {
+     "id": "E1-Q75",
+     "kind": "q",
+     "n": 75,
+     "stem": "A location on the map is northwest of the church, southwest of the hospital, southeast of the townhouses, west of the mall, and directly north of the library. What is the location?",
+     "choices": [
+      "the pond",
+      "the dog park",
+      "the grocery",
+      "the fire department"
+     ],
+     "svg": "E1-Q75.svg"
+    },
+    {
+     "id": "E1-Q76",
+     "kind": "q",
+     "n": 76,
+     "stem": "A dryer fire occurs in the closet/laundry area of apartment A. A firefighter approaches apartment A from the hall. How many doors must she walk through to reach the dryer?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "directions": "Use the following floor plan to answer questions 76–79.",
+     "svg": "E1-Q75.svg"
+    },
+    {
+     "id": "E1-Q77",
+     "kind": "q",
+     "n": 77,
+     "stem": "How many windows does apartment A have?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "svg": "E1-Q75.svg"
+    },
+    {
+     "id": "E1-Q78",
+     "kind": "q",
+     "n": 78,
+     "stem": "A firefighter enters apartment A from the hall door. The kitchen opening is to his right and the closet is to his left. He walks to the next door on his left, enters a room, and then enters the first door on his left. Where is the firefighter?",
+     "choices": [
+      "the dining/living room",
+      "the bedroom",
+      "the bathroom",
+      "the closet/laundry"
+     ],
+     "svg": "E1-Q75.svg"
+    },
+    {
+     "id": "E1-Q79",
+     "kind": "q",
+     "n": 79,
+     "stem": "How many doors, excluding the opening into the kitchen, does apartment A have?",
+     "choices": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "svg": "E1-Q75.svg"
+    },
+    {
+     "id": "E1-Q80",
+     "kind": "q",
+     "n": 80,
+     "stem": "Based on the picture of the house, which of the following images shows the floor plan for the first floor of the house? Use the following image to answer question 80.",
+     "choices": [],
+     "directions": "Use the following image to answer question 80.",
+     "svg": "E1-Q80.svg"
+    },
+    {
+     "id": "E1-Q81",
+     "kind": "q",
+     "n": 81,
+     "stem": "If a fire occurred in office 4, what would be the most direct route for the occupants of office 4 to exit the building?",
+     "choices": [
+      "Leave office 4, turn left into hall 1, pass through the lobby, and exit through the front entrance. .",
+      "Leave office 4, turn left into hall 1, cut through the conference room, turn left into hall 3, pass through the cafeteria, and exit through the cafeteria entrance.",
+      "Leave office 4, go straight down hall 2, turn left into hall 3, pass through the cafeteria, and exit through the cafeteria doors.",
+      "Leave office 4, go straight down hall 2, turn left into hall 3, pass through the conference room, turn right in hall 1, pass through the lobby, and exit through the front entrance."
+     ],
+     "directions": "Use the following floor plan to answer questions 81–90.",
+     "svg": "E1-Q87.svg"
+    },
+    {
+     "id": "E1-Q82",
+     "kind": "q",
+     "n": 82,
+     "stem": "Which two standpipes would firefighters most likely use to put out a fire in the conference room?",
+     "choices": [
+      "A and B",
+      "A and C",
+      "C and D",
+      "A and D"
+     ],
+     "svg": "E1-Q87.svg"
+    },
+    {
+     "id": "E1-Q83",
+     "kind": "q",
+     "n": 83,
+     "stem": "If a firefighter walked down hall 1 from the lobby, how many doors would he or she pass before reaching standpipe B?",
+     "choices": [
+      "4",
+      "7",
+      "8",
+      "9"
+     ],
+     "svg": "E1-Q87.svg"
+    },
+    {
+     "id": "E1-Q84",
+     "kind": "q",
+     "n": 84,
+     "stem": "How many windows does the office building have?",
+     "choices": [
+      "13",
+      "18",
+      "22",
+      "25"
+     ],
+     "svg": "E1-Q87.svg"
+    },
+    {
+     "id": "E1-Q85",
+     "kind": "q",
+     "n": 85,
+     "stem": "You are fighting a fire in the office building, and visibility is near zero. You’re standing by standpipe B and have to make your way toward the northern exit from the building. You place your right hand on the wall by standpipe B and proceed down hall 2, counting doors as you go. If you keep your right hand against the wall the whole time, how many doors should you count before you reach the northern exit?",
+     "choices": [
+      "7",
+      "8",
+      "10",
+      "11"
+     ],
+     "svg": "E1-Q87.svg"
+    },
+    {
+     "id": "E1-Q86",
+     "kind": "q",
+     "n": 86,
+     "stem": "A fire breaks out in the southwestern corner of the conference room. Which rooms are in the most immediate danger from the fire?",
+     "choices": [
+      "the cafeteria and the lobby",
+      "offices 12 and 17",
+      "the lavatory and office 11",
+      "the cafeteria and the lounge"
+     ],
+     "svg": "E1-Q87.svg"
+    },
+    {
+     "id": "E1-Q87",
+     "kind": "q",
+     "n": 87,
+     "stem": "Your fire department responds to a call for an activated fire alarm at the office building. You arrive on scene and you enter the building through the northern entrance, make a left, and proceed to the third door on your right. Where in the building are you?",
+     "choices": [
+      "the cafeteria",
+      "office 6",
+      "office 9",
+      "office 14"
+     ],
+     "svg": "E1-Q87.svg"
+    },
+    {
+     "id": "E1-Q88",
+     "kind": "q",
+     "n": 88,
+     "stem": "A fire in office 12 has spread into hall 3. What is the safest route to exit the building for the occupants of office 8?",
+     "choices": [
+      "Make a left into hall 3, a right into hall 2, a right into hall 1, pass through the conference room from hall 1 to hall 3, and go out the northern entrance.",
+      "Make a right into hall 3 and go out the northern entrance.",
+      "Make a left into hall 3, a right into hall 2, a right into hall 1, pass through the lobby, and go out the front entrance.",
+      "Make a right into hall 3, pass through the conference room from hall 3 to hall 1, make a right into the lobby, and go out the front entrance."
+     ],
+     "svg": "E1-Q87.svg"
+    },
+    {
+     "id": "E1-Q89",
+     "kind": "q",
+     "n": 89,
+     "stem": "Fire in hall 1 has blocked the door of office 16, trapping a firefighter. To escape, the firefighter will have to breach a wall with a sledgehammer. Which would be the best location for the firefighter to make the hole?",
+     "choices": [
+      "the middle of the wall between offices 16 and 17",
+      "the front corner of the wall where offices 15 and 16 meet",
+      "the middle of the wall between offices 13 and 16",
+      "the front corner of the wall where offices 16 and 17 meet"
+     ],
+     "svg": "E1-Q87.svg"
+    },
+    {
+     "id": "E1-Q90",
+     "kind": "q",
+     "n": 90,
+     "stem": "If a fire occurred near the vending machines, which of the following would be the safest exit for the occupants of all the offices in the building?",
+     "choices": [
+      "the front entrance",
+      "the cafeteria entrance",
+      "the window of office 5",
+      "the northern entrance"
+     ],
+     "svg": "E1-Q87.svg"
+    }
+   ]
+  },
+  {
+   "name": "Part 5: Reasoning and Judgment",
+   "pages": [
+    {
+     "id": "E1-Q91",
+     "kind": "q",
+     "n": 91,
+     "stem": "According to the information about ladders, if Firefighter Greene has been instructed to climb to the roof on a onestory home and cut a hole to vent out smoke and flames, which two ladders would he use?",
+     "choices": [
+      "wall and folding",
+      "extension and roof",
+      "extension and folding",
+      "wall and roof"
+     ],
+     "directions": "Directions: This section tests your reasoning and judgment skills. Read each question and choose the answer that most correctly answers it. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice. Use the following information to answer questions 91–92.",
+     "passage": "The following are some common ladders used by fire personnel and their main purposes:\n\n✓ Wall (single) ladder: A wall ladder, also called a single ladder, is a basic ladder that contains only one section. The length of a wall ladder cannot be adjusted. Its main purpose is to access windows or roofs of one- and two-story homes quickly.\n\n✓ Roof ladder: A roof ladder is a single ladder with a set of folding hooks at the top. The ladder is designed to lie flat against the roof, and the hooks go over the peak of the roof and secure the ladder in place. Its main purpose is to help firefighters keep their footing while working on a roof.\n\n✓ Folding ladder: A folding ladder is a type of single ladder, but its rungs have hinges that allow it to fold so that the two beams can rest against each other. Firefighters use folding ladders mainly when they have to travel through narrow corridors or tight spaces.\n\n✓ Extension ladder: An extension ladder contains two or more sections, including a bed section, which sits on the ground, and one or more fly sections, which can be raised to extend the overall length of the ladder. Its purpose is to allow firefighters to reach windows and roofs beyond the reach of a wall ladder."
+    },
+    {
+     "id": "E1-Q92",
+     "kind": "q",
+     "n": 92,
+     "stem": "While inspecting a home for fire, Firefighter Johnson must gain access to the attic through a small hole in the ceiling of a closet. To access the attic, Firefighter Johnson should use a(n)",
+     "choices": [
+      "single ladder.",
+      "folding ladder.",
+      "roof ladder.",
+      "extension ladder."
+     ],
+     "passage": "The following are some common ladders used by fire personnel and their main purposes:\n\n✓ Wall (single) ladder: A wall ladder, also called a single ladder, is a basic ladder that contains only one section. The length of a wall ladder cannot be adjusted. Its main purpose is to access windows or roofs of one- and two-story homes quickly.\n\n✓ Roof ladder: A roof ladder is a single ladder with a set of folding hooks at the top. The ladder is designed to lie flat against the roof, and the hooks go over the peak of the roof and secure the ladder in place. Its main purpose is to help firefighters keep their footing while working on a roof.\n\n✓ Folding ladder: A folding ladder is a type of single ladder, but its rungs have hinges that allow it to fold so that the two beams can rest against each other. Firefighters use folding ladders mainly when they have to travel through narrow corridors or tight spaces.\n\n✓ Extension ladder: An extension ladder contains two or more sections, including a bed section, which sits on the ground, and one or more fly sections, which can be raised to extend the overall length of the ladder. Its purpose is to allow firefighters to reach windows and roofs beyond the reach of a wall ladder."
+    },
+    {
+     "id": "E1-Q93",
+     "kind": "q",
+     "n": 93,
+     "stem": "According to the information about the accident scene, which victim should you treat last?",
+     "choices": [
+      "the 5-year-old girl",
+      "the elderly man",
+      "the middle-aged woman",
+      "the middle-aged man"
+     ],
+     "directions": "Use the following information to answer questions 93–94.",
+     "passage": "You are the first responder at the scene of a motor vehicle accident. When you arrive, you see a red sedan, a blue pickup truck, and five victims. The red sedan appears to have swerved into the opposite lane and ended up in a head-on collision with the blue pickup. The following is a list of the victims:\n\n1. An elderly man: He is in the driver seat of a red sedan. He is slumped over the steering wheel and is not moving.\n\n2. A 5-year-old girl: She is buckled securely in a car seat in the backseat of the red sedan. She is sobbing uncontrollably but does not appear to have a mark on her.\n\n3. A middle-aged woman: She is standing next to the blue pickup. She complains of pain in her right arm, which shows obvious deformity.\n\n4. A middle-aged man: He is sitting in the driver’s seat of the blue pickup. A cut on his forehead is oozing blood. He complains of pain in his right ankle.\n\n5. A 12-year-old boy: He is sitting next to the man in the driver’s seat of the blue pickup. He has a minor cut on his chin.",
+     "svg": "E1-Q93.svg"
+    },
+    {
+     "id": "E1-Q94",
+     "kind": "q",
+     "n": 94,
+     "stem": "Determine the order in which you would help the victims of this motor vehicle accident.",
+     "choices": [
+      "1, 2, 3, 4, 5",
+      "1, 4, 3, 5, 2",
+      "2, 5, 3, 4, 1",
+      "4, 3, 5, 2, 1"
+     ],
+     "passage": "You are the first responder at the scene of a motor vehicle accident. When you arrive, you see a red sedan, a blue pickup truck, and five victims. The red sedan appears to have swerved into the opposite lane and ended up in a head-on collision with the blue pickup. The following is a list of the victims:\n\n1. An elderly man: He is in the driver seat of a red sedan. He is slumped over the steering wheel and is not moving.\n\n2. A 5-year-old girl: She is buckled securely in a car seat in the backseat of the red sedan. She is sobbing uncontrollably but does not appear to have a mark on her.\n\n3. A middle-aged woman: She is standing next to the blue pickup. She complains of pain in her right arm, which shows obvious deformity.\n\n4. A middle-aged man: He is sitting in the driver’s seat of the blue pickup. A cut on his forehead is oozing blood. He complains of pain in his right ankle.\n\n5. A 12-year-old boy: He is sitting next to the man in the driver’s seat of the blue pickup. He has a minor cut on his chin."
+    },
+    {
+     "id": "E1-Q95",
+     "kind": "q",
+     "n": 95,
+     "stem": "What is the logical order for putting on bunker gear?",
+     "choices": [
+      "6, 5, 4, 3, 2, 1",
+      "6, 3, 1, 4, 2, 5",
+      "4, 3, 2, 1, 6, 5",
+      "3, 2, 1, 4, 5, 6"
+     ],
+     "directions": "Use the following information to answer question 95.",
+     "passage": "Firefighters must be able to don (put on) their bunker gear very quickly when an emergency arises. The following are tips for successfully donning bunker gear, in no particular order:\n\n1. Ensure that your protective hood is around your neck, tuck the bottom of it under the collar of your coat, and zip your coat securely.\n\n2. Pull your hood up, place your helmet on your head, and fasten the chin strap.\n\n3. Remove the protective hood and gloves from your coat pocket and place them nearby for easy accessibility.\n\n4. Check SCBA cylinder pressure, gauges, and alarms, and then put on SCBA unit over your bunker coat.\n\n5. Once everything has been zipped, tightened, secured, and fastened, put on your gloves.\n\n6. Put on bunker gear including trousers, boots, and coat, but leave the coat unzipped."
+    },
+    {
+     "id": "E1-Q96",
+     "kind": "q",
+     "n": 96,
+     "stem": "Glove is to hand as __________ is to foot.",
+     "choices": [
+      "ankle",
+      "leg",
+      "injury",
+      "boot"
+     ],
+     "directions": "Choose the word that correctly completes the following analogies."
+    },
+    {
+     "id": "E1-Q97",
+     "kind": "q",
+     "n": 97,
+     "stem": "Chief is to fire station as principal is to __________.",
+     "choices": [
+      "student",
+      "teacher",
+      "school",
+      "friend"
+     ]
+    },
+    {
+     "id": "E1-Q98",
+     "kind": "q",
+     "n": 98,
+     "stem": "Based on this information, which of the following statements is true?",
+     "choices": [
+      "A Class ABC extinguisher can put any type of fire.",
+      "A Class B extinguisher can put out an electrical fire.",
+      "A Class ABC extinguisher can put out a wood fire.",
+      "A Class D extinguisher can put out a gas fire."
+     ],
+     "directions": "Use the following information to answer question 98.",
+     "passage": "A Class A extinguisher can put out a fire involving ordinary combustibles. A Class B extinguisher can put out a fire involving flammable liquids. A Class C extinguisher can put out a fire involving energized electrical equipment. A Class D extinguisher can put out a fire involving combustible metals."
+    },
+    {
+     "id": "E1-Q99",
+     "kind": "q",
+     "n": 99,
+     "stem": "1, 2, 3, __________, 8, 13, 21, ...",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "directions": "Choose the number that correctly completes each sequence."
+    },
+    {
+     "id": "E1-Q100",
+     "kind": "q",
+     "n": 100,
+     "stem": "1, 3, 9, 27, __________, 243, 729, ...",
+     "choices": [
+      "81",
+      "108",
+      "126",
+      "189"
+     ]
+    },
+    {
+     "id": "E1-Q101",
+     "kind": "q",
+     "n": 101,
+     "stem": "Based on the information, which of the following is true?",
+     "choices": [
+      "A piece of lumber will catch fire faster than a log.",
+      "Sawdust will catch fire faster than sanding dust.",
+      "A piece of lumber will catch fire faster than sawdust.",
+      "A log will catch fire faster than sanding dust."
+     ],
+     "directions": "Use the following information to answer question 101.",
+     "passage": "1. Sawdust requires more energy to ignite than sanding dust.\n\n2. A log requires the most energy to ignite.\n\n3. A piece of lumber requires more energy to ignite than sawdust."
+    },
+    {
+     "id": "E1-Q102",
+     "kind": "q",
+     "n": 102,
+     "stem": "Fire companies are dispatched to a fire. A tanker hauling gasoline has rolled over on the highway and caught fire. The driver of the tanker is badly burned and needs help. Which of the following companies will most likely respond to the fire?",
+     "choices": [
+      "truck, rescue, and brush companies",
+      "emergency medical, truck, and brush companies",
+      "hazardous materials, engine, and emergency medical companies",
+      "engine, truck, and emergency medical companies"
+     ],
+     "directions": "Use the following information to answer question 102.",
+     "passage": "A fire company is a group of fire personnel assigned to a particular type of apparatus. At minimum, a fire company consists of a company officer, a driver or an operator, and one or more firefighters. The following is a description of different types of fire companies:\n\n✓ Engine company: An engine company has large hose lines that are used to attack fires.\n\n✓ Truck company: A truck company is sometimes called a ladder company. This type of company provides access to the upper levels of a building. Firefighters working for this type of company also perform search and rescue, engage in forcible entry, and provide ventilation services.\n\n✓ Emergency medical company: This type of company is called upon to care for persons injured in fires.\n\n✓ Hazardous materials company: A hazardous materials company responds to fires and other incidents involving hazardous materials.\n\n✓ Rescue company: This type of company rescues persons trapped in fires. Firefighters working for this type of company may also rescue animals trapped in fires.\n\n✓ Brush company: A brush company is a fire company specializing in attacking wildfires. It aims to protect homes and buildings near brush fires."
+    },
+    {
+     "id": "E1-Q103",
+     "kind": "q",
+     "n": 103,
+     "stem": "C5, F10, I15, __________, 025, …",
+     "choices": [
+      "K10",
+      "M20",
+      "L20",
+      "P15"
+     ],
+     "directions": "Choose the letter and/or number that correctly completes the sequence."
+    },
+    {
+     "id": "E1-Q104",
+     "kind": "q",
+     "n": 104,
+     "stem": "21, 20, 18, 15, __________, 6, 0",
+     "choices": [
+      "11",
+      "12",
+      "8",
+      "3"
+     ]
+    },
+    {
+     "id": "E1-Q105",
+     "kind": "q",
+     "n": 105,
+     "stem": "Bravery is to courage as intelligence is to __________.",
+     "choices": [
+      "foolishness",
+      "daring",
+      "respect",
+      "aptitude"
+     ],
+     "directions": "Choose the word that correctly completes the following analogies."
+    },
+    {
+     "id": "E1-Q106",
+     "kind": "q",
+     "n": 106,
+     "stem": "Electricity is to wire as water is to __________.",
+     "choices": [
+      "wet",
+      "hose",
+      "extinguish",
+      "reservoir"
+     ]
+    },
+    {
+     "id": "E1-Q107",
+     "kind": "q",
+     "n": 107,
+     "stem": "",
+     "choices": [],
+     "directions": "Choose the image that correctly completes the sequence.",
+     "svg": "E1-Q107.svg"
+    },
+    {
+     "id": "E1-Q108",
+     "kind": "q",
+     "n": 108,
+     "stem": "",
+     "choices": [],
+     "svg": "E1-Q108.svg"
+    },
+    {
+     "id": "E1-Q109",
+     "kind": "q",
+     "n": 109,
+     "stem": "?",
+     "choices": [],
+     "svg": "E1-Q109.svg"
+    },
+    {
+     "id": "E1-Q110",
+     "kind": "q",
+     "n": 110,
+     "stem": "?",
+     "choices": [],
+     "svg": "E1-Q110.svg"
+    }
+   ]
+  },
+  {
+   "name": "Part 6: Performing Mathematical Calculations",
+   "pages": [
+    {
+     "id": "E1-Q111",
+     "kind": "q",
+     "n": 111,
+     "stem": "Firefighter McDonald has one 50-foot hose, two 75-foot hoses, and three 100-foot hoses. What is the average length of Firefighter McDonald’s hoses?",
+     "choices": [
+      "60 feet",
+      "83.3 feet",
+      "96.1 feet",
+      "100 feet"
+     ],
+     "directions": "Directions: This section tests your mathematical skills. Read each question and choose the answer that most correctly answers it. You may use scratch paper to figure out the answers, but you may NOT use a calculator. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice."
+    },
+    {
+     "id": "E1-Q112",
+     "kind": "q",
+     "n": 112,
+     "stem": "",
+     "choices": [
+      "6",
+      "18",
+      "20",
+      "60"
+     ],
+     "svg": "E1-Q112.svg"
+    },
+    {
+     "id": "E1-Q113",
+     "kind": "q",
+     "n": 113,
+     "stem": "A fire department received a grant of $7,200 to spend on new equipment. The department spent 80% of the grant money on a combination of helmets, hoods, gloves, and boots. How much money did the department spend on this equipment?",
+     "choices": [
+      "$1,440",
+      "$4,320",
+      "$5,760",
+      "$7,120"
+     ]
+    },
+    {
+     "id": "E1-Q114",
+     "kind": "q",
+     "n": 114,
+     "stem": "",
+     "choices": [
+      "",
+      "",
+      "4",
+      "8"
+     ],
+     "svg": "E1-Q114.svg"
+    },
+    {
+     "id": "E1-Q115",
+     "kind": "q",
+     "n": 115,
+     "stem": "Find the area of the triangle shown below. 8 in. 10 in.",
+     "choices": [
+      "20 square inches",
+      "40 square inches",
+      "60 square inches",
+      "80 square inches"
+     ],
+     "svg": "E1-Q115.svg"
+    },
+    {
+     "id": "E1-Q116",
+     "kind": "q",
+     "n": 116,
+     "stem": "What is the volume of a box measuring 7 feet long, 4 feet wide, and 2 feet high?",
+     "choices": [
+      "7 cubic feet",
+      "14 cubic feet",
+      "28 cubic feet",
+      "56 cubic feet"
+     ]
+    },
+    {
+     "id": "E1-Q117",
+     "kind": "q",
+     "n": 117,
+     "stem": "The fire engine is 8 miles from a structure fire. The engine travels at an average speed of 40 miles per hour (mph). How long will it take for the engine to arrive on scene?",
+     "choices": [
+      "5 minutes",
+      "10 minutes",
+      "12 minutes",
+      "15 minutes"
+     ]
+    },
+    {
+     "id": "E1-Q118",
+     "kind": "q",
+     "n": 118,
+     "stem": "A firefighter must use a salvage cover to protect the surface of a round table. If the table has a radius of 4 feet, approximately how big of an area does the salvage cover have to protect? (Round π to 3.14.)",
+     "choices": [
+      "6.3 square feet",
+      "19.7 square feet",
+      "39.5 square feet",
+      "50.2 square feet"
+     ]
+    },
+    {
+     "id": "E1-Q119",
+     "kind": "q",
+     "n": 119,
+     "stem": "What is written as a decimal?",
+     "choices": [
+      "0.333",
+      "0.350",
+      "0.375",
+      "0.380"
+     ],
+     "svg": "E1-Q119.svg"
+    },
+    {
+     "id": "E1-Q120",
+     "kind": "q",
+     "n": 120,
+     "stem": "Each story of an 8-story building is about 12 feet high. About how tall is the building?",
+     "choices": [
+      "20 feet",
+      "64 feet",
+      "96 feet",
+      "144 feet"
+     ]
+    },
+    {
+     "id": "E1-Q121",
+     "kind": "q",
+     "n": 121,
+     "stem": "Firefighter Paulson can run 1 mile in 8 minutes. How far can she run in 60 minutes at the same rate of speed?",
+     "choices": [
+      "8 miles",
+      "7.5 miles",
+      "6 miles",
+      "5.5 miles"
+     ]
+    },
+    {
+     "id": "E1-Q122",
+     "kind": "q",
+     "n": 122,
+     "stem": "Jorge needs to purchase 5 smoke detectors for his new home. He went shopping with $100 and returned home with $52.50. How much did each smoke detector cost?",
+     "choices": [
+      "$7.75",
+      "$8.25",
+      "$9.50",
+      "$10.15"
+     ]
+    },
+    {
+     "id": "E1-Q123",
+     "kind": "q",
+     "n": 123,
+     "stem": "Firefighter Jefferson weighs 165 pounds. When wearing all of his firefighting gear, he weighs 210 pounds. The self-contained breathing apparatus (SCBA) adds an additional 25 pounds. How much does Firefighter Jefferson weigh when wearing his firefighting gear and the SCBA?",
+     "choices": [
+      "250 pounds",
+      "245 pounds",
+      "235 pounds",
+      "220 pounds"
+     ]
+    },
+    {
+     "id": "E1-Q124",
+     "kind": "q",
+     "n": 124,
+     "stem": "There are 30 students in a firefighting class; 20 percent of the students are female. How many students are female?",
+     "choices": [
+      "6",
+      "10",
+      "14",
+      "20"
+     ]
+    },
+    {
+     "id": "E1-Q125",
+     "kind": "q",
+     "n": 125,
+     "stem": "",
+     "choices": [
+      "",
+      "",
+      "14",
+      "9"
+     ],
+     "svg": "E1-Q125.svg"
+    },
+    {
+     "id": "E1-Q126",
+     "kind": "q",
+     "n": 126,
+     "stem": "Firefighter Samuels needs to close off the perimeter of a rectangular building that has an area of 1,120 square feet. The front of the building measures 32 feet. How much caution tape will he need?",
+     "choices": [
+      "112 feet",
+      "142 feet",
+      "134 feet",
+      "167 feet"
+     ]
+    },
+    {
+     "id": "E1-Q127",
+     "kind": "q",
+     "n": 127,
+     "stem": "A wildland fire burns at a rate of of an acre per day. How many acres will burn in two weeks? (Change any improper fractions to mixed numbers.)",
+     "choices": [
+      "",
+      "15",
+      "",
+      "21"
+     ],
+     "svg": "E1-Q127.svg"
+    },
+    {
+     "id": "E1-Q128",
+     "kind": "q",
+     "n": 128,
+     "stem": "A volunteer fire department collects donations at 5 locations around town. At the end of the day, the total amounts collected are $150, $225, $340, $310, and $295. What was the average amount collected?",
+     "choices": [
+      "$205",
+      "$240",
+      "$258",
+      "$264"
+     ]
+    },
+    {
+     "id": "E1-Q129",
+     "kind": "q",
+     "n": 129,
+     "stem": "Convert to a mixed number.",
+     "choices": [],
+     "svg": "E1-Q129.svg"
+    },
+    {
+     "id": "E1-Q130",
+     "kind": "q",
+     "n": 130,
+     "stem": "How many cubic feet of water will a cylindrical tank with a radius of 2 feet and a height of 7 feet hold? (Round π to 3.14.)",
+     "choices": [
+      "98.23 cubic feet",
+      "97.14 cubic feet",
+      "87.92 cubic feet",
+      "86.29 cubic feet"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Part 7: Mechanical Aptitude",
+   "pages": [
+    {
+     "id": "E1-Q131",
+     "kind": "q",
+     "n": 131,
+     "stem": "Which tool would most likely be used to breach a wall during a fire?",
+     "choices": [],
+     "directions": "Directions: This section tests your mechanical aptitude. Read each question and choose the answer that most correctly answers it. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice.",
+     "svg": "E1-Q131.svg"
+    },
+    {
+     "id": "E1-Q132",
+     "kind": "q",
+     "n": 132,
+     "stem": "Which saw would a firefighter most likely use to cut up a large tree that has fallen across a roadway?",
+     "choices": [],
+     "svg": "E1-Q132.svg"
+    },
+    {
+     "id": "E1-Q133",
+     "kind": "q",
+     "n": 133,
+     "stem": "Which of the following tools would a firefighter use to pry open a door?",
+     "choices": [
+      "a crowbar",
+      "an axe",
+      "a wrench",
+      "a shovel"
+     ]
+    },
+    {
+     "id": "E1-Q134",
+     "kind": "q",
+     "n": 134,
+     "stem": "If gear 3 turns clockwise, which other gear(s) also move(s) clockwise?",
+     "choices": [
+      "gear 1",
+      "gear 2",
+      "gears 1 and 4",
+      "gears 2 and 4"
+     ],
+     "directions": "Use the following image to answer questions 134–135."
+    },
+    {
+     "id": "E1-Q135",
+     "kind": "q",
+     "n": 135,
+     "stem": "If gear 2 moves clockwise, which direction do gears 1 and 3 move?",
+     "choices": [
+      "Gears 1 and 3 move clockwise.",
+      "Gears 1 and 3 move counterclockwise.",
+      "Gear 1 moves clockwise and gear 3 moves counterclockwise.",
+      "Gear 1 moves counterclockwise and gear 3 moves clockwise."
+     ]
+    },
+    {
+     "id": "E1-Q136",
+     "kind": "q",
+     "n": 136,
+     "stem": "The purpose of a fixed pulley is to",
+     "choices": [
+      "change the direction of an applied force.",
+      "fasten two objects together and hold them in place.",
+      "gain a mechanical advantage when lifting heavy objects.",
+      "spread work over a longer distance so it requires less force."
+     ]
+    },
+    {
+     "id": "E1-Q137",
+     "kind": "q",
+     "n": 137,
+     "stem": "A firefighter has a lever with a fulcrum (or pivot point) 3 feet from the 75-pound box he wants to lift. The firefighter is standing at the other end of the lever, 6 feet from the fulcrum. How much force must the firefighter apply to the lever to lift the box?",
+     "choices": [
+      "25 pounds",
+      "37.5 pounds",
+      "50 pounds",
+      "61.5 pounds"
+     ]
+    },
+    {
+     "id": "E1-Q138",
+     "kind": "q",
+     "n": 138,
+     "stem": "If an extension spring stretches inch under a pull of 7 pounds, how many inches will the spring stretch under a pull of 49 pounds?",
+     "choices": [
+      "3.5 inches",
+      "7 inches",
+      "10.5 inches",
+      "14 inches"
+     ]
+    },
+    {
+     "id": "E1-Q139",
+     "kind": "q",
+     "n": 139,
+     "stem": "Look at the tool below. What is its purpose?",
+     "choices": [
+      "to open a fire hydrant",
+      "to tighten a screw in place",
+      "to break open a locked door",
+      "to hold something in place"
+     ]
+    },
+    {
+     "id": "E1-Q140",
+     "kind": "q",
+     "n": 140,
+     "stem": "Look at the tool below. What is the name of this tool?",
+     "choices": [
+      "Halligan tool",
+      "awl",
+      "pike pole",
+      "pick-head ax"
+     ]
+    },
+    {
+     "id": "E1-Q141",
+     "kind": "q",
+     "n": 141,
+     "stem": "Which tool would most likely be used to pierce a hole through a roof to give a firefighter a good starting point for cutting?",
+     "choices": [],
+     "svg": "E1-Q141.svg"
+    },
+    {
+     "id": "E1-Q142",
+     "kind": "q",
+     "n": 142,
+     "stem": "What do an axe, a reciprocating saw, and a set of bolt cutters have in common?",
+     "choices": [
+      "They are all prying tools.",
+      "They are all cutting tools.",
+      "They are all pushing/pulling tools.",
+      "They are all striking tools."
+     ]
+    },
+    {
+     "id": "E1-Q143",
+     "kind": "q",
+     "n": 143,
+     "stem": "Which of the following tools would a firefighter most likely use to tighten a hose coupling?",
+     "choices": [
+      "a chisel",
+      "a maul",
+      "a battering ram",
+      "a spanner wrench Box Fulcrum 100 lbs. 2 ft. 4 ft. Lever"
+     ]
+    },
+    {
+     "id": "E1-Q144",
+     "kind": "q",
+     "n": 144,
+     "stem": "The lines below represent the angle of a ladder placed against the side of a building. Which line represents the ladder at the safest angle for climbing?",
+     "choices": [],
+     "svg": "E1-Q144.svg"
+    },
+    {
+     "id": "E1-Q145",
+     "kind": "q",
+     "n": 145,
+     "stem": "The extension spring in the image below stretches 1.5 inches under a pull of 10 pounds. If a second block weighing 5 pounds is added to this spring, how far will the extension spring stretch? 10 lbs.",
+     "choices": [
+      "2 inches",
+      "2.25 inches",
+      "2.50 inches",
+      "2.75 inches"
+     ],
+     "svg": "E1-Q145.svg"
+    },
+    {
+     "id": "E1-Q146",
+     "kind": "q",
+     "n": 146,
+     "stem": "When using a lever to lift an object that is heavier than the force you want to apply, you should",
+     "choices": [
+      "move the fulcrum closer to you.",
+      "center the lever over the fulcrum.",
+      "move the fulcrum closer to the object.",
+      "extend the length of the lever."
+     ]
+    },
+    {
+     "id": "E1-Q147",
+     "kind": "q",
+     "n": 147,
+     "stem": "The image below shows four gears. If gear 2 turns in the direction indicated, which other gear(s) will turn in the same direction?",
+     "choices": [
+      "gears 1 and 3",
+      "gears 3 and 4",
+      "gears 1 and 4",
+      "gear 4 only"
+     ],
+     "svg": "E1-Q147.svg"
+    },
+    {
+     "id": "E1-Q148",
+     "kind": "q",
+     "n": 148,
+     "stem": "How much force must the firefighter apply to lift the load at the opposite end of the lever?",
+     "choices": [
+      "35 pounds",
+      "40 pounds",
+      "50 pounds",
+      "75 pounds"
+     ],
+     "directions": "Use the following image to answer questions 148–149."
+    },
+    {
+     "id": "E1-Q149",
+     "kind": "q",
+     "n": 149,
+     "stem": "If the firefighter moves the fulcrum 1 foot closer to the box, how much force would he have to apply to lift the load at the opposite end of the lever?",
+     "choices": [
+      "20 pounds",
+      "25 pounds",
+      "35 pounds",
+      "40 pounds"
+     ]
+    },
+    {
+     "id": "E1-Q150",
+     "kind": "q",
+     "n": 150,
+     "stem": "Look at the tool below. What is the name of this tool?",
+     "choices": [
+      "coping saw",
+      "keyhole saw",
+      "chain saw",
+      "hacksaw"
+     ]
+    }
+   ]
+  }
+ ]
+}

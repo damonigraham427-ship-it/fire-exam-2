@@ -1,0 +1,1554 @@
+{
+ "exam": 2,
+ "title": "Practice Exam 2",
+ "sections": [
+  {
+   "name": "Part 2: Verbal Expression",
+   "pages": [
+    {
+     "id": "E2-Q31",
+     "kind": "q",
+     "n": 31,
+     "stem": "Each fire apparatus is designed to ensure that firefighters can quickly and easily excess all tools and necessary equipment in an emergency.",
+     "choices": [
+      "apparatus",
+      "ensure",
+      "excess",
+      "necessary"
+     ],
+     "directions": "Directions: This section tests your verbal expression skills. Read each question and choose the answer that most correctly answers it. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice. For questions 31–33, please identify which of the underlined words is spelled incorrectly."
+    },
+    {
+     "id": "E2-Q32",
+     "kind": "q",
+     "n": 32,
+     "stem": "In Japan, first responders often ride motorcycles equipped to fight fires; each of these vehicles carries a fire extinguisher, a fire blanket, a first aid kit, and an automated external defibrillater, or AED.",
+     "choices": [
+      "equipped",
+      "vehicles",
+      "extinguisher",
+      "defibrillater"
+     ]
+    },
+    {
+     "id": "E2-Q33",
+     "kind": "q",
+     "n": 33,
+     "stem": "When launching an aeriel attack on a wildland fire, firefighters may use fixed-wing aircraft, helicopters, and smoke jumpers, who parachute to hard-to-reach locations.",
+     "choices": [
+      "launching",
+      "aeriel",
+      "helicopters",
+      "parachute"
+     ]
+    },
+    {
+     "id": "E2-Q34",
+     "kind": "q",
+     "n": 34,
+     "stem": "Firefighters use specially designed __________ vehicles to fight wildfires in heavily forested areas.",
+     "choices": [
+      "all-train",
+      "all-terain",
+      "all-terrain",
+      "all-terrane"
+     ],
+     "directions": "For questions 34–35, choose the word that is spelled correctly to complete the following sentences."
+    },
+    {
+     "id": "E2-Q35",
+     "kind": "q",
+     "n": 35,
+     "stem": "Before firefighters can participate in a rescue service at an airport, they must run a statistical __________ of movements, meaning they have to evaluate the take-offs and landings scheduled for the landing strip they plan to use.",
+     "choices": [
+      "analysis",
+      "analisis",
+      "anylasis",
+      "analyses"
+     ]
+    },
+    {
+     "id": "E2-Q36",
+     "kind": "q",
+     "n": 36,
+     "stem": "Firefighters McCoy and Miller must work together to operate a tiller, or hookand-ladder, truck; McCoy operates the __________ wheel for the front wheels while Miller turns the back wheels from the rear of the extended truck.",
+     "choices": [
+      "stearing",
+      "steering",
+      "stering",
+      "steiring"
+     ],
+     "directions": "Choose the appropriate word or phrase to complete the following sentences."
+    },
+    {
+     "id": "E2-Q37",
+     "kind": "q",
+     "n": 37,
+     "stem": "Firefighters called to an emergency that involves a liquid chemical spill may be required to wear __________ Level A or Level B hazmat suits.",
+     "choices": [
+      "there",
+      "their",
+      "they’re",
+      "they"
+     ]
+    },
+    {
+     "id": "E2-Q38",
+     "kind": "q",
+     "n": 38,
+     "stem": "Next week, Station 32 __________ a local preschool to teach students how to stop, drop, and roll if they ever catch fire.",
+     "choices": [
+      "visits",
+      "will visit",
+      "visited",
+      "has visited"
+     ]
+    },
+    {
+     "id": "E2-Q39",
+     "kind": "q",
+     "n": 39,
+     "stem": "Two hours ago, firefighters used Station 51’s new fireboat when they __________ to a boat fire approximately a mile off the coast.",
+     "choices": [
+      "responds",
+      "will respond",
+      "responded",
+      "had responded"
+     ]
+    },
+    {
+     "id": "E2-Q40",
+     "kind": "q",
+     "n": 40,
+     "stem": "The department’s executive board announced __________ decision to postpone the purchase of new hoses for the fire engine.",
+     "choices": [
+      "our",
+      "them",
+      "their",
+      "its"
+     ]
+    },
+    {
+     "id": "E2-Q41",
+     "kind": "q",
+     "n": 41,
+     "stem": "Sometimes firefighters are the first to encounter an injured victim at an emergency scene and they are trained as both EMTs and paramedics.",
+     "choices": [
+      "scene and they are trained",
+      "scene; therefore, they are trained",
+      "scene, while they are trained",
+      "scene and with training"
+     ],
+     "directions": "For questions 41–43, choose the phrase that would best replace the underlined part of the sentence."
+    },
+    {
+     "id": "E2-Q42",
+     "kind": "q",
+     "n": 42,
+     "stem": "When firefighters respond to an emergency, firefighters typically use active visual and audible warnings, such as lights and sirens, to warn other drivers.",
+     "choices": [
+      "emergency, firefighters typically use",
+      "emergency and they typically use",
+      "emergency; firefighters typically use",
+      "emergency, they typically use"
+     ]
+    },
+    {
+     "id": "E2-Q43",
+     "kind": "q",
+     "n": 43,
+     "stem": "If fuel oil or gasoline or jet fuel is on fire, firefighters should consider attacking the flames with foam rather than with water.",
+     "choices": [
+      "fuel oil or gasoline or jet fuel",
+      "fuel oil, or gasoline or jet fuel",
+      "fuel oil, gasoline, or jet fuel",
+      "fuel oil, or gasoline, or jet fuel"
+     ]
+    },
+    {
+     "id": "E2-Q44",
+     "kind": "q",
+     "n": 44,
+     "stem": "When Firefighter Jeffries performs an inspection of his self-contained breathing apparatus, he carefully opens the cylinder valve to make sure the alarm functions properly.",
+     "choices": [
+      "suspiciously",
+      "cautiously",
+      "awkwardly",
+      "courageously"
+     ],
+     "directions": "For questions 44–47, choose the word that has nearly the same meaning as the word in italics."
+    },
+    {
+     "id": "E2-Q45",
+     "kind": "q",
+     "n": 45,
+     "stem": "Firefighters who receive frequent reprimand for obstinacy typically find it difficult to take orders from others or view an issue from a different perspective.",
+     "choices": [
+      "stubbornness",
+      "laziness",
+      "compulsiveness",
+      "submissiveness"
+     ]
+    },
+    {
+     "id": "E2-Q46",
+     "kind": "q",
+     "n": 46,
+     "stem": "Chief Duncan is known for his colloquial interviews; members of the press often ask him for comments about arson investigations because he is easy to talk to and often provides them with the information they seek.",
+     "choices": [
+      "educated",
+      "lengthy",
+      "conversational",
+      "unintelligent"
+     ]
+    },
+    {
+     "id": "E2-Q47",
+     "kind": "q",
+     "n": 47,
+     "stem": "To ensure that rookie firefighters were awake and alert for any emergencies that occur before noon, Station 82 incorporated a mandatory breakfast hour into firefighters’ schedules from 6:00 to 7:00 each morning.",
+     "choices": [
+      "required",
+      "cooked",
+      "changed",
+      "integrated"
+     ]
+    },
+    {
+     "id": "E2-Q48",
+     "kind": "q",
+     "n": 48,
+     "stem": "When firefighters enter a burning building, they should be __________ of weakened floors or ceilings that could give way at a moment’s notice.",
+     "choices": [
+      "ashamed",
+      "distant",
+      "wary",
+      "curious"
+     ],
+     "directions": "For questions 48–50, choose the word that best completes the sentence."
+    },
+    {
+     "id": "E2-Q49",
+     "kind": "q",
+     "n": 49,
+     "stem": "Firefighters often use helicopters during aerial firefighting because their aim is typically __________; the water or fire re ta rdant they release almost always hits the burning area.",
+     "choices": [
+      "accurate",
+      "erroneous",
+      "difficult",
+      "widespread"
+     ]
+    },
+    {
+     "id": "E2-Q50",
+     "kind": "q",
+     "n": 50,
+     "stem": "Although many do not approve of the dangerous techniques that smoke jumpers use to fight wildfires, the positive results of their work usually __________ the risks they face.",
+     "choices": [
+      "alleviate",
+      "justify",
+      "expand",
+      "challenge"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Memory Materials (Appendix)",
+   "pages": [
+    {
+     "id": "E2-M1",
+     "kind": "reading",
+     "title": "Flammable liquids",
+     "text": "When firefighters attack a fire involving flammable liquids, such as gasoline or kerosene, they should know that water is probably not the best choice to use as an extinguishing agent. Although water works on some fires, it can actually cause some flammable liquids to disperse, thereby spreading the flames. Instead, firefighters will find that using foam is a better option.\n\nFor a fire to ignite and continue to burn, three elements must be present — fuel, heat, and a supply of oxygen. Firefighting foam forms a barrier over fire, which prevents oxygen from reaching the flames. Without oxygen, the fire cannot continue to burn, and the flames die down. As the foam dissipates, it leaves behind water to extinguish any remaining embers. Foam is successful on fires caused by flammable liquids because it separates the fire from its oxygen supply. When this division takes place, the temperature of the fuel and the area around it decreases. The foam continues to smother the area as it becomes water, which prevents flammable vapors from escaping and reduces the chance that the fire will reignite.\n\nIt’s best to use foam when dealing with flammable liquids such as crude and fuel oil, gasoline, benzene, jet fuel, and kerosene. These hydrocarbons are difficult to fight with water because they tend to float on water. Because foam floats, too, it can smother the hydrocarbons on the surface and easily combat the flames. Foam is also useful when dealing with polar solvents such as alcohols, ketones, esters, acids, and acetone.\n\nFirefighters may use a number of different techniques to apply foam to a fire. The technique that firefighters use depends entirely on the type and location of the fire. If firefighters use the wrong technique, however, the foam may not achieve the desired effect and the fire may continue to burn. The three main techniques that firefighters use to apply foam to fires involving flammable liquids are the roll-on method, the bank-down method, and the rain-down method.\n\nFirefighters should use the roll-on method when the fire involves a pool of flammable liquid on the ground. It is best to aim the hose at the edge of the burning liquid pool. By keeping the hose stationary, the foam will push, or roll, backward onto the fire. Firefighters should distribute the foam continuously until they have covered the entire surface of the fuel. If necessary, firefighters may move to other spots along the edge of the spill to reach other burning areas.\n\nWhen flammable liquid fires occur near sidewalks, walls, vehicles, or other raised surfaces, firefighters can use the bank-down technique to apply foam. In this method, firefighters aim the hose at the top of the elevated area. Eventually, the foam spills over the side of the elevated area and gently lands on the burning fuel on the ground below. Firefighters use this method when trucks overturn and spill oil or fuel or when they fight fires situated on hills.\n\nIf the burning liquid is not near a raised area or if the fire is too large to manage with the roll-on method, firefighters can use the rain-down method to apply foam. This technique involves directing the foam into the air above the burning fuel or oil. As the firefighters shoot the foam into the air, it falls softly onto the flames, like rain, forming a barrier and suffocating the flames. For smaller fires, firefighters may slowly move the hose from left to right. For large fires, firefighters should hold their aim above one specific area until those flames have been extinguished and then move on to the next area. One important thing for firefighters to remember when using foam is to avoid shooting foam directly into a liquid-fueled fire.\n\nFirefighters should exercise caution when using foam. Skin contact with foam is not life-threatening, but foams can irritate the skin and eyes. Flushing with water will reduce any negative effects. In addition, firefighters should be careful to avoid ingesting or inhaling foam."
+    },
+    {
+     "id": "E2-M2",
+     "kind": "illustration",
+     "title": "Snowy crash scene",
+     "svg": "APP2-A.svg"
+    }
+   ]
+  },
+  {
+   "name": "Part 3: Observation and Memory",
+   "pages": [
+    {
+     "id": "E2-Q51",
+     "kind": "q",
+     "n": 51,
+     "stem": "In the picture of the accident scene, how many vehicles can be seen?",
+     "choices": [
+      "4",
+      "5",
+      "7",
+      "8"
+     ],
+     "directions": "Directions: This section tests your observation and memory skills. In this section, you’ll need a timer and a partner. Visual Memory Directions for questions 51–60: In this part, you’ll be tested on your observational and memory skills, including your ability to see, understand, and interpret information. Study the image of the crash scene in the appendix for 5 minutes. DO NOT TAKE NOTES ABOUT THE IMAGE AS YOU STUDY IT. At the end of 5 minutes, answer questions 51–60 based only on what you can remember from the image. DO NOT LOOK AT THE IMAGE AS YOU ANSWER THE QUESTIONS. Choose the answer that most correctly answers each question. You may look at the image only when checking your answers at the completion of Practice Exam 1. Now, set your timer for 5 minutes and begin studying the image. STOP DO NOT TURN THE PAGE UNTIL TOLD TO DO SO.",
+     "svg": "E2-Q51.svg"
+    },
+    {
+     "id": "E2-Q52",
+     "kind": "q",
+     "n": 52,
+     "stem": "How many cars are traveling west?",
+     "choices": [
+      "0",
+      "1",
+      "2",
+      "4"
+     ]
+    },
+    {
+     "id": "E2-Q53",
+     "kind": "q",
+     "n": 53,
+     "stem": "If all the victims of the car accident are still in their vehicles, how many victims are there?",
+     "choices": [
+      "3",
+      "4",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "id": "E2-Q54",
+     "kind": "q",
+     "n": 54,
+     "stem": "In the picture of the accident scene, what is the weather like?",
+     "choices": [
+      "rainy and wet",
+      "sunny and dry",
+      "snowy and icy",
+      "cloudy and dry"
+     ],
+     "svg": "E2-Q54.svg"
+    },
+    {
+     "id": "E2-Q55",
+     "kind": "q",
+     "n": 55,
+     "stem": "How many people have gotten out of their cars to help the accident victims?",
+     "choices": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "id": "E2-Q56",
+     "kind": "q",
+     "n": 56,
+     "stem": "Where does First Street become a two-way street?",
+     "choices": [
+      "west of the road that runs north to south",
+      "south of the road that runs west to east",
+      "east of the road that runs north to south",
+      "north of the road that runs west to east"
+     ]
+    },
+    {
+     "id": "E2-Q57",
+     "kind": "q",
+     "n": 57,
+     "stem": "Which of the following hazards can be seen in the picture of the accident scene?",
+     "choices": [
+      "One of the cars is leaking fluid.",
+      "The southbound car has caught on fire.",
+      "The cars are near live electrical wires.",
+      "A third northbound car is sliding toward the cars."
+     ],
+     "svg": "E2-Q57.svg"
+    },
+    {
+     "id": "E2-Q58",
+     "kind": "q",
+     "n": 58,
+     "stem": "What appears to have happened to one of the victims in the eastbound car?",
+     "choices": [
+      "He or she was ejected from the car and landed on the street.",
+      "He or she has gotten out of the car to check the damage.",
+      "He or she was thrown through the windshield of the car.",
+      "He or she is unconscious and slumped over the steering wheel."
+     ]
+    },
+    {
+     "id": "E2-Q59",
+     "kind": "q",
+     "n": 59,
+     "stem": "Based on the picture, how did the motor vehicle accident most likely occur?",
+     "choices": [
+      "An eastbound car ran into the back of another eastbound car and pushed it through the stop sign into the intersection.",
+      "A southbound car swerved into the wrong lane and crashed into an oncoming car traveling north.",
+      "An eastbound car sped through an intersection without stopping and crashed into a car traveling south.",
+      "A southbound car slid through a stop sign, and a car traveling east on First Street crashed into the side of the southbound car."
+     ],
+     "svg": "E2-Q59.svg"
+    },
+    {
+     "id": "E2-Q60",
+     "kind": "q",
+     "n": 60,
+     "stem": "The accident victim who appears to need the most help is",
+     "choices": [
+      "the passenger in the eastbound car.",
+      "the driver of the eastbound car.",
+      "the passenger in the southbound car.",
+      "the driver of the southbound car."
+     ]
+    },
+    {
+     "id": "E2-Q61",
+     "kind": "q",
+     "n": 61,
+     "stem": "Why is it a bad idea to use water on a fire involving flammable liquids?",
+     "choices": [
+      "Water can cause the liquid to splatter, thereby causing the fire to spread.",
+      "Water can cause the liquid to burn hotter, resulting in an explosion.",
+      "Water adds a small amount of oxygen to the fire, which allows it to keep burning.",
+      "Water mixes with the liquid and changes into a new flammable liquid."
+     ],
+     "directions": "Directions for questions 61–70: In this part, you’ll be tested on your listening and memory skills, including your ability to hear, understand, and interpret information. Ask a partner to read aloud the passage in the appendix about flammable liquids. DO NOT READ THE PASSAGE YOURSELF. DO NOT TAKE NOTES DURING THE READING. Immediately after your partner has finished reading, answer questions 61–70 based only on what you can remember from the reading. Choose the answer that most correctly answers each question. You may look at the passage only when checking your answers at the completion of the practice exam. STOP DO NOT TURN THE PAGE UNTIL TOLD TO DO SO."
+    },
+    {
+     "id": "E2-Q62",
+     "kind": "q",
+     "n": 62,
+     "stem": "All of the following are examples of flammable liquids EXCEPT",
+     "choices": [
+      "crude oil.",
+      "jet fuel.",
+      "oxygen.",
+      "kerosene."
+     ]
+    },
+    {
+     "id": "E2-Q63",
+     "kind": "q",
+     "n": 63,
+     "stem": "At the scene of a motor vehicle accident, a pool of gasoline near the curb has caught fire. Which method will firefighters most likely use to apply foam to the fire?",
+     "choices": [
+      "the rain-down method",
+      "the roll-on method",
+      "the bank-down method",
+      "the spray-in method"
+     ]
+    },
+    {
+     "id": "E2-Q64",
+     "kind": "q",
+     "n": 64,
+     "stem": "A firefighter attempts to extinguish a fire involving a small pool of flammable liquid using the roll-on method. Which of the following best describes this technique?",
+     "choices": [
+      "The firefighter aims the hose and expels the foam directly into the burning liquid.",
+      "The firefighter sprays the foam on an elevated area near the burning liquid, and eventually it spills over the side of the elevated area, gently covering the burning liquid.",
+      "The firefighter sprays the foam into the air, slowly sweeping the hose back and forth and allowing the foam to fall onto the burning liquid.",
+      "The firefighter places a stationary hose at the edge of the burning liquid and allows the foam to slowly push backward over the fire."
+     ]
+    },
+    {
+     "id": "E2-Q65",
+     "kind": "q",
+     "n": 65,
+     "stem": "Which of the following is a polar solvent?",
+     "choices": [
+      "alcohol",
+      "benzene",
+      "gasoline",
+      "fuel oil"
+     ]
+    },
+    {
+     "id": "E2-Q66",
+     "kind": "q",
+     "n": 66,
+     "stem": "All of the following are required for a fire to ignite and continue to burn EXCEPT",
+     "choices": [
+      "fuel.",
+      "oxygen.",
+      "heat.",
+      "smoke."
+     ]
+    },
+    {
+     "id": "E2-Q67",
+     "kind": "q",
+     "n": 67,
+     "stem": "The three methods for applying foam to a fire involving a burning liquid are",
+     "choices": [
+      "roll-on, pour-on, and bank-down.",
+      "bank-down, rain-down, and shoot-in.",
+      "roll-on, bank-down, and rain-down.",
+      "roll-on, cover-up, and rain-down."
+     ]
+    },
+    {
+     "id": "E2-Q68",
+     "kind": "q",
+     "n": 68,
+     "stem": "As the foam applied to a fire dissipates, it leaves behind",
+     "choices": [
+      "alcohol.",
+      "acetone.",
+      "chemical residue.",
+      "water."
+     ]
+    },
+    {
+     "id": "E2-Q69",
+     "kind": "q",
+     "n": 69,
+     "stem": "Firefighters are using foam to extinguish a fire involving a very large pool of flam mable liquid. Which method will firefighters most likely use to apply foam to the fire?",
+     "choices": [
+      "the rain-down method",
+      "the roll-on method",
+      "the spread-over method",
+      "the bank-down method"
+     ]
+    },
+    {
+     "id": "E2-Q70",
+     "kind": "q",
+     "n": 70,
+     "stem": "When using foam to fight a liquid-fueled fire, firefighters should never",
+     "choices": [
+      "place the hose at the edge of the fire.",
+      "shoot foam directly into the fire.",
+      "allow the foam to gently fall on the fire.",
+      "move the hose from left to right."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Part 4: Spatial Orientation",
+   "pages": [
+    {
+     "id": "E2-Q71",
+     "kind": "q",
+     "n": 71,
+     "stem": "The fire engine is parked at Point 7 and must respond to an activated fire alarm at the deli. What is the most direct legal route the driver can take to get to the deli?",
+     "choices": [
+      "Travel east on Pike. Turn south on Third. Turn southeast on East Oak. Turn east on Pine. Turn north on Main. Continue to the deli.",
+      "Travel west on Pike. Turn south on First. Turn east on Pine. Turn north on Main. Continue to the deli.",
+      "Travel east on Pike. Cross third and travel northeast on West Oak. Turn south on Main. Continue to the deli.",
+      "Travel west on Pike. Turn south on First. Turn east on Oak. Turn north on Third. Turn east on Stanton. Turn south on Main. Continue to the deli."
+     ],
+     "directions": "Directions: This section tests your spatial orientation skills. Follow the directions before each map, floor plan, or image. Then read each question and choose the answer that most correctly answers it. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice. You may look at the image as often as you’d like as you answer the questions. Use the following city map to answer questions 71–75.",
+     "passage": "High School Main Main Third Third First Hardware E. Oak Stanton W. Oak Pike Oak Willow Pine Hospital Deli Comics Nursery N S E W 1-way 2-way Apartments Houses",
+     "svg": "E2-MAP-A.svg"
+    },
+    {
+     "id": "E2-Q72",
+     "kind": "q",
+     "n": 72,
+     "stem": "The fire engine is at the corner of First and Pine, traveling east. It travels east two blocks and turns left. It travels north one block and turns left. It travels southwest one block and turns right. It travels north one block. Where is the fire engine?",
+     "choices": [
+      "the hardware store",
+      "the apartments by Point 3",
+      "the deli",
+      "the corner of Third and West Oak"
+     ],
+     "passage": "High School Main Main Third Third First Hardware E. Oak Stanton W. Oak Pike Oak Willow Pine Hospital Deli Comics Nursery N S E W 1-way 2-way Apartments Houses",
+     "svg": "E2-MAP-A.svg"
+    },
+    {
+     "id": "E2-Q73",
+     "kind": "q",
+     "n": 73,
+     "stem": "From 7:00 a.m. to 8:30 a.m., Monday through Friday, West Oak between Third and Main is blocked to all traffic except school buses and parents dropping off students at the high school. The fire engine is near the deli on the corner of West Oak and Main at 7:43 a.m. on Wednesday and must respond to a car accident near Point 1. What is the fastest legal route the engine can take to get to Point 1?",
+     "choices": [
+      "Cross Main and travel southwest on West Oak. Cross Third, and continue west on Oak. Continue to Point 1.",
+      "Turn south on Main. Turn northwest on East Oak. Cross Third, and continue west on Oak. Continue to Point 1.",
+      "Turn north on Main. Turn west on Stanton. Turn south on Third. Turn west on Willow. Turn north on First. Turn west on Oak. Continue to Point 1.",
+      "Turn north on Main. Turn west on Stanton. Turn south on Third. Turn southwest on West Oak. Turn west on Oak. Continue to Point 1."
+     ],
+     "passage": "High School Main Main Third Third First Hardware E. Oak Stanton W. Oak Pike Oak Willow Pine Hospital Deli Comics Nursery N S E W 1-way 2-way Apartments Houses",
+     "svg": "E2-MAP-A.svg"
+    },
+    {
+     "id": "E2-Q74",
+     "kind": "q",
+     "n": 74,
+     "stem": "What is located in the area bordered by Willow to the north, Third to the east, Pine to the south, and First to the west?",
+     "choices": [
+      "the high school",
+      "six houses",
+      "two apartment buildings and five houses",
+      "an empty lot"
+     ],
+     "passage": "High School Main Main Third Third First Hardware E. Oak Stanton W. Oak Pike Oak Willow Pine Hospital Deli Comics Nursery N S E W 1-way 2-way Apartments Houses",
+     "svg": "E2-MAP-A.svg"
+    },
+    {
+     "id": "E2-Q75",
+     "kind": "q",
+     "n": 75,
+     "stem": "Point 3 is closest to",
+     "choices": [
+      "the hardware store",
+      "the comic book store",
+      "Point 5",
+      "Point 7"
+     ],
+     "passage": "High School Main Main Third Third First Hardware E. Oak Stanton W. Oak Pike Oak Willow Pine Hospital Deli Comics Nursery N S E W 1-way 2-way Apartments Houses",
+     "svg": "E2-MAP-A.svg"
+    },
+    {
+     "id": "E2-Q76",
+     "kind": "q",
+     "n": 76,
+     "stem": "If a fire starts in the kitchen, what rooms are immediately exposed to the fire?",
+     "choices": [
+      "dining room, study, and hallway",
+      "living room and hallway",
+      "dining room and study",
+      "living room and dining room"
+     ],
+     "directions": "Use the following floor plan to answer questions 76–80.",
+     "passage": "= Door = Window = Opening N S E W Bedroom Bedroom Bedroom Study Living room Kitchen Hallway Dining room Bath",
+     "svg": "E2-PLAN.svg"
+    },
+    {
+     "id": "E2-Q77",
+     "kind": "q",
+     "n": 77,
+     "stem": "A rapidly spreading fire has moved from the kitchen into the dining room. What is the safest route for the occupants of the living room to exit the house?",
+     "choices": [
+      "Enter the kitchen. Continue to the door on the western side of the house.",
+      "Enter the hall and make a right. Continue to the door on the southern side of the house.",
+      "Enter the corner of the dining room and quickly exit into the hall. Turn left and continue to the door on the northern side of the house.",
+      "Enter the kitchen and cross through it to the dining room. Cross through the dining room to the hall. Turn right and continue to the door on the southern side of the house."
+     ],
+     "passage": "= Door = Window = Opening N S E W Bedroom Bedroom Bedroom Study Living room Kitchen Hallway Dining room Bath",
+     "svg": "E2-PLAN.svg"
+    },
+    {
+     "id": "E2-Q78",
+     "kind": "q",
+     "n": 78,
+     "stem": "Curtains caught fire in the study, and the fire has spread into the hallway. Which of the following is the safest way for the occupants of bedroom 3 to exit the house?",
+     "choices": [
+      "the door on the northern side of the house",
+      "the door on the southern side of the house",
+      "the windows in bedroom 3",
+      "the window of the study"
+     ],
+     "passage": "= Door = Window = Opening N S E W Bedroom Bedroom Bedroom Study Living room Kitchen Hallway Dining room Bath",
+     "svg": "E2-PLAN.svg"
+    },
+    {
+     "id": "E2-Q79",
+     "kind": "q",
+     "n": 79,
+     "stem": "Firefighter Swanson enters the home through the southern door. She places her hand on the wall to her right and walks down the hall. Never removing her hand from the wall, she crosses to the other side of the hall and walks back toward the southern door, eventually exiting the home. How many doors, windows, and openings does Firefighter Swanson encounter?",
+     "choices": [
+      "6 doors, 2 windows, and 2 openings",
+      "5 doors, 2 windows, and 1 opening",
+      "4 doors, 1 window, and 2 openings",
+      "2 doors, 6 windows, and 2 openings"
+     ],
+     "passage": "= Door = Window = Opening N S E W Bedroom Bedroom Bedroom Study Living room Kitchen Hallway Dining room Bath",
+     "svg": "E2-PLAN.svg"
+    },
+    {
+     "id": "E2-Q80",
+     "kind": "q",
+     "n": 80,
+     "stem": "Based on the floor plan of the house, which of the following images represents what the house would like from the south?",
+     "choices": [],
+     "passage": "= Door = Window = Opening N S E W Bedroom Bedroom Bedroom Study Living room Kitchen Hallway Dining room Bath",
+     "svg": "E2-Q80.svg"
+    },
+    {
+     "id": "E2-Q81",
+     "kind": "q",
+     "n": 81,
+     "stem": "Firefighters are conducting a fire prevention program at the school when they are called to a brush fire in the wooded area near Point 2. Two firefighters leave in the brush truck, which is parked facing south on Maple. What is the most direct legal route the firefighters can take to respond to the fire?",
+     "choices": [
+      "Make a right on Sterling. Make a right on First. Make a right on Joseph. Make a left on Second. Make a right on River. Continue to Point 2.",
+      "Make a right on Sterling. Make a right on Fifth. Make a right on Joseph, followed by a quick left on Sixth. Make a left on River and arrive at Point 2.",
+      "Make a right on Sterling. Make a right on Fifth. Make a right on Joseph. Make a left on Birch. Make a left on River. Continue on River to Point 2.",
+      "Make a right on Sterling. Make a right on Fifth. Make a left on Joseph, followed by a quick right on Fourth. Make a right on River and arrive at Point 2."
+     ],
+     "directions": "Use the following city map to answer questions 81–90.",
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    },
+    {
+     "id": "E2-Q82",
+     "kind": "q",
+     "n": 82,
+     "stem": "Firefighters are inspecting the fire alarm boxes in town. They leave the fire department, traveling south on Seventh. They make a right and go three blocks west. They make a right and travel one block north. They make a right and travel three blocks east. They make a right and travel one block south. They make a left and then make the next right and travel one block south. Where are the firefighters?",
+     "choices": [
+      "the corner of Sixth and Joseph",
+      "the corner of Birch and Joseph",
+      "the corner of Sterling and Fifth",
+      "the corner of Maple and Sterling"
+     ],
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    },
+    {
+     "id": "E2-Q83",
+     "kind": "q",
+     "n": 83,
+     "stem": "A building is located northwest of the school, southwest of the auto parts store, west of the church, and east of the drug store. What is the building?",
+     "choices": [
+      "the fire station",
+      "the convenience store",
+      "the pizza parlor",
+      "the playground"
+     ],
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    },
+    {
+     "id": "E2-Q84",
+     "kind": "q",
+     "n": 84,
+     "stem": "How many apartment buildings are located on Joseph?",
+     "choices": [
+      "3",
+      "4",
+      "5",
+      "8"
+     ],
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    },
+    {
+     "id": "E2-Q85",
+     "kind": "q",
+     "n": 85,
+     "stem": "The fire engine is on Sixth, traveling toward River. What is the most direct route the engine can take to respond to an activated fire alarm at the day care?",
+     "choices": [
+      "Make a right on River. Make a right on Seventh. Make a left on Joseph. Make a right on Maple. Make a right on Sterling. Continue to the day care.",
+      "Make a left on River. Make a left on Fourth. Make a left on Joseph. Make a right on Fifth. Make a right on Sterling. Continue to the day care.",
+      "Make a left on River. Make a left on Fourth. Make a right on Joseph. Make a quick left on Third. Make a right on Sterling. Arrive at the day care.",
+      "Make a right on River. Make a right on Seventh. Make a right on Joseph. Make a left on Third. Make a right on Sterling. Arrive at the day care."
+     ],
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    },
+    {
+     "id": "E2-Q86",
+     "kind": "q",
+     "n": 86,
+     "stem": "Firefighters are fighting a blaze at the bar on the corner of Second and Joseph. Additional companies arrive to hose down nearby exposures to prevent them from catching fire, too. Where will the additional fire companies most likely aim their hoses?",
+     "choices": [
+      "at the western walls of the three houses and the drug store on Second",
+      "at the western wall of the house on the corner of First and Joseph and the southern wall of the apartment building on Joseph",
+      "at the eastern wall of the hair salon on Second and the western wall of the drug store",
+      "at the eastern wall of the apartment building on Joseph and the southern wall of the hair salon on Second"
+     ],
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    },
+    {
+     "id": "E2-Q87",
+     "kind": "q",
+     "n": 87,
+     "stem": "The fire engine leaves the station, traveling south on Seventh. The engine makes the first right and travels west for three blocks. The engine turns right and travels north for one block. The engine turns right and travels east for two blocks. The engine turns left and stops. Where is the engine?",
+     "choices": [
+      "to the east of a wooded area",
+      "to the east of three houses",
+      "to the west of the clinic",
+      "to the west of the convenience store"
+     ],
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    },
+    {
+     "id": "E2-Q88",
+     "kind": "q",
+     "n": 88,
+     "stem": "The fire engine travels south on Maple, west on Sterling, north on Fifth, east on Joseph, north on Sixth, east on River, and south on Seventh to return to the station. How many houses does the engine pass along this route?",
+     "choices": [
+      "5",
+      "6",
+      "10",
+      "13"
+     ],
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    },
+    {
+     "id": "E2-Q89",
+     "kind": "q",
+     "n": 89,
+     "stem": "A car accident blocks the intersection at Fourth and River. A driver on Sixth, about to turn left onto River to head to the clinic, asks a firefighter for the best alternate route he can take to reach the clinic. What will the firefighter most likely tell him?",
+     "choices": [
+      "Make a left and travel west two blocks. Make a right. The clinic will be on the left.",
+      "Make a right and travel east one block. Make a right and travel south one block. Make a right and travel west three blocks. Make a right and travel north one and a half blocks. The clinic will be on the left.",
+      "Make a right and travel east two blocks. Make a right and travel south one block. Make a right and travel west three blocks. Make a right and travel north one block. Make a left and travel west one block. Make a right. The clinic will be on the left.",
+      "Make a right and travel east one block. Make a right and travel south one block. Make a right and travel west two blocks. Make a right and travel north one block. Make a left and travel west one block. Make a right. The clinic will be on the left."
+     ],
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    },
+    {
+     "id": "E2-Q90",
+     "kind": "q",
+     "n": 90,
+     "stem": "In which areas of the town would firefighters responding to a call have to be extra cautious due to a high concentration of children?",
+     "choices": [
+      "the northwestern and northeastern corners",
+      "the northwestern and southwestern corners",
+      "the southwestern and southeastern corners",
+      "the southwestern and northeastern corners"
+     ],
+     "passage": "Seventh Sixth Fourth Second First Third Fifth Maple Birch Clinic Auto Church Fire dept. Convenience store Drug store Day care Sterling Joseph River Bar Pizza School Hair N S E W KEY 1-way 2-way Apartment House",
+     "svg": "E2-MAP-B.svg"
+    }
+   ]
+  },
+  {
+   "name": "Part 5: Reasoning and Judgment",
+   "pages": [
+    {
+     "id": "E2-Q91",
+     "kind": "q",
+     "n": 91,
+     "stem": "Firefighter Rigol is in the fire station’s garage with the doors open when an elderly man stops to ask for help. The elderly man explains that he has locked his keys in the car, which is parked around the corner. He wants a firefighter to try to unlock his door for him so he’s not late for a doctor’s appointment. Firefighter Rigol should",
+     "choices": [
+      "explain that towing companies have the best tools to open the door without any damage and offer to call one for the man.",
+      "use a hammer and a chisel to break the man’s car window so he can retrieve his keys and get to his appointment on time.",
+      "refuse to help the man and order him off the fire station’s premises.",
+      "return to the car with the elderly man and try to get the door unlocked while causing as little damage as possible to the car."
+     ],
+     "directions": "Directions: This section tests your reasoning and judgment skills. Read each question and choose the answer that most correctly answers it. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice."
+    },
+    {
+     "id": "E2-Q92",
+     "kind": "q",
+     "n": 92,
+     "stem": "The seat lift/carry should be used only when",
+     "choices": [
+      "the victim is unconscious.",
+      "one or more firefighters are present.",
+      "at least two firefighters are present.",
+      "the victim is already in a seated position."
+     ],
+     "directions": "Use the following information to answer questions 92–94.",
+     "passage": "Firefighters use a variety of techniques to move victims to safety. If two firefighters are present when a victim is located, the seat lift/carry is a good technique to use. This carry is easy to perform and ensures the quick removal of a victim from potential harm. The following are steps for performing the seat lift/carry of an unconscious victim, in no particular order: 1. Each firefighter should place one arm across the victim’s back. 2. Firefighters should carry the victim to safety. 3. Firefighters should stand at the same time, relying on their legs to lift the victim. 4. Each firefighter should place his or her free hand under the victim’s legs. 5. Roll the victim onto his/her back and raise him/her into a seated position."
+    },
+    {
+     "id": "E2-Q93",
+     "kind": "q",
+     "n": 93,
+     "stem": "What is the first thing firefighters should do when conducting the seat lift/carry?",
+     "choices": [
+      "Each firefighter should place one arm across the victim’s back.",
+      "Roll the victim onto his/her back and raise him/her into a seated position.",
+      "Firefighters should stand at the same time, relying on their legs to lift the victim.",
+      "Each firefighter should place his or her free hand under the victim’s legs."
+     ],
+     "passage": "Firefighters use a variety of techniques to move victims to safety. If two firefighters are present when a victim is located, the seat lift/carry is a good technique to use. This carry is easy to perform and ensures the quick removal of a victim from potential harm. The following are steps for performing the seat lift/carry of an unconscious victim, in no particular order: 1. Each firefighter should place one arm across the victim’s back. 2. Firefighters should carry the victim to safety. 3. Firefighters should stand at the same time, relying on their legs to lift the victim. 4. Each firefighter should place his or her free hand under the victim’s legs. 5. Roll the victim onto his/her back and raise him/her into a seated position."
+    },
+    {
+     "id": "E2-Q94",
+     "kind": "q",
+     "n": 94,
+     "stem": "Determine the correct order of the steps for performing the seat lift/carry of an unconscious victim.",
+     "choices": [
+      "2, 3, 1, 4, 5",
+      "5, 1, 4, 3, 2",
+      "2, 4, 1, 3, 5",
+      "5, 3, 2, 4, 1"
+     ],
+     "passage": "Firefighters use a variety of techniques to move victims to safety. If two firefighters are present when a victim is located, the seat lift/carry is a good technique to use. This carry is easy to perform and ensures the quick removal of a victim from potential harm. The following are steps for performing the seat lift/carry of an unconscious victim, in no particular order: 1. Each firefighter should place one arm across the victim’s back. 2. Firefighters should carry the victim to safety. 3. Firefighters should stand at the same time, relying on their legs to lift the victim. 4. Each firefighter should place his or her free hand under the victim’s legs. 5. Roll the victim onto his/her back and raise him/her into a seated position."
+    },
+    {
+     "id": "E2-Q95",
+     "kind": "q",
+     "n": 95,
+     "stem": "While searching a house for victims, Firefighters Anderson and Michaels discover an unconscious, overweight male in a bed at the back of the house. Anderson has grabbed the victim’s arms and started to drag him toward the front door when the two firefighters receive word that the roof is ready to collapse and they need to hurry. What should Firefighter Michaels do?",
+     "choices": [
+      "continue to search the house for additional victims",
+      "leave Anderson behind and head for the door",
+      "grab the victim’s feet and help Anderson get him to safety",
+      "cover the furniture in the victim’s room to prevent damage"
+     ]
+    },
+    {
+     "id": "E2-Q96",
+     "kind": "q",
+     "n": 96,
+     "stem": "Flammable is to noncombustible as __________ is to destroy.",
+     "choices": [
+      "annihilate",
+      "consume",
+      "salvage",
+      "extend"
+     ],
+     "directions": "For questions 96–99, choose the word that correctly completes the following analogies."
+    },
+    {
+     "id": "E2-Q97",
+     "kind": "q",
+     "n": 97,
+     "stem": "Screwdriver is to screw as __________ is to nail.",
+     "choices": [
+      "hammer",
+      "board",
+      "roof",
+      "pound"
+     ]
+    },
+    {
+     "id": "E2-Q98",
+     "kind": "q",
+     "n": 98,
+     "stem": "Resolve is to determination as truthfulness is to",
+     "choices": [
+      "admiration.",
+      "generosity.",
+      "honesty.",
+      "corruption."
+     ]
+    },
+    {
+     "id": "E2-Q99",
+     "kind": "q",
+     "n": 99,
+     "stem": "Extinguisher is to carbon dioxide as hydrant is to",
+     "choices": [
+      "street.",
+      "fire.",
+      "oxygen.",
+      "water."
+     ]
+    },
+    {
+     "id": "E2-Q100",
+     "kind": "q",
+     "n": 100,
+     "stem": "Firefighters often perform inspections of buildings such as hospitals and schools. They are responsible for seeking out and reporting anything that defies fire safety regulations. While inspecting the first floor of a local hospital, firefighters discover a number of safety concerns. They are responsible for reporting all of the following EXCEPT",
+     "choices": [
+      "a fire extinguisher bearing an out-ofdate inspection card.",
+      "a broken sprinkler head.",
+      "a mislabeled bag of medical waste.",
+      "an electrical wire protruding from an exposed outlet."
+     ]
+    },
+    {
+     "id": "E2-Q101",
+     "kind": "q",
+     "n": 101,
+     "stem": "As Firefighter Jenkins secures the scene around a motor vehicle accident, she notices that Firefighter Lucas is struggling to pull a victim from the passenger side of a smashed car. The chief assigned Jenkins the duty of securing the scene, but she can tell that Lucas needs help and that the victim is in pain. What should she do?",
+     "choices": [
+      "She should help Lucas and then finish securing the scene.",
+      "She should finish securing the scene and ignore Lucas’s predicament.",
+      "She should advise the chief that Lucas needs help and continue securing the scene.",
+      "She should finish securing the scene and then advise the chief that Lucas needs help."
+     ]
+    },
+    {
+     "id": "E2-Q102",
+     "kind": "q",
+     "n": 102,
+     "stem": "Firefighters respond to a facility that produces industrial-grade cleaning agents. A machine malfunction has resulted in a chemical spill involving two agents that, when mixed together, produce a noxious vapor, which has caused a number of workers to feel ill. Which type of hazmat suit would you recommend for firefighters responding to this call?",
+     "choices": [
+      "a Level A suit",
+      "a Level B suit",
+      "a Level C suit",
+      "a Level D suit"
+     ],
+     "directions": "Use the following information to answer questions 102–103.",
+     "passage": "According to the U.S. Department of Homeland Security, a hazmat suit is a “garment worn to protect people from hazardous materials or substances.” Firefighters may have to don hazmat suits at incidents that involve chemical, nuclear, or biological agents or in the event that a fire reaches extreme temperatures that are too hot for typical turnout clothing. The United States classifies hazmat suits according to four levels, labeled A through D. ✓ Level A: This suit protects against gases, vapors, and mists. The suit covers every inch of the body. Inside the suit are a two-way radio and a breathing apparatus that feeds into an enclosed mask. Steel-toed boots and chemical-resistant gloves complete the suit. ✓ Level B: This suit protects against chemical spills and splashes. This suit fits more snugly than a Level A suit, especially around the wrists, ankles, neck, and waist to prevent chemicals from touching skin. A two-way radio and a breathing apparatus may be worn outside the suit. Steel-toed boots and chemical-resistant gloves complete the suit. ✓ Level C: This suit is similar to a Level B suit, but the breathing apparatus is much simpler. The respirator on this suit simply purifies the air the individual breathes. If a chemical has been identified and does not pose a respiratory risk, a Level C suit and respirator may be worn. ✓ Level D: This suit does not protect against chemicals, gases, or vapors."
+    },
+    {
+     "id": "E2-Q103",
+     "kind": "q",
+     "n": 103,
+     "stem": "Officials have confirmed that a white, powdery substance found at a postal facility is anthrax. The hazmat unit that responds to clean up the substance will most likely wear a",
+     "choices": [
+      "Level A suit.",
+      "Level B suit.",
+      "Level C suit.",
+      "Level D suit."
+     ],
+     "passage": "According to the U.S. Department of Homeland Security, a hazmat suit is a “garment worn to protect people from hazardous materials or substances.” Firefighters may have to don hazmat suits at incidents that involve chemical, nuclear, or biological agents or in the event that a fire reaches extreme temperatures that are too hot for typical turnout clothing. The United States classifies hazmat suits according to four levels, labeled A through D. ✓ Level A: This suit protects against gases, vapors, and mists. The suit covers every inch of the body. Inside the suit are a two-way radio and a breathing apparatus that feeds into an enclosed mask. Steel-toed boots and chemical-resistant gloves complete the suit. ✓ Level B: This suit protects against chemical spills and splashes. This suit fits more snugly than a Level A suit, especially around the wrists, ankles, neck, and waist to prevent chemicals from touching skin. A two-way radio and a breathing apparatus may be worn outside the suit. Steel-toed boots and chemical-resistant gloves complete the suit. ✓ Level C: This suit is similar to a Level B suit, but the breathing apparatus is much simpler. The respirator on this suit simply purifies the air the individual breathes. If a chemical has been identified and does not pose a respiratory risk, a Level C suit and respirator may be worn. ✓ Level D: This suit does not protect against chemicals, gases, or vapors."
+    },
+    {
+     "id": "E2-Q104",
+     "kind": "q",
+     "n": 104,
+     "stem": "1, 4, 2, 8, 4, 16, __________, 32, 16, ...",
+     "choices": [
+      "2",
+      "4",
+      "8",
+      "12"
+     ],
+     "directions": "For questions 104–106, choose the number that correctly completes each sequence."
+    },
+    {
+     "id": "E2-Q105",
+     "kind": "q",
+     "n": 105,
+     "stem": "1, 1, 2, 6, 24, __________, 720, 5,040, ...",
+     "choices": [
+      "72",
+      "120",
+      "320",
+      "560"
+     ]
+    },
+    {
+     "id": "E2-Q106",
+     "kind": "q",
+     "n": 106,
+     "stem": "0.00001, __________, 0.001, 0.01, 0.1, 1, 10, 100, ...",
+     "choices": [
+      "0.00001",
+      "0.0001",
+      "0.001",
+      "0.01"
+     ]
+    },
+    {
+     "id": "E2-Q107",
+     "kind": "q",
+     "n": 107,
+     "stem": "Firefighter Rodriguez belongs to a small volunteer department. As a result, few volunteers responded to a small brush fire, and now Firefighter Rodriguez must uncouple a hose by himself. At this point, he has already pressed the male end of the coupling against the ground. What should he do next?",
+     "choices": [
+      "Pick up the female part of the hose coupling.",
+      "Turn the coupling in a counterclockwise direction.",
+      "Press one knee where the hose meets the female coupling’s shank.",
+      "Press one knee on either side of the hose coupling and pull the pieces apart."
+     ],
+     "directions": "Use the following information to answer question 107.",
+     "passage": "Firefighters may find it difficult to uncouple a hose, especially if one firefighter must complete the task on his or her own. He or she may need to use the knee-press method to uncouple the hose. This method requires strength, but it is quite simple to perform. The following steps will lead to the successful uncoupling of a fire hose: 1. Kneel by the hose coupling, and pick up the female part of the coupling. 2. Push the coupling forward so that the male end presses against the ground. 3. With knees spread apart for balance, press one knee where the hose meets the female coupling’s shank. 4. In a counterclockwise direction, turn the swivel briskly while simultaneously applying body weight to loosen the connection."
+    },
+    {
+     "id": "E2-Q108",
+     "kind": "q",
+     "n": 108,
+     "stem": "Firefighters respond to a motor vehicle accident involving a single car. At the scene, they see that a small car has struck a fire hydrant. The fire hydrant is leaking heavily, filling the sidewalk, street, and a nearby lawn and driveway with rushing water. The driver of the car, who smells of alcohol, is seated across the street, where police officers are questioning him. What should the firefighters do first?",
+     "choices": [
+      "They should secure the scene until a tow truck arrives.",
+      "They should attempt to move the car.",
+      "They should check on the driver of the car.",
+      "They should attempt to divert the water and contact the water company."
+     ]
+    },
+    {
+     "id": "E2-Q109",
+     "kind": "q",
+     "n": 109,
+     "stem": "?",
+     "choices": [],
+     "directions": "Choose the image that correctly completes the sequence.",
+     "svg": "E2-Q109.svg"
+    },
+    {
+     "id": "E2-Q110",
+     "kind": "q",
+     "n": 110,
+     "stem": "?",
+     "choices": [],
+     "svg": "E2-Q110.svg"
+    }
+   ]
+  },
+  {
+   "name": "Part 6: Performing Mathematical Calculations",
+   "pages": [
+    {
+     "id": "E2-Q111",
+     "kind": "q",
+     "n": 111,
+     "stem": "A rectangular portable water tank measures 6 feet long, 4 feet wide, and 5 feet deep. How many cubic feet of water will the tank hold if it’s filled to capacity?",
+     "choices": [
+      "4.8 cubic feet",
+      "7.5 cubic feet",
+      "24 cubic feet",
+      "120 cubic feet"
+     ],
+     "directions": "Directions: This section tests your mathematical skills. Read each question and choose the answer that most correctly answers it. You may use scratch paper to figure out the answers, but you may NOT use a calculator. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice."
+    },
+    {
+     "id": "E2-Q112",
+     "kind": "q",
+     "n": 112,
+     "stem": "Convert the following fraction to a mixed number:",
+     "choices": [],
+     "svg": "E2-Q112.svg"
+    },
+    {
+     "id": "E2-Q113",
+     "kind": "q",
+     "n": 113,
+     "stem": "A volunteer fire department sold foot-long hoagies for $5.00 a piece. The department sold a total of 387 hoagies, but a portion of their profits went toward purchasing the ingredients to make the hoagies. If the department earned $1,451.25 after expenses, how much did it spend on ingredients?",
+     "choices": [
+      "$387.75",
+      "$483.75",
+      "$493.25",
+      "$517.25"
+     ]
+    },
+    {
+     "id": "E2-Q114",
+     "kind": "q",
+     "n": 114,
+     "stem": "A fire department fills a round pool with a diameter of 24 feet to a height of 4 feet. It takes the department 3 hours to fill the pool. Approximately how many cubic feet of water was the department able to pump into the pool per hour? (Round π to 3.14.)",
+     "choices": [
+      "507 cubic feet per hour",
+      "567 cubic feet per hour",
+      "603 cubic feet per hour",
+      "675 cubic feet per hour"
+     ]
+    },
+    {
+     "id": "E2-Q115",
+     "kind": "q",
+     "n": 115,
+     "stem": "Firefighter Thomas places caution tape in a perfect square around an accident scene. If he uses 200 feet of tape, what is the total area of the accident scene?",
+     "choices": [
+      "50 square feet",
+      "100 square feet",
+      "2,500 square feet",
+      "10,000 square feet"
+     ]
+    },
+    {
+     "id": "E2-Q116",
+     "kind": "q",
+     "n": 116,
+     "stem": "",
+     "choices": [],
+     "svg": "E2-Q116.svg"
+    },
+    {
+     "id": "E2-Q117",
+     "kind": "q",
+     "n": 117,
+     "stem": "The ratio of males to females in the Lake City Fire Department is 4:1. If the department has 32 male members, how many female members does the department have?",
+     "choices": [
+      "4",
+      "8",
+      "12",
+      "16"
+     ]
+    },
+    {
+     "id": "E2-Q118",
+     "kind": "q",
+     "n": 118,
+     "stem": "A tanker trunk is built to carry 3,500 gallons of water. If 1 gallon of water weighs 8 pounds, how much extra weight does the tanker carry when it’s full of water than when it’s empty?",
+     "choices": [
+      "10 tons",
+      "12 tons",
+      "14 tons",
+      "16 tons"
+     ]
+    },
+    {
+     "id": "E2-Q119",
+     "kind": "q",
+     "n": 119,
+     "stem": "What is written as a decimal?",
+     "choices": [
+      "0.3",
+      "0.6",
+      "0.75",
+      "0.8"
+     ],
+     "svg": "E2-Q119.svg"
+    },
+    {
+     "id": "E2-Q120",
+     "kind": "q",
+     "n": 120,
+     "stem": "A fire engine travels at an average speed of 35 miles per hour to a structure fire 7 miles away. How long will it take the fire engine to reach the fire?",
+     "choices": [
+      "5 minutes",
+      "7 minutes",
+      "10 minutes",
+      "12 minutes"
+     ]
+    },
+    {
+     "id": "E2-Q121",
+     "kind": "q",
+     "n": 121,
+     "stem": "An office building is 220 feet tall. Each story of the building is about 11 feet high. About how many stories does the building have?",
+     "choices": [
+      "10",
+      "11",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "id": "E2-Q122",
+     "kind": "q",
+     "n": 122,
+     "stem": "Firefighter Gross is teaching a fire safety class and has fenced off a triangular area where children will learn to operate fire extinguishers. Using the image below, determine the size of the area Firefighter Gross has created for this exercise. 25 ft. 15 ft.",
+     "choices": [
+      "40 square feet",
+      "93.75 square feet",
+      "187.5 square feet",
+      "375 square feet"
+     ],
+     "svg": "E2-Q122.svg"
+    },
+    {
+     "id": "E2-Q123",
+     "kind": "q",
+     "n": 123,
+     "stem": "During its annual fund drive, the Leavenworth Volunteer Fire Department earned $15,000. Of this money, 75% was mailed to the fire department as part of a letter drive, 20% came from collection points in the city, and 5% came from contributions dropped off at the fire department. About how much money did the fire department earn just from collection points and contributions dropped off at the fire department?",
+     "choices": [
+      "$3,750",
+      "$4,125",
+      "$4,650",
+      "$5,175"
+     ]
+    },
+    {
+     "id": "E2-Q124",
+     "kind": "q",
+     "n": 124,
+     "stem": "Firefighter Shepard loaded 11 hoses of various lengths onto the fire apparatus. If he loaded a total of 975 feet of hose onto the apparatus, what was the average length of each hose?",
+     "choices": [
+      "72.2 feet",
+      "78.4 feet",
+      "80.2 feet",
+      "88.6 feet"
+     ]
+    },
+    {
+     "id": "E2-Q125",
+     "kind": "q",
+     "n": 125,
+     "stem": "Solve for the positive value of x in the following equation: 18 + 8x2 = 50.",
+     "choices": [
+      "",
+      "",
+      "2",
+      "4"
+     ],
+     "svg": "E2-Q125.svg"
+    },
+    {
+     "id": "E2-Q126",
+     "kind": "q",
+     "n": 126,
+     "stem": "When full, the tank on a tanker truck carries 1,500 gallons of water. If 1 cubic foot is equivalent to 7.5 gallons, what is the approximate volume of the tank in cubic feet?",
+     "choices": [
+      "100 cubic feet",
+      "200 cubic feet",
+      "5,625 cubic feet",
+      "11,250 cubic feet"
+     ]
+    },
+    {
+     "id": "E2-Q127",
+     "kind": "q",
+     "n": 127,
+     "stem": "The equation used to calculate friction loss in a hose line is FL = CQ2L. Given that the friction loss coefficient (C) = 25, the length of hose (L) = 1.00, and the total friction loss (FL) = 1,500, what is the approximate flow rate (Q)?",
+     "choices": [
+      "6.3",
+      "7.7",
+      "8.3",
+      "9.7"
+     ]
+    },
+    {
+     "id": "E2-Q128",
+     "kind": "q",
+     "n": 128,
+     "stem": "What is the volume of a cylindrical tank with a radius of 8 feet and a height of 15 feet? (Round π to 3.14.)",
+     "choices": [
+      "201 cubic feet",
+      "377 cubic feet",
+      "3,014 cubic feet",
+      "5,654 cubic feet"
+     ]
+    },
+    {
+     "id": "E2-Q129",
+     "kind": "q",
+     "n": 129,
+     "stem": "",
+     "choices": [
+      "",
+      "1",
+      "",
+      "2"
+     ],
+     "svg": "E2-Q129.svg"
+    },
+    {
+     "id": "E2-Q130",
+     "kind": "q",
+     "n": 130,
+     "stem": "A wildland firefighter is carrying a water tank, which he uses to put out small spot fires. The empty tank weighs about 2.5 pounds. It can carry 5 gallons of water. If 1 gallon of water weighs about 8 pounds, how much does the water tank weigh when it’s full?",
+     "choices": [
+      "40 pounds",
+      "42.5 pounds",
+      "44 pounds",
+      "47.5 pounds"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Part 7: Mechanical Aptitude",
+   "pages": [
+    {
+     "id": "E2-Q131",
+     "kind": "q",
+     "n": 131,
+     "stem": "If Gear 3 spins counterclockwise, which way do Gears 1 and 2 spin?",
+     "choices": [
+      "Gear 1 spins counterclockwise, and Gear 2 spins clockwise.",
+      "Gear 2 spins counterclockwise, and Gear 1 spins clockwise.",
+      "Both Gear 1 and Gear 2 spin counterclockwise.",
+      "Both Gear 1 and Gear 2 spin clockwise."
+     ],
+     "directions": "Directions: This section tests your mechanical aptitude. Read each question and choose the answer that most correctly answers it. Mark the space on your answer sheet that corresponds to the question number and the letter indicating your choice. Use the following image to answer questions 131–132."
+    },
+    {
+     "id": "E2-Q132",
+     "kind": "q",
+     "n": 132,
+     "stem": "Which of the following statements about the gears is true?",
+     "choices": [
+      "Gear 1 makes more revolutions per minute than Gears 2 and 3.",
+      "Gear 2 makes more revolutions per minute than Gears 1 and 3.",
+      "Gear 3 makes more revolutions per minute than Gears 1 and 2.",
+      "Gears 1, 2, and 3 all make the same number of revolutions per minute."
+     ]
+    },
+    {
+     "id": "E2-Q133",
+     "kind": "q",
+     "n": 133,
+     "stem": "A chain saw would most likely be used for",
+     "choices": [
+      "striking.",
+      "prying.",
+      "cutting.",
+      "turning."
+     ]
+    },
+    {
+     "id": "E2-Q134",
+     "kind": "q",
+     "n": 134,
+     "stem": "An extension spring bearing a 10-pound weight has stretched 8 inches. Based on this information, how much would the extension spring stretch if it had a 15-pound weight attached to it instead?",
+     "choices": [
+      "12 inches",
+      "14 inches",
+      "16 inches",
+      "18 inches"
+     ]
+    },
+    {
+     "id": "E2-Q135",
+     "kind": "q",
+     "n": 135,
+     "stem": "In the pulley setup shown in the illustration, Wheel A and Wheel B are connected by a crossed belt. If Wheel A spins clockwise, what does Wheel B do?",
+     "choices": [
+      "Wheel B spins clockwise.",
+      "Wheel B stops spinning.",
+      "Wheel B spins counterclockwise.",
+      "Wheel B spins half a revolution each way."
+     ],
+     "directions": "Use the following image to answer question 135.",
+     "svg": "E2-Q135.svg"
+    },
+    {
+     "id": "E2-Q136",
+     "kind": "q",
+     "n": 136,
+     "stem": "In a wheel-and-axle setup, when the axle turns, it moves",
+     "choices": [
+      "a greater distance than the wheel.",
+      "a lesser distance than the wheel.",
+      "the same distance as the wheel.",
+      "with less force than the wheel."
+     ]
+    },
+    {
+     "id": "E2-Q137",
+     "kind": "q",
+     "n": 137,
+     "stem": "How much force must the firefighter in the illustration apply to the lever to lift the 50-pound box?",
+     "choices": [
+      "25 pounds",
+      "50 pounds",
+      "75 pounds",
+      "100 pounds"
+     ],
+     "directions": "Use the following image to answer questions 137–139.",
+     "svg": "E2-Q137.svg"
+    },
+    {
+     "id": "E2-Q138",
+     "kind": "q",
+     "n": 138,
+     "stem": "How much force would the firefighter in the illustration have to apply if he positioned the fulcrum 4 feet from the box?",
+     "choices": [
+      "20 pounds",
+      "30 pounds",
+      "40 pounds",
+      "50 pounds"
+     ],
+     "svg": "E2-Q138.svg"
+    },
+    {
+     "id": "E2-Q139",
+     "kind": "q",
+     "n": 139,
+     "stem": "If the firefighter in the illustration wants to apply fewer pounds of force to lift the 50-pound box, he should",
+     "choices": [
+      "increase the height of the fulcrum.",
+      "position the fulcrum at the center of the lever.",
+      "decrease the distance between the fulcrum and himself.",
+      "position the fulcrum closer to the box."
+     ],
+     "svg": "E2-Q139.svg"
+    },
+    {
+     "id": "E2-Q140",
+     "kind": "q",
+     "n": 140,
+     "stem": "The main purpose of an inclined plane is to",
+     "choices": [
+      "spread work over a greater distance so it requires less force.",
+      "fasten two objects together and hold them in place.",
+      "gain a mechanical advantage when lifting heavy objects.",
+      "change the direction of an applied force."
+     ]
+    },
+    {
+     "id": "E2-Q141",
+     "kind": "q",
+     "n": 141,
+     "stem": "Ball A and Ball B are the same size and weight, and each is positioned on an inclined plane. Based on the illustration, what will most likely happen?",
+     "choices": [
+      "Ball A will roll faster than Ball B.",
+      "Ball B will roll faster than Ball A.",
+      "Ball A and Ball B will roll at the same speed.",
+      "Ball A will roll, but Ball B will not move."
+     ],
+     "directions": "Use the following image to answer question 141.",
+     "svg": "E2-Q141.svg"
+    },
+    {
+     "id": "E2-Q142",
+     "kind": "q",
+     "n": 142,
+     "stem": "In the pulley setup shown in the image, Wheel A is twice the size of Wheel B. If Wheel A makes 30 revolutions per minute, how many revolutions per minute does Wheel B make?",
+     "choices": [
+      "10",
+      "15",
+      "40",
+      "60"
+     ],
+     "directions": "Use the following image to answer questions 142–143.",
+     "svg": "E2-Q142.svg"
+    },
+    {
+     "id": "E2-Q143",
+     "kind": "q",
+     "n": 143,
+     "stem": "Based on the pulley setup shown in the image, which of the following statements is correct?",
+     "choices": [
+      "Wheel A must spin clockwise, and Wheel B must spin counterclockwise.",
+      "Wheel A and Wheel B must spin in the same direction.",
+      "Wheel A must spin counterclockwise, and Wheel B must spin clockwise.",
+      "Wheel A must make more revolutions per minute than Wheel B."
+     ],
+     "svg": "E2-Q143.svg"
+    },
+    {
+     "id": "E2-Q144",
+     "kind": "q",
+     "n": 144,
+     "stem": "Look at the tool shown below. This tool would most likely be used to",
+     "choices": [
+      "pull down a ceiling.",
+      "make precise cuts in wood.",
+      "pry open the door of a vehicle.",
+      "cut down a large tree."
+     ],
+     "svg": "E2-Q144.svg"
+    },
+    {
+     "id": "E2-Q145",
+     "kind": "q",
+     "n": 145,
+     "stem": "Look at the tool shown below. This tool would most likely be used to",
+     "choices": [
+      "cut through a wire.",
+      "tighten a hose coupling.",
+      "split a log in half.",
+      "remove a nail."
+     ],
+     "svg": "E2-Q145.svg"
+    },
+    {
+     "id": "E2-Q146",
+     "kind": "q",
+     "n": 146,
+     "stem": "Look at the tool shown below. What is the name of this tool?",
+     "choices": [
+      "an extinguisher",
+      "a drill",
+      "an oil can",
+      "a blowtorch"
+     ],
+     "svg": "E2-Q146.svg"
+    },
+    {
+     "id": "E2-Q147",
+     "kind": "q",
+     "n": 147,
+     "stem": "Which of the following tools would you use to cut through a wooden board?",
+     "choices": [],
+     "svg": "E2-Q147.svg"
+    },
+    {
+     "id": "E2-Q148",
+     "kind": "q",
+     "n": 148,
+     "stem": "Which of the following tools would you use to cut through a heavy chain?",
+     "choices": [],
+     "svg": "E2-Q148.svg"
+    },
+    {
+     "id": "E2-Q149",
+     "kind": "q",
+     "n": 149,
+     "stem": "Look at the tool shown below. During forcible entry operations, this tool would most likely be used for",
+     "choices": [
+      "striking.",
+      "prying.",
+      "pulling.",
+      "cutting."
+     ],
+     "svg": "E2-Q149.svg"
+    },
+    {
+     "id": "E2-Q150",
+     "kind": "q",
+     "n": 150,
+     "stem": "Look at the tool shown below. During forcible entry operations, this tool would most likely be used for",
+     "choices": [
+      "pushing.",
+      "cutting.",
+      "prying.",
+      "striking."
+     ],
+     "svg": "E2-Q150.svg"
+    }
+   ]
+  }
+ ]
+}

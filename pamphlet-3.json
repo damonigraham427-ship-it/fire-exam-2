@@ -1,0 +1,1313 @@
+{
+ "exam": 3,
+ "title": "Practice Exam 3",
+ "sections": [
+  {
+   "name": "Memory Materials (Appendix)",
+   "pages": [
+    {
+     "id": "E3-M1",
+     "kind": "illustration",
+     "title": "Apartment floor plan",
+     "svg": "APP3-A.svg"
+    }
+   ]
+  },
+  {
+   "name": "Practice Exam 3 — all questions",
+   "pages": [
+    {
+     "id": "E3-Q1",
+     "kind": "q",
+     "n": 1,
+     "stem": "A firefighter is rescuing a child from a room with only one means of escape. Which one of the following rooms is the firefighter in?",
+     "choices": [
+      "the master bedroom",
+      "bedroom 4",
+      "the kitchen",
+      "bedroom 2"
+     ]
+    },
+    {
+     "id": "E3-Q2",
+     "kind": "q",
+     "n": 2,
+     "stem": "A person wanting to use the fire escape to exit the apartment would be able to access the escape through the window of",
+     "choices": [
+      "the master bedroom.",
+      "bedroom 2.",
+      "bedroom 3.",
+      "the kitchen."
+     ]
+    },
+    {
+     "id": "E3-Q3",
+     "kind": "q",
+     "n": 3,
+     "stem": "If Apartment B is on fire, people in Apartment C closest to the fire would be those spending time in",
+     "choices": [
+      "the master bedroom.",
+      "the kitchen.",
+      "bedroom 4.",
+      "bathroom 2."
+     ]
+    },
+    {
+     "id": "E3-Q4",
+     "kind": "q",
+     "n": 4,
+     "stem": "Firefighters entering the apartment through the entrance door would enter into the",
+     "choices": [
+      "kitchen.",
+      "dining room.",
+      "office.",
+      "living room."
+     ]
+    },
+    {
+     "id": "E3-Q5",
+     "kind": "q",
+     "n": 5,
+     "stem": "Of the following rooms in the apartment, which one does not have a door that closes?",
+     "choices": [
+      "the master bathroom",
+      "the office",
+      "bedroom 2",
+      "the dining room"
+     ]
+    },
+    {
+     "id": "E3-Q6",
+     "kind": "q",
+     "n": 6,
+     "stem": "After responding to a fire at this apartment, a firefighter complains about a room that cannot be accessed from the hallway. Which room is the firefighter referring to?",
+     "choices": [
+      "the kitchen",
+      "the master bathroom",
+      "the office",
+      "the living room"
+     ]
+    },
+    {
+     "id": "E3-Q7",
+     "kind": "q",
+     "n": 7,
+     "stem": "There is a fire in the apartment and the ladder of the fire truck in the street cannot be placed against the fire escape. The ladder should be raised from the street to reach a window in",
+     "choices": [
+      "the master bedroom.",
+      "bedroom 3.",
+      "bedroom 2.",
+      "the office."
+     ]
+    },
+    {
+     "id": "E3-Q8",
+     "kind": "q",
+     "n": 8,
+     "stem": "If there is a fire in bedroom 2 and a firefighter is rescuing a young woman in bedroom 4, the safest and quickest means of escape would be through the",
+     "choices": [
+      "window of bedroom 4.",
+      "living room and the apartment entrance.",
+      "master bedroom.",
+      "master bathroom."
+     ]
+    },
+    {
+     "id": "E3-Q9",
+     "kind": "q",
+     "n": 9,
+     "stem": "If a firefighter needs to enter the office but there is a fire in the hallway, which other room could the firefighter enter to gain access to the office?",
+     "choices": [
+      "the dining room",
+      "the kitchen",
+      "bedroom 2",
+      "the master bedroom"
+     ]
+    },
+    {
+     "id": "E3-Q10",
+     "kind": "q",
+     "n": 10,
+     "stem": "Which of the following choices lists two rooms that have no windows?",
+     "choices": [
+      "bedroom 3 and bedroom 2",
+      "bedroom 4 and bathroom 2",
+      "bedroom 4 and the master bedroom",
+      "bathroom 2 and the master bedroom"
+     ]
+    },
+    {
+     "id": "E3-Q11",
+     "kind": "q",
+     "n": 11,
+     "stem": "A pyromaniac is a person who sets fires",
+     "choices": [
+      "to cover up crimes or collect insurance.",
+      "for vengeance or money.",
+      "to feel comfort or relief.",
+      "because of depression or substance abuse."
+     ],
+     "directions": "Use the information in the following passage to answer questions 11–13.",
+     "passage": "While arsonists intentionally set fires to produce a specific vengeful or monetary result, pyromaniacs are those who seek comfort and relief from starting fires. Pyromania is a recognized impulse-control disorder categorized by the frequent setting of fires, the experience of tension or frustration before setting fires, a deep interest and curiosity in fire equipment and paraphernalia, and the experience of relief or pleasure after a fire has been successfully started. Pyromaniacs do not set fires to cover up crimes, collect insurance, take a stand against the government, or seek revenge. They are also typically not depressed or under the influence of drugs or alcohol when they set fires. Pyromaniacs enjoy watching fires burn."
+    },
+    {
+     "id": "E3-Q12",
+     "kind": "q",
+     "n": 12,
+     "stem": "A pyromaniac who is unable to start a fire may",
+     "choices": [
+      "experience frustration or increased stress.",
+      "attack those preventing him or her from starting a fire.",
+      "choose to smash windows or slit tires instead.",
+      "drink enough alcohol to settle his or her nerves."
+     ],
+     "passage": "While arsonists intentionally set fires to produce a specific vengeful or monetary result, pyromaniacs are those who seek comfort and relief from starting fires. Pyromania is a recognized impulse-control disorder categorized by the frequent setting of fires, the experience of tension or frustration before setting fires, a deep interest and curiosity in fire equipment and paraphernalia, and the experience of relief or pleasure after a fire has been successfully started. Pyromaniacs do not set fires to cover up crimes, collect insurance, take a stand against the government, or seek revenge. They are also typically not depressed or under the influence of drugs or alcohol when they set fires. Pyromaniacs enjoy watching fires burn."
+    },
+    {
+     "id": "E3-Q13",
+     "kind": "q",
+     "n": 13,
+     "stem": "To be diagnosed with pyromania is to be diagnosed with",
+     "choices": [
+      "a mild case of depression.",
+      "an impulse-control disorder.",
+      "an alcohol addiction.",
+      "an antisocial personality."
+     ],
+     "passage": "While arsonists intentionally set fires to produce a specific vengeful or monetary result, pyromaniacs are those who seek comfort and relief from starting fires. Pyromania is a recognized impulse-control disorder categorized by the frequent setting of fires, the experience of tension or frustration before setting fires, a deep interest and curiosity in fire equipment and paraphernalia, and the experience of relief or pleasure after a fire has been successfully started. Pyromaniacs do not set fires to cover up crimes, collect insurance, take a stand against the government, or seek revenge. They are also typically not depressed or under the influence of drugs or alcohol when they set fires. Pyromaniacs enjoy watching fires burn."
+    },
+    {
+     "id": "E3-Q14",
+     "kind": "q",
+     "n": 14,
+     "stem": "Which of the following statements about basement fires is most accurate?",
+     "choices": [
+      "A basement fire typically threatens only the basement of a building.",
+      "A basement fire is a threat to an entire building.",
+      "A basement fire always spreads through the walls of a building.",
+      "A basement fire rarely spreads to the attic of a building."
+     ],
+     "directions": "Use the following passage and image to answer questions 14–20.",
+     "passage": "Basement fires have the potential to threaten an entire building if firefighters do not respond to them correctly. Although the fire may be on the lowest level of the house, smoke and burning embers can make their way up staircases leading from the basement to the attic, sparking additional fires and causing a large amount of smoke damage along the way. Smoke and embers can also sneak into a wall and spread through the height of the house, creating sparks, small fires, and damage in the wall as they move upward. If a building does not have fire-stops (small pieces of wood placed within the walls to stop smoke from spreading upward), smoke can easily travel throughout the home. When responding to a basement fire, firefighters should be prepared to ventilate the area. If the basement does not have ground-level windows, firefighters cannot apply horizontal ventilation. Instead, they must ventilate vertically. The first way to ventilate a basement fire is to create a hole in the side of the house opposite the staircase on the first floor. Smoke will follow the open staircase from the basement to the first floor and then exit through the hole, sometimes with assistance from a fan facing the hole. To avoid moving the smoke up the staircase, firefighters can cut a hole in the ceiling of the basement directly above the fire, which will bring the smoke into the first floor. An additional hole in the side of the house will force the smoke outside. If ventilation cannot occur on the first floor, firefighters may make a hole in the roof. After the smoke and embers reach the attic, via staircase or walls, the smoke escapes out of the top of the house. Firefighters should take care never to direct a stream of water into a hole created for ventilation."
+    },
+    {
+     "id": "E3-Q15",
+     "kind": "q",
+     "n": 15,
+     "stem": "Basement fires use which of the following parts of a building to spread to additional floors?",
+     "choices": [
+      "garages",
+      "ceilings",
+      "staircases",
+      "doorways"
+     ],
+     "passage": "Basement fires have the potential to threaten an entire building if firefighters do not respond to them correctly. Although the fire may be on the lowest level of the house, smoke and burning embers can make their way up staircases leading from the basement to the attic, sparking additional fires and causing a large amount of smoke damage along the way. Smoke and embers can also sneak into a wall and spread through the height of the house, creating sparks, small fires, and damage in the wall as they move upward. If a building does not have fire-stops (small pieces of wood placed within the walls to stop smoke from spreading upward), smoke can easily travel throughout the home. When responding to a basement fire, firefighters should be prepared to ventilate the area. If the basement does not have ground-level windows, firefighters cannot apply horizontal ventilation. Instead, they must ventilate vertically. The first way to ventilate a basement fire is to create a hole in the side of the house opposite the staircase on the first floor. Smoke will follow the open staircase from the basement to the first floor and then exit through the hole, sometimes with assistance from a fan facing the hole. To avoid moving the smoke up the staircase, firefighters can cut a hole in the ceiling of the basement directly above the fire, which will bring the smoke into the first floor. An additional hole in the side of the house will force the smoke outside. If ventilation cannot occur on the first floor, firefighters may make a hole in the roof. After the smoke and embers reach the attic, via staircase or walls, the smoke escapes out of the top of the house. Firefighters should take care never to direct a stream of water into a hole created for ventilation."
+    },
+    {
+     "id": "E3-Q16",
+     "kind": "q",
+     "n": 16,
+     "stem": "Which of the following might prevent a fire from spreading through the walls of a building?",
+     "choices": [
+      "windows",
+      "staircases",
+      "insulation",
+      "fire-stops"
+     ],
+     "passage": "Basement fires have the potential to threaten an entire building if firefighters do not respond to them correctly. Although the fire may be on the lowest level of the house, smoke and burning embers can make their way up staircases leading from the basement to the attic, sparking additional fires and causing a large amount of smoke damage along the way. Smoke and embers can also sneak into a wall and spread through the height of the house, creating sparks, small fires, and damage in the wall as they move upward. If a building does not have fire-stops (small pieces of wood placed within the walls to stop smoke from spreading upward), smoke can easily travel throughout the home. When responding to a basement fire, firefighters should be prepared to ventilate the area. If the basement does not have ground-level windows, firefighters cannot apply horizontal ventilation. Instead, they must ventilate vertically. The first way to ventilate a basement fire is to create a hole in the side of the house opposite the staircase on the first floor. Smoke will follow the open staircase from the basement to the first floor and then exit through the hole, sometimes with assistance from a fan facing the hole. To avoid moving the smoke up the staircase, firefighters can cut a hole in the ceiling of the basement directly above the fire, which will bring the smoke into the first floor. An additional hole in the side of the house will force the smoke outside. If ventilation cannot occur on the first floor, firefighters may make a hole in the roof. After the smoke and embers reach the attic, via staircase or walls, the smoke escapes out of the top of the house. Firefighters should take care never to direct a stream of water into a hole created for ventilation."
+    },
+    {
+     "id": "E3-Q17",
+     "kind": "q",
+     "n": 17,
+     "stem": "When creating ventilation, firefighters should never",
+     "choices": [
+      "direct water into the hole.",
+      "make a hole in the ceiling above a fire.",
+      "make a hole in the roof of a building.",
+      "use horizontal ventilation techniques."
+     ],
+     "passage": "Basement fires have the potential to threaten an entire building if firefighters do not respond to them correctly. Although the fire may be on the lowest level of the house, smoke and burning embers can make their way up staircases leading from the basement to the attic, sparking additional fires and causing a large amount of smoke damage along the way. Smoke and embers can also sneak into a wall and spread through the height of the house, creating sparks, small fires, and damage in the wall as they move upward. If a building does not have fire-stops (small pieces of wood placed within the walls to stop smoke from spreading upward), smoke can easily travel throughout the home. When responding to a basement fire, firefighters should be prepared to ventilate the area. If the basement does not have ground-level windows, firefighters cannot apply horizontal ventilation. Instead, they must ventilate vertically. The first way to ventilate a basement fire is to create a hole in the side of the house opposite the staircase on the first floor. Smoke will follow the open staircase from the basement to the first floor and then exit through the hole, sometimes with assistance from a fan facing the hole. To avoid moving the smoke up the staircase, firefighters can cut a hole in the ceiling of the basement directly above the fire, which will bring the smoke into the first floor. An additional hole in the side of the house will force the smoke outside. If ventilation cannot occur on the first floor, firefighters may make a hole in the roof. After the smoke and embers reach the attic, via staircase or walls, the smoke escapes out of the top of the house. Firefighters should take care never to direct a stream of water into a hole created for ventilation."
+    },
+    {
+     "id": "E3-Q18",
+     "kind": "q",
+     "n": 18,
+     "stem": "One way firefighters could ventilate the basement fire pictured in the image would be to",
+     "choices": [
+      "make a hole in floor above the fire and in the exterior wall of the living room on the first floor.",
+      "make a hole in the floor above the fire and open the doorway to the staircase on the first floor.",
+      "make a hole in the exterior basement wall under the staircase.",
+      "place a fan in the basement to direct the smoke up the staircase."
+     ],
+     "passage": "Basement fires have the potential to threaten an entire building if firefighters do not respond to them correctly. Although the fire may be on the lowest level of the house, smoke and burning embers can make their way up staircases leading from the basement to the attic, sparking additional fires and causing a large amount of smoke damage along the way. Smoke and embers can also sneak into a wall and spread through the height of the house, creating sparks, small fires, and damage in the wall as they move upward. If a building does not have fire-stops (small pieces of wood placed within the walls to stop smoke from spreading upward), smoke can easily travel throughout the home. When responding to a basement fire, firefighters should be prepared to ventilate the area. If the basement does not have ground-level windows, firefighters cannot apply horizontal ventilation. Instead, they must ventilate vertically. The first way to ventilate a basement fire is to create a hole in the side of the house opposite the staircase on the first floor. Smoke will follow the open staircase from the basement to the first floor and then exit through the hole, sometimes with assistance from a fan facing the hole. To avoid moving the smoke up the staircase, firefighters can cut a hole in the ceiling of the basement directly above the fire, which will bring the smoke into the first floor. An additional hole in the side of the house will force the smoke outside. If ventilation cannot occur on the first floor, firefighters may make a hole in the roof. After the smoke and embers reach the attic, via staircase or walls, the smoke escapes out of the top of the house. Firefighters should take care never to direct a stream of water into a hole created for ventilation.",
+     "svg": "E3-Q18.svg"
+    },
+    {
+     "id": "E3-Q19",
+     "kind": "q",
+     "n": 19,
+     "stem": "If firefighters cannot create a ventilation hole in the floor above the fire, another option for ventilation is to make a hole in the wall",
+     "choices": [
+      "on the same side of the building as the staircase.",
+      "opposite the staircase on the sixth floor.",
+      "opposite the staircase on the first floor.",
+      "on the second floor of the building."
+     ],
+     "passage": "Basement fires have the potential to threaten an entire building if firefighters do not respond to them correctly. Although the fire may be on the lowest level of the house, smoke and burning embers can make their way up staircases leading from the basement to the attic, sparking additional fires and causing a large amount of smoke damage along the way. Smoke and embers can also sneak into a wall and spread through the height of the house, creating sparks, small fires, and damage in the wall as they move upward. If a building does not have fire-stops (small pieces of wood placed within the walls to stop smoke from spreading upward), smoke can easily travel throughout the home. When responding to a basement fire, firefighters should be prepared to ventilate the area. If the basement does not have ground-level windows, firefighters cannot apply horizontal ventilation. Instead, they must ventilate vertically. The first way to ventilate a basement fire is to create a hole in the side of the house opposite the staircase on the first floor. Smoke will follow the open staircase from the basement to the first floor and then exit through the hole, sometimes with assistance from a fan facing the hole. To avoid moving the smoke up the staircase, firefighters can cut a hole in the ceiling of the basement directly above the fire, which will bring the smoke into the first floor. An additional hole in the side of the house will force the smoke outside. If ventilation cannot occur on the first floor, firefighters may make a hole in the roof. After the smoke and embers reach the attic, via staircase or walls, the smoke escapes out of the top of the house. Firefighters should take care never to direct a stream of water into a hole created for ventilation."
+    },
+    {
+     "id": "E3-Q20",
+     "kind": "q",
+     "n": 20,
+     "stem": "Firefighters were unable to create a ventilation opening on the first floor, and smoke and fire have traveled through the walls and reached the attic of the building pictured in the diagram. Firefighters should",
+     "choices": [
+      "place a fan at the top of the staircase.",
+      "make a hole in the roof for vertical ventilation.",
+      "make a hole in the staircase on the sixth floor.",
+      "open all the windows throughout the building."
+     ],
+     "passage": "Basement fires have the potential to threaten an entire building if firefighters do not respond to them correctly. Although the fire may be on the lowest level of the house, smoke and burning embers can make their way up staircases leading from the basement to the attic, sparking additional fires and causing a large amount of smoke damage along the way. Smoke and embers can also sneak into a wall and spread through the height of the house, creating sparks, small fires, and damage in the wall as they move upward. If a building does not have fire-stops (small pieces of wood placed within the walls to stop smoke from spreading upward), smoke can easily travel throughout the home. When responding to a basement fire, firefighters should be prepared to ventilate the area. If the basement does not have ground-level windows, firefighters cannot apply horizontal ventilation. Instead, they must ventilate vertically. The first way to ventilate a basement fire is to create a hole in the side of the house opposite the staircase on the first floor. Smoke will follow the open staircase from the basement to the first floor and then exit through the hole, sometimes with assistance from a fan facing the hole. To avoid moving the smoke up the staircase, firefighters can cut a hole in the ceiling of the basement directly above the fire, which will bring the smoke into the first floor. An additional hole in the side of the house will force the smoke outside. If ventilation cannot occur on the first floor, firefighters may make a hole in the roof. After the smoke and embers reach the attic, via staircase or walls, the smoke escapes out of the top of the house. Firefighters should take care never to direct a stream of water into a hole created for ventilation.",
+     "svg": "E3-Q20.svg"
+    },
+    {
+     "id": "E3-Q21",
+     "kind": "q",
+     "n": 21,
+     "stem": "When firefighters arrive on the scene of a traffic accident, they may use which of the following as road blocks?",
+     "choices": [
+      "damaged vehicles",
+      "piles of wood and cribbing",
+      "other firefighters",
+      "fire trucks"
+     ],
+     "directions": "Use the information in the following passage to answer questions 21–28.",
+     "passage": "When firefighters are called to the scene of a traffic accident, they should be prepared to encounter a victim trapped in one or more of the vehicles involved in the crash. As they arrive on the scene, firefighters should evaluate their surroundings. This includes noting how many vehicles were involved, additional traffic hazards, the potential for fires, and the presence of hazardous materials. While sizing up the scene, firefighters often use their trucks as roadblocks. They may park across lanes or only in the closest lane to the scene. Their goal is simple: to keep pedestrians and other drivers away from the potential for danger. In an ideal situation, at least one firefighter is responsible for assessing each vehicle. In this case, all vehicles receive simultaneous and equal attention. After receiving their vehicle assignments, firefighters then search the area surrounding the vehicle for anything that may pose a threat to any victims or rescue personnel. This may include gas or fuel spills, small fires, or an unstable vehicle that can roll forward, backward, or onto its side. To ensure that a vehicle does not move while firefighters are attempting to rescue the victim from the car, firefighters typically place wooden cribbing (pieces of wood of various sizes) and wedges in front of or behind the tires to secure them in place. If the vehicle is on its side, firefighters crib the vehicle to stop it from flipping over. This may involve placing blocks of wood beneath the side of the vehicle that is on the ground. If it is safe to approach the vehicle, a firefighter must then assess a victim. To assess and eventually remove the victim, emergency personnel must move pieces of the vehicle away from the victim. The doors, windows, gas pedals, seat belts, dashboard, and even steering wheel can be easily taken from the vehicle to provide better access to the victim. It is vital that firefighters take the car away from the victim before they attempt to take the victim out of the car. Firefighters should package the victim (dress and bandage wounds, splint broken bones, and immobilize the body) before removing him or her from the vehicle. After the victim is packaged, firefighters must cover all sharp edges — broken glass, splintered metal or plastic — with blankets or other cloths to ensure that the victim and rescue personnel do not receive cuts, scrapes, or other injuries while moving away from the vehicle."
+    },
+    {
+     "id": "E3-Q22",
+     "kind": "q",
+     "n": 22,
+     "stem": "When firefighters crib a vehicle, they",
+     "choices": [
+      "remove parts of it.",
+      "keep it from moving.",
+      "cover all sharp edges.",
+      "clean up fuel spills."
+     ],
+     "passage": "When firefighters are called to the scene of a traffic accident, they should be prepared to encounter a victim trapped in one or more of the vehicles involved in the crash. As they arrive on the scene, firefighters should evaluate their surroundings. This includes noting how many vehicles were involved, additional traffic hazards, the potential for fires, and the presence of hazardous materials. While sizing up the scene, firefighters often use their trucks as roadblocks. They may park across lanes or only in the closest lane to the scene. Their goal is simple: to keep pedestrians and other drivers away from the potential for danger. In an ideal situation, at least one firefighter is responsible for assessing each vehicle. In this case, all vehicles receive simultaneous and equal attention. After receiving their vehicle assignments, firefighters then search the area surrounding the vehicle for anything that may pose a threat to any victims or rescue personnel. This may include gas or fuel spills, small fires, or an unstable vehicle that can roll forward, backward, or onto its side. To ensure that a vehicle does not move while firefighters are attempting to rescue the victim from the car, firefighters typically place wooden cribbing (pieces of wood of various sizes) and wedges in front of or behind the tires to secure them in place. If the vehicle is on its side, firefighters crib the vehicle to stop it from flipping over. This may involve placing blocks of wood beneath the side of the vehicle that is on the ground. If it is safe to approach the vehicle, a firefighter must then assess a victim. To assess and eventually remove the victim, emergency personnel must move pieces of the vehicle away from the victim. The doors, windows, gas pedals, seat belts, dashboard, and even steering wheel can be easily taken from the vehicle to provide better access to the victim. It is vital that firefighters take the car away from the victim before they attempt to take the victim out of the car. Firefighters should package the victim (dress and bandage wounds, splint broken bones, and immobilize the body) before removing him or her from the vehicle. After the victim is packaged, firefighters must cover all sharp edges — broken glass, splintered metal or plastic — with blankets or other cloths to ensure that the victim and rescue personnel do not receive cuts, scrapes, or other injuries while moving away from the vehicle."
+    },
+    {
+     "id": "E3-Q23",
+     "kind": "q",
+     "n": 23,
+     "stem": "Ideally, how many vehicles should a single firefighter assess at the scene of an accident?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "all vehicles involved"
+     ],
+     "passage": "When firefighters are called to the scene of a traffic accident, they should be prepared to encounter a victim trapped in one or more of the vehicles involved in the crash. As they arrive on the scene, firefighters should evaluate their surroundings. This includes noting how many vehicles were involved, additional traffic hazards, the potential for fires, and the presence of hazardous materials. While sizing up the scene, firefighters often use their trucks as roadblocks. They may park across lanes or only in the closest lane to the scene. Their goal is simple: to keep pedestrians and other drivers away from the potential for danger. In an ideal situation, at least one firefighter is responsible for assessing each vehicle. In this case, all vehicles receive simultaneous and equal attention. After receiving their vehicle assignments, firefighters then search the area surrounding the vehicle for anything that may pose a threat to any victims or rescue personnel. This may include gas or fuel spills, small fires, or an unstable vehicle that can roll forward, backward, or onto its side. To ensure that a vehicle does not move while firefighters are attempting to rescue the victim from the car, firefighters typically place wooden cribbing (pieces of wood of various sizes) and wedges in front of or behind the tires to secure them in place. If the vehicle is on its side, firefighters crib the vehicle to stop it from flipping over. This may involve placing blocks of wood beneath the side of the vehicle that is on the ground. If it is safe to approach the vehicle, a firefighter must then assess a victim. To assess and eventually remove the victim, emergency personnel must move pieces of the vehicle away from the victim. The doors, windows, gas pedals, seat belts, dashboard, and even steering wheel can be easily taken from the vehicle to provide better access to the victim. It is vital that firefighters take the car away from the victim before they attempt to take the victim out of the car. Firefighters should package the victim (dress and bandage wounds, splint broken bones, and immobilize the body) before removing him or her from the vehicle. After the victim is packaged, firefighters must cover all sharp edges — broken glass, splintered metal or plastic — with blankets or other cloths to ensure that the victim and rescue personnel do not receive cuts, scrapes, or other injuries while moving away from the vehicle."
+    },
+    {
+     "id": "E3-Q24",
+     "kind": "q",
+     "n": 24,
+     "stem": "When firefighters package a victim, they",
+     "choices": [
+      "take the victim out of the vehicle.",
+      "cover up sharp edges in the vehicle.",
+      "take care of the victim’s wounds.",
+      "take away parts of the vehicle."
+     ],
+     "passage": "When firefighters are called to the scene of a traffic accident, they should be prepared to encounter a victim trapped in one or more of the vehicles involved in the crash. As they arrive on the scene, firefighters should evaluate their surroundings. This includes noting how many vehicles were involved, additional traffic hazards, the potential for fires, and the presence of hazardous materials. While sizing up the scene, firefighters often use their trucks as roadblocks. They may park across lanes or only in the closest lane to the scene. Their goal is simple: to keep pedestrians and other drivers away from the potential for danger. In an ideal situation, at least one firefighter is responsible for assessing each vehicle. In this case, all vehicles receive simultaneous and equal attention. After receiving their vehicle assignments, firefighters then search the area surrounding the vehicle for anything that may pose a threat to any victims or rescue personnel. This may include gas or fuel spills, small fires, or an unstable vehicle that can roll forward, backward, or onto its side. To ensure that a vehicle does not move while firefighters are attempting to rescue the victim from the car, firefighters typically place wooden cribbing (pieces of wood of various sizes) and wedges in front of or behind the tires to secure them in place. If the vehicle is on its side, firefighters crib the vehicle to stop it from flipping over. This may involve placing blocks of wood beneath the side of the vehicle that is on the ground. If it is safe to approach the vehicle, a firefighter must then assess a victim. To assess and eventually remove the victim, emergency personnel must move pieces of the vehicle away from the victim. The doors, windows, gas pedals, seat belts, dashboard, and even steering wheel can be easily taken from the vehicle to provide better access to the victim. It is vital that firefighters take the car away from the victim before they attempt to take the victim out of the car. Firefighters should package the victim (dress and bandage wounds, splint broken bones, and immobilize the body) before removing him or her from the vehicle. After the victim is packaged, firefighters must cover all sharp edges — broken glass, splintered metal or plastic — with blankets or other cloths to ensure that the victim and rescue personnel do not receive cuts, scrapes, or other injuries while moving away from the vehicle."
+    },
+    {
+     "id": "E3-Q25",
+     "kind": "q",
+     "n": 25,
+     "stem": "If firefighters want to secure a vehicle that they discovered on its side, they would",
+     "choices": [
+      "take the vehicle apart piece by piece.",
+      "turn the vehicle over so it sits on its tires.",
+      "place blocks of wood beneath the side on the ground.",
+      "place blocks of wood behind its front and back tires."
+     ],
+     "passage": "When firefighters are called to the scene of a traffic accident, they should be prepared to encounter a victim trapped in one or more of the vehicles involved in the crash. As they arrive on the scene, firefighters should evaluate their surroundings. This includes noting how many vehicles were involved, additional traffic hazards, the potential for fires, and the presence of hazardous materials. While sizing up the scene, firefighters often use their trucks as roadblocks. They may park across lanes or only in the closest lane to the scene. Their goal is simple: to keep pedestrians and other drivers away from the potential for danger. In an ideal situation, at least one firefighter is responsible for assessing each vehicle. In this case, all vehicles receive simultaneous and equal attention. After receiving their vehicle assignments, firefighters then search the area surrounding the vehicle for anything that may pose a threat to any victims or rescue personnel. This may include gas or fuel spills, small fires, or an unstable vehicle that can roll forward, backward, or onto its side. To ensure that a vehicle does not move while firefighters are attempting to rescue the victim from the car, firefighters typically place wooden cribbing (pieces of wood of various sizes) and wedges in front of or behind the tires to secure them in place. If the vehicle is on its side, firefighters crib the vehicle to stop it from flipping over. This may involve placing blocks of wood beneath the side of the vehicle that is on the ground. If it is safe to approach the vehicle, a firefighter must then assess a victim. To assess and eventually remove the victim, emergency personnel must move pieces of the vehicle away from the victim. The doors, windows, gas pedals, seat belts, dashboard, and even steering wheel can be easily taken from the vehicle to provide better access to the victim. It is vital that firefighters take the car away from the victim before they attempt to take the victim out of the car. Firefighters should package the victim (dress and bandage wounds, splint broken bones, and immobilize the body) before removing him or her from the vehicle. After the victim is packaged, firefighters must cover all sharp edges — broken glass, splintered metal or plastic — with blankets or other cloths to ensure that the victim and rescue personnel do not receive cuts, scrapes, or other injuries while moving away from the vehicle."
+    },
+    {
+     "id": "E3-Q26",
+     "kind": "q",
+     "n": 26,
+     "stem": "To assess an accident victim trapped inside a vehicle, firefighters should remove all of the following EXCEPT the",
+     "choices": [
+      "vehicle’s doors.",
+      "steering wheel.",
+      "accident victim.",
+      "dashboard."
+     ],
+     "passage": "When firefighters are called to the scene of a traffic accident, they should be prepared to encounter a victim trapped in one or more of the vehicles involved in the crash. As they arrive on the scene, firefighters should evaluate their surroundings. This includes noting how many vehicles were involved, additional traffic hazards, the potential for fires, and the presence of hazardous materials. While sizing up the scene, firefighters often use their trucks as roadblocks. They may park across lanes or only in the closest lane to the scene. Their goal is simple: to keep pedestrians and other drivers away from the potential for danger. In an ideal situation, at least one firefighter is responsible for assessing each vehicle. In this case, all vehicles receive simultaneous and equal attention. After receiving their vehicle assignments, firefighters then search the area surrounding the vehicle for anything that may pose a threat to any victims or rescue personnel. This may include gas or fuel spills, small fires, or an unstable vehicle that can roll forward, backward, or onto its side. To ensure that a vehicle does not move while firefighters are attempting to rescue the victim from the car, firefighters typically place wooden cribbing (pieces of wood of various sizes) and wedges in front of or behind the tires to secure them in place. If the vehicle is on its side, firefighters crib the vehicle to stop it from flipping over. This may involve placing blocks of wood beneath the side of the vehicle that is on the ground. If it is safe to approach the vehicle, a firefighter must then assess a victim. To assess and eventually remove the victim, emergency personnel must move pieces of the vehicle away from the victim. The doors, windows, gas pedals, seat belts, dashboard, and even steering wheel can be easily taken from the vehicle to provide better access to the victim. It is vital that firefighters take the car away from the victim before they attempt to take the victim out of the car. Firefighters should package the victim (dress and bandage wounds, splint broken bones, and immobilize the body) before removing him or her from the vehicle. After the victim is packaged, firefighters must cover all sharp edges — broken glass, splintered metal or plastic — with blankets or other cloths to ensure that the victim and rescue personnel do not receive cuts, scrapes, or other injuries while moving away from the vehicle."
+    },
+    {
+     "id": "E3-Q27",
+     "kind": "q",
+     "n": 27,
+     "stem": "A firefighter wants to remove a trapped victim from a vehicle. Which of the following should the firefighter do LAST?",
+     "choices": [
+      "Cover the vehicle’s sharp edges.",
+      "Dress and bandage the victim’s wounds.",
+      "Assess the victim for injuries.",
+      "Immobilize the victim’s body."
+     ],
+     "passage": "When firefighters are called to the scene of a traffic accident, they should be prepared to encounter a victim trapped in one or more of the vehicles involved in the crash. As they arrive on the scene, firefighters should evaluate their surroundings. This includes noting how many vehicles were involved, additional traffic hazards, the potential for fires, and the presence of hazardous materials. While sizing up the scene, firefighters often use their trucks as roadblocks. They may park across lanes or only in the closest lane to the scene. Their goal is simple: to keep pedestrians and other drivers away from the potential for danger. In an ideal situation, at least one firefighter is responsible for assessing each vehicle. In this case, all vehicles receive simultaneous and equal attention. After receiving their vehicle assignments, firefighters then search the area surrounding the vehicle for anything that may pose a threat to any victims or rescue personnel. This may include gas or fuel spills, small fires, or an unstable vehicle that can roll forward, backward, or onto its side. To ensure that a vehicle does not move while firefighters are attempting to rescue the victim from the car, firefighters typically place wooden cribbing (pieces of wood of various sizes) and wedges in front of or behind the tires to secure them in place. If the vehicle is on its side, firefighters crib the vehicle to stop it from flipping over. This may involve placing blocks of wood beneath the side of the vehicle that is on the ground. If it is safe to approach the vehicle, a firefighter must then assess a victim. To assess and eventually remove the victim, emergency personnel must move pieces of the vehicle away from the victim. The doors, windows, gas pedals, seat belts, dashboard, and even steering wheel can be easily taken from the vehicle to provide better access to the victim. It is vital that firefighters take the car away from the victim before they attempt to take the victim out of the car. Firefighters should package the victim (dress and bandage wounds, splint broken bones, and immobilize the body) before removing him or her from the vehicle. After the victim is packaged, firefighters must cover all sharp edges — broken glass, splintered metal or plastic — with blankets or other cloths to ensure that the victim and rescue personnel do not receive cuts, scrapes, or other injuries while moving away from the vehicle."
+    },
+    {
+     "id": "E3-Q28",
+     "kind": "q",
+     "n": 28,
+     "stem": "What should a firefighter do BEFORE assessing an accident victim?",
+     "choices": [
+      "Remove the victim from the vehicle.",
+      "Notify additional emergency personnel.",
+      "Cover all sharp edges in the vehicle.",
+      "Look around the vehicle for potential dangers."
+     ],
+     "passage": "When firefighters are called to the scene of a traffic accident, they should be prepared to encounter a victim trapped in one or more of the vehicles involved in the crash. As they arrive on the scene, firefighters should evaluate their surroundings. This includes noting how many vehicles were involved, additional traffic hazards, the potential for fires, and the presence of hazardous materials. While sizing up the scene, firefighters often use their trucks as roadblocks. They may park across lanes or only in the closest lane to the scene. Their goal is simple: to keep pedestrians and other drivers away from the potential for danger. In an ideal situation, at least one firefighter is responsible for assessing each vehicle. In this case, all vehicles receive simultaneous and equal attention. After receiving their vehicle assignments, firefighters then search the area surrounding the vehicle for anything that may pose a threat to any victims or rescue personnel. This may include gas or fuel spills, small fires, or an unstable vehicle that can roll forward, backward, or onto its side. To ensure that a vehicle does not move while firefighters are attempting to rescue the victim from the car, firefighters typically place wooden cribbing (pieces of wood of various sizes) and wedges in front of or behind the tires to secure them in place. If the vehicle is on its side, firefighters crib the vehicle to stop it from flipping over. This may involve placing blocks of wood beneath the side of the vehicle that is on the ground. If it is safe to approach the vehicle, a firefighter must then assess a victim. To assess and eventually remove the victim, emergency personnel must move pieces of the vehicle away from the victim. The doors, windows, gas pedals, seat belts, dashboard, and even steering wheel can be easily taken from the vehicle to provide better access to the victim. It is vital that firefighters take the car away from the victim before they attempt to take the victim out of the car. Firefighters should package the victim (dress and bandage wounds, splint broken bones, and immobilize the body) before removing him or her from the vehicle. After the victim is packaged, firefighters must cover all sharp edges — broken glass, splintered metal or plastic — with blankets or other cloths to ensure that the victim and rescue personnel do not receive cuts, scrapes, or other injuries while moving away from the vehicle."
+    },
+    {
+     "id": "E3-Q29",
+     "kind": "q",
+     "n": 29,
+     "stem": "The main point of this passage is that people should",
+     "choices": [
+      "know to roll out of bed and onto the floor when alerted to a fire.",
+      "be aware of fire safety practices so they can escape a fire without injury.",
+      "remember to install properly operating fire alarms throughout their homes.",
+      "always go to bed with a whistle or other noisemaker close by."
+     ],
+     "directions": "Use the information in the following passage to answer questions 29–32.",
+     "passage": "When firefighters lecture groups about fire safety in their homes or at community/residential meetings, their main objective should be to convince their audience to embrace firesafe practices in their everyday lives. Understanding the value of being prepared for a fire may persuade people to be more conscious of fire hazards in their homes. If people know how to act during a fire, they may be able to escape from the building before firefighters arrive on scene. The following safety rules and precautions may aid a person in safely escaping a fire: ✓ Install and ensure the proper operation of smoke detectors. ✓ Agree upon a meeting place outside the home if a fire occurs. ✓ Keep all bedroom doors closed while asleep. ✓ Ensure that all windows are operable. ✓ Ensure that every room has at least two unblocked fire exits. ✓ Keep a whistle or other noisemaker in all rooms to use as an alert of smoke or fire. ✓ Train all occupants in the proper use of the fire escape ladder. ✓ Roll out of bed and onto the floor when alerted to a fire. Do not sit or stand. ✓ Stay close to the floor, because extreme heat and smoke rise toward the ceiling. ✓ Crawl to the door and feel it with the back of your hand. ✓ If the door is warm, use a window for escape. ✓ Go to the established meeting place. ✓ Call the fire department to report the fire."
+    },
+    {
+     "id": "E3-Q30",
+     "kind": "q",
+     "n": 30,
+     "stem": "Which of the following should you do first when you are alerted to a fire during the night?",
+     "choices": [
+      "Close the bedroom door.",
+      "Blow a whistle to alert others.",
+      "Call the fire department to report the fire.",
+      "Roll out of the bed and onto the floor."
+     ],
+     "passage": "When firefighters lecture groups about fire safety in their homes or at community/residential meetings, their main objective should be to convince their audience to embrace firesafe practices in their everyday lives. Understanding the value of being prepared for a fire may persuade people to be more conscious of fire hazards in their homes. If people know how to act during a fire, they may be able to escape from the building before firefighters arrive on scene. The following safety rules and precautions may aid a person in safely escaping a fire: ✓ Install and ensure the proper operation of smoke detectors. ✓ Agree upon a meeting place outside the home if a fire occurs. ✓ Keep all bedroom doors closed while asleep. ✓ Ensure that all windows are operable. ✓ Ensure that every room has at least two unblocked fire exits. ✓ Keep a whistle or other noisemaker in all rooms to use as an alert of smoke or fire. ✓ Train all occupants in the proper use of the fire escape ladder. ✓ Roll out of bed and onto the floor when alerted to a fire. Do not sit or stand. ✓ Stay close to the floor, because extreme heat and smoke rise toward the ceiling. ✓ Crawl to the door and feel it with the back of your hand. ✓ If the door is warm, use a window for escape. ✓ Go to the established meeting place. ✓ Call the fire department to report the fire."
+    },
+    {
+     "id": "E3-Q31",
+     "kind": "q",
+     "n": 31,
+     "stem": "All of the following steps should be performed before a fire takes place EXCEPT",
+     "choices": [
+      "training all occupants in the proper use of the fire escape.",
+      "ensuring that all windows can be opened easily.",
+      "calling the fire department to report the fire.",
+      "establishing a safe place to meet outside of the building."
+     ],
+     "passage": "When firefighters lecture groups about fire safety in their homes or at community/residential meetings, their main objective should be to convince their audience to embrace firesafe practices in their everyday lives. Understanding the value of being prepared for a fire may persuade people to be more conscious of fire hazards in their homes. If people know how to act during a fire, they may be able to escape from the building before firefighters arrive on scene. The following safety rules and precautions may aid a person in safely escaping a fire: ✓ Install and ensure the proper operation of smoke detectors. ✓ Agree upon a meeting place outside the home if a fire occurs. ✓ Keep all bedroom doors closed while asleep. ✓ Ensure that all windows are operable. ✓ Ensure that every room has at least two unblocked fire exits. ✓ Keep a whistle or other noisemaker in all rooms to use as an alert of smoke or fire. ✓ Train all occupants in the proper use of the fire escape ladder. ✓ Roll out of bed and onto the floor when alerted to a fire. Do not sit or stand. ✓ Stay close to the floor, because extreme heat and smoke rise toward the ceiling. ✓ Crawl to the door and feel it with the back of your hand. ✓ If the door is warm, use a window for escape. ✓ Go to the established meeting place. ✓ Call the fire department to report the fire."
+    },
+    {
+     "id": "E3-Q32",
+     "kind": "q",
+     "n": 32,
+     "stem": "This passage states that firefighters should",
+     "choices": [
+      "train the occupants of a house to use a fire escape ladder.",
+      "understand the value of being prepared for a fire.",
+      "use a window for escape in the event that a door feels warm.",
+      "convince their audience to embrace fire-safe practices."
+     ],
+     "passage": "When firefighters lecture groups about fire safety in their homes or at community/residential meetings, their main objective should be to convince their audience to embrace firesafe practices in their everyday lives. Understanding the value of being prepared for a fire may persuade people to be more conscious of fire hazards in their homes. If people know how to act during a fire, they may be able to escape from the building before firefighters arrive on scene. The following safety rules and precautions may aid a person in safely escaping a fire: ✓ Install and ensure the proper operation of smoke detectors. ✓ Agree upon a meeting place outside the home if a fire occurs. ✓ Keep all bedroom doors closed while asleep. ✓ Ensure that all windows are operable. ✓ Ensure that every room has at least two unblocked fire exits. ✓ Keep a whistle or other noisemaker in all rooms to use as an alert of smoke or fire. ✓ Train all occupants in the proper use of the fire escape ladder. ✓ Roll out of bed and onto the floor when alerted to a fire. Do not sit or stand. ✓ Stay close to the floor, because extreme heat and smoke rise toward the ceiling. ✓ Crawl to the door and feel it with the back of your hand. ✓ If the door is warm, use a window for escape. ✓ Go to the established meeting place. ✓ Call the fire department to report the fire."
+    },
+    {
+     "id": "E3-Q33",
+     "kind": "q",
+     "n": 33,
+     "stem": "While unloading the equipment from the back of the fire truck at the scene of a fire, a firefighter is approached by an older woman who tells him that one of the other firefighters in his company has just cursed at her for stepping in front of him while he was carrying a ladder. The firefighter should tell the woman to",
+     "choices": [
+      "get over it because she was clearly in the way.",
+      "talk to their supervisor after the fire is under control.",
+      "find him after the fire, and he will get her an apology.",
+      "find the offending firefighter an make him apologize immediately."
+     ],
+     "directions": "Use the information provided to answer questions 33–35."
+    },
+    {
+     "id": "E3-Q34",
+     "kind": "q",
+     "n": 34,
+     "stem": "While finishing an inspection of a hospital, a firefighter takes the stairs to the ground floor. He notices papers, food wrappers, and cigarette butts on almost every landing. The papers are a fire hazard, and no one should be smoking in a hospital. The manager of the hospital tells him that neither personnel nor visitors use the stairway, so they do not clean it often. She also mentions that the last inspector did not say anything about the condition of that particular stairwell. What should the firefighter do FIRST?",
+     "choices": [
+      "Tell the manager to instruct her custodial team to clean every stairway each night.",
+      "Make a “NO SMOKING” sign to tape on the door to the stairwell and on all the landings.",
+      "Request the name of the last firefighter who inspected the hospital and report him.",
+      "Dismiss his own complaint because the last inspector did not think the trash was a violation."
+     ]
+    },
+    {
+     "id": "E3-Q35",
+     "kind": "q",
+     "n": 35,
+     "stem": "A young man who appears to be intoxicated stumbles into the firehouse one night and approaches the first firefighter he sees. He tells him that he accidentally locked his keys in the car. He asks the firefighter to unlock the doors for him so he can go home. What should the firefighter do?",
+     "choices": [
+      "Grab his tools and follow him to his car to unlock the doors and find his keys.",
+      "Convince him to get in the nearest engine so the firefighter can take him home.",
+      "Question him about how much he had to drink and which bar he has been in.",
+      "Ask him for the location of the car and then call a tow truck for the car and a cab for him."
+     ]
+    },
+    {
+     "id": "E3-Q36",
+     "kind": "q",
+     "n": 36,
+     "stem": "Which of the following should be placed beside a hole created for ventilation?",
+     "choices": [
+      "9",
+      "11",
+      "15",
+      "17"
+     ],
+     "directions": "Refer to the items pictured below to answer questions 36–43. Keep in mind that pictures are not drawn to scale. Each item is identified by a number. For each question, choose the answer that gives the number or numbers that most correctly answers the question."
+    },
+    {
+     "id": "E3-Q37",
+     "kind": "q",
+     "n": 37,
+     "stem": "Which of the following pairs of tools can be used to enter a vehicle in which a victim is trapped?",
+     "choices": [
+      "1 and 7",
+      "6 and 20",
+      "10 and 18",
+      "8 and 14"
+     ]
+    },
+    {
+     "id": "E3-Q38",
+     "kind": "q",
+     "n": 38,
+     "stem": "Which of the following tools can a firefighter use to carry extra tools?",
+     "choices": [
+      "16",
+      "10",
+      "11",
+      "17"
+     ]
+    },
+    {
+     "id": "E3-Q39",
+     "kind": "q",
+     "n": 39,
+     "stem": "Which of the following should be connected to a fire hose to transfer water to the fire?",
+     "choices": [
+      "2",
+      "3",
+      "14",
+      "15"
+     ]
+    },
+    {
+     "id": "E3-Q40",
+     "kind": "q",
+     "n": 40,
+     "stem": "Which of the following pairs of tools can be used to create ventilation in the roof or wall of a building?",
+     "choices": [
+      "1 and 5",
+      "8 and 9",
+      "10 and 13",
+      "12 and 19"
+     ]
+    },
+    {
+     "id": "E3-Q41",
+     "kind": "q",
+     "n": 41,
+     "stem": "Which of the following items should be used to keep pedestrians or bystanders away from the scene of a fire or a traffic accident?",
+     "choices": [
+      "2",
+      "9",
+      "11",
+      "15"
+     ],
+     "svg": "E3-Q41.svg"
+    },
+    {
+     "id": "E3-Q42",
+     "kind": "q",
+     "n": 42,
+     "stem": "Which of the following items should be used to brush debris off the road after a motor vehicle accident?",
+     "choices": [
+      "3",
+      "9",
+      "13",
+      "14"
+     ]
+    },
+    {
+     "id": "E3-Q43",
+     "kind": "q",
+     "n": 43,
+     "stem": "Which of the following would a firefighter take into a burning building?",
+     "choices": [
+      "7",
+      "11",
+      "13",
+      "14"
+     ]
+    },
+    {
+     "id": "E3-Q44",
+     "kind": "q",
+     "n": 44,
+     "stem": "To make sure that Firefighter 1 is safe, what should Firefighter 2 do next?",
+     "choices": [
+      "follow Firefighter 1 into the classroom",
+      "remain in the hall and talk to Firefighter 1",
+      "move down the hall to check another classroom",
+      "call other members of the company for help"
+     ],
+     "directions": "Use the information in the following passage and illustration to answer questions 44 and 45.",
+     "passage": "A fire company responds to a fire at the local middle school. While the engine company attacks the fire, members of the truck/rescue company enter the school to search for victims. As two firefighters make their way down the smoky hall, they come to the first classroom. Only one firefighter should enter a classroom at a time. Firefighter 1 enters the classroom. Below is an illustration of the current circumstances."
+    },
+    {
+     "id": "E3-Q45",
+     "kind": "q",
+     "n": 45,
+     "stem": "What is Firefighter 2 doing wrong?",
+     "choices": [
+      "He should be crawling, not standing, to avoid the heat.",
+      "He is not wearing appropriate footwear or headgear.",
+      "He should be checking inside the lockers behind him for damage.",
+      "He should be waiting for Firefighter 1 at the end of the hall."
+     ],
+     "passage": "A fire company responds to a fire at the local middle school. While the engine company attacks the fire, members of the truck/rescue company enter the school to search for victims. As two firefighters make their way down the smoky hall, they come to the first classroom. Only one firefighter should enter a classroom at a time. Firefighter 1 enters the classroom. Below is an illustration of the current circumstances."
+    },
+    {
+     "id": "E3-Q46",
+     "kind": "q",
+     "n": 46,
+     "stem": "The main point of this passage is that a career in firefighting",
+     "choices": [
+      "is stressful and will most likely result in death by cancer.",
+      "does not guarantee that a firefighter will be physically fit.",
+      "puts many firefighters at high risk for heart disease and cancers.",
+      "is dangerous because certain protective gear is substandard."
+     ],
+     "directions": "Use the information in the following passage to answer questions 46–49.",
+     "passage": "According to multiple studies conducted in the United States, Great Britain, and Australia, the occupation of fighting fires brings with it a high risk of various cancers and heart disease. All who are familiar with firefighting expect that if a firefighter is injured at a scene, the injury is from burns, smoke inhalation, or possibly a fallen ceiling or structure. Although these events do occur, heart attacks cause more deaths than flames and smoke. Researchers have estimated that heart attacks contribute to approximately 52 percent of deaths that occur on the scenes of fires each year. Dealing with extreme heat, overexertion, toxic substances, and psychological stress makes firefighters 10 to 100 times more likely than the general public to have a heart attack. Firefighters’ lack of physical fitness may also make them more vulnerable to heart disease. Unions in multiple countries have fought for years to make health and fitness programs mandatory for firefighters. In 2007, less than 30 percent of all departments in the United States had a mandatory program. Firefighters are also more likely to be diagnosed with five types of cancers: prostate cancer, testicular cancer, Hodgkin’s lymphoma, melanoma, and mesothelioma. Specialists have attributed the development and spread of these cancers to toxins in the air on the scenes of fires and to substandard gear. Unions have petitioned for better protective gear and government programs to support firefighters diagnosed with cancers linked to exposure of toxins, such as mesothelioma, which is linked to exposure to asbestos."
+    },
+    {
+     "id": "E3-Q47",
+     "kind": "q",
+     "n": 47,
+     "stem": "According to this passage, 52 percent of personnel deaths that occur at the scene of an emergency each year are related to",
+     "choices": [
+      "mesothelioma.",
+      "heart attacks.",
+      "toxic substances.",
+      "psychological stress."
+     ],
+     "passage": "According to multiple studies conducted in the United States, Great Britain, and Australia, the occupation of fighting fires brings with it a high risk of various cancers and heart disease. All who are familiar with firefighting expect that if a firefighter is injured at a scene, the injury is from burns, smoke inhalation, or possibly a fallen ceiling or structure. Although these events do occur, heart attacks cause more deaths than flames and smoke. Researchers have estimated that heart attacks contribute to approximately 52 percent of deaths that occur on the scenes of fires each year. Dealing with extreme heat, overexertion, toxic substances, and psychological stress makes firefighters 10 to 100 times more likely than the general public to have a heart attack. Firefighters’ lack of physical fitness may also make them more vulnerable to heart disease. Unions in multiple countries have fought for years to make health and fitness programs mandatory for firefighters. In 2007, less than 30 percent of all departments in the United States had a mandatory program. Firefighters are also more likely to be diagnosed with five types of cancers: prostate cancer, testicular cancer, Hodgkin’s lymphoma, melanoma, and mesothelioma. Specialists have attributed the development and spread of these cancers to toxins in the air on the scenes of fires and to substandard gear. Unions have petitioned for better protective gear and government programs to support firefighters diagnosed with cancers linked to exposure of toxins, such as mesothelioma, which is linked to exposure to asbestos."
+    },
+    {
+     "id": "E3-Q48",
+     "kind": "q",
+     "n": 48,
+     "stem": "According to this passage, unions have petitioned for all of the following EXCEPT",
+     "choices": [
+      "support for firefighters diagnosed with cancers.",
+      "mandatory leave to combat stress.",
+      "mandatory physical fitness programs.",
+      "better protective gear."
+     ],
+     "passage": "According to multiple studies conducted in the United States, Great Britain, and Australia, the occupation of fighting fires brings with it a high risk of various cancers and heart disease. All who are familiar with firefighting expect that if a firefighter is injured at a scene, the injury is from burns, smoke inhalation, or possibly a fallen ceiling or structure. Although these events do occur, heart attacks cause more deaths than flames and smoke. Researchers have estimated that heart attacks contribute to approximately 52 percent of deaths that occur on the scenes of fires each year. Dealing with extreme heat, overexertion, toxic substances, and psychological stress makes firefighters 10 to 100 times more likely than the general public to have a heart attack. Firefighters’ lack of physical fitness may also make them more vulnerable to heart disease. Unions in multiple countries have fought for years to make health and fitness programs mandatory for firefighters. In 2007, less than 30 percent of all departments in the United States had a mandatory program. Firefighters are also more likely to be diagnosed with five types of cancers: prostate cancer, testicular cancer, Hodgkin’s lymphoma, melanoma, and mesothelioma. Specialists have attributed the development and spread of these cancers to toxins in the air on the scenes of fires and to substandard gear. Unions have petitioned for better protective gear and government programs to support firefighters diagnosed with cancers linked to exposure of toxins, such as mesothelioma, which is linked to exposure to asbestos."
+    },
+    {
+     "id": "E3-Q49",
+     "kind": "q",
+     "n": 49,
+     "stem": "Firefighters who are continuously exposed to asbestos, a toxin, are most likely to suffer",
+     "choices": [
+      "Hodgkin’s lymphoma.",
+      "heart disease.",
+      "melanoma.",
+      "mesothelioma."
+     ],
+     "passage": "According to multiple studies conducted in the United States, Great Britain, and Australia, the occupation of fighting fires brings with it a high risk of various cancers and heart disease. All who are familiar with firefighting expect that if a firefighter is injured at a scene, the injury is from burns, smoke inhalation, or possibly a fallen ceiling or structure. Although these events do occur, heart attacks cause more deaths than flames and smoke. Researchers have estimated that heart attacks contribute to approximately 52 percent of deaths that occur on the scenes of fires each year. Dealing with extreme heat, overexertion, toxic substances, and psychological stress makes firefighters 10 to 100 times more likely than the general public to have a heart attack. Firefighters’ lack of physical fitness may also make them more vulnerable to heart disease. Unions in multiple countries have fought for years to make health and fitness programs mandatory for firefighters. In 2007, less than 30 percent of all departments in the United States had a mandatory program. Firefighters are also more likely to be diagnosed with five types of cancers: prostate cancer, testicular cancer, Hodgkin’s lymphoma, melanoma, and mesothelioma. Specialists have attributed the development and spread of these cancers to toxins in the air on the scenes of fires and to substandard gear. Unions have petitioned for better protective gear and government programs to support firefighters diagnosed with cancers linked to exposure of toxins, such as mesothelioma, which is linked to exposure to asbestos."
+    },
+    {
+     "id": "E3-Q50",
+     "kind": "q",
+     "n": 50,
+     "stem": "Firefighter Garcia must check the ladders at the beginning of each tour of duty. He must check each ladder to make sure that it is working, clean, and not in need of repair. If a ladder is in need of repair, he must put a tag on it and call the ladder repair technician. At the start of a new tour of duty, five ladders must be ready to use. If fewer than five are ready to use, Firefighter Garcia must alert the fire chief who will locate additional replacement ladders. After Firefighter Garcia inspects eight ladders, he finds that four are in need of repair. What is the minimum number of replacement ladders the fire chief must find?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "directions": "Use the information provided to answer questions 50–54."
+    },
+    {
+     "id": "E3-Q51",
+     "kind": "q",
+     "n": 51,
+     "stem": "When Company 75 arrives at the scene of a house fire, a woman hysterically yells at many of the crew’s members for taking so long to respond to her call. She claims to have been waiting on her front lawn for almost 25 minutes, watching her belongings burn. The firefighters know that it took them only 7 minutes to get their gear and arrive at her house. What should the firefighters do?",
+     "choices": [
+      "Ignore her and join their fellow firefighters in an attempt to gain control of the fire.",
+      "Ask her what time she called and then prove to her that only 7 minutes have passed.",
+      "Take their time putting out the fire because she had no right to speak to them angrily.",
+      "While getting the hoses ready, explain to her the concept of time during an emergency."
+     ]
+    },
+    {
+     "id": "E3-Q52",
+     "kind": "q",
+     "n": 52,
+     "stem": "Properly caring for a fire hose extends its life. Hose care includes washing and drying hoses as needed. Hard suction hose, rubberjacket hose, and hard-rubber booster hose need only be rinsed with water, but it is permissible to add mild soap. Each time a woven-jacket hose is used, the dirt should be brushed off. Often, this is the only cleaning needed. However, if the dirt cannot be easily removed, woven-jacket hoses may be washed with water. Of the following, the most accurate statement concerning washing fire hoses is that most should",
+     "choices": [
+      "be washed with water as needed.",
+      "have the dirt brushed off them after each use.",
+      "be washed with water and mild soap after each use.",
+      "have the dirt brushed off them occasionally."
+     ]
+    },
+    {
+     "id": "E3-Q53",
+     "kind": "q",
+     "n": 53,
+     "stem": "On the scene of a chemical spill, a firefighter notices that a firefighter who is new to the company does not have the correct boots on to enter the premises. What should he do?",
+     "choices": [
+      "Tell the new firefighter to change his boots and explain why.",
+      "Report the new firefighter to the company’s chief.",
+      "Order the new firefighter to immediately change his boots.",
+      "Say nothing and keep an eye on him as he enters the spill zone."
+     ]
+    },
+    {
+     "id": "E3-Q54",
+     "kind": "q",
+     "n": 54,
+     "stem": "A house fire that was contained to the attic is almost out. The homeowners approach one of the truck company’s members and ask if they may run into the foyer to grab coats for their children. What should the firefighter NOT do?",
+     "choices": [
+      "Offer them a blanket to wrap around their children.",
+      "Tell them to wait until the fire is completely out.",
+      "Allow them to run in because the fire is only in the attic.",
+      "Explain the dangers of entering a house full of smoke."
+     ]
+    },
+    {
+     "id": "E3-Q55",
+     "kind": "q",
+     "n": 55,
+     "stem": "Arsonists may set a fire during a snowstorm or rainstorm because",
+     "choices": [
+      "melting snow will put out the flames as it falls.",
+      "road conditions will make it difficult for a fire company to respond.",
+      "few witnesses will be outside during bad weather.",
+      "the snow will cover footprints and wash away fingerprints."
+     ],
+     "directions": "Use the information in the following passage to answer questions 55–58.",
+     "passage": "When firefighters, investigators, or members of an arson squad arrive on the scene, they should be on the lookout for evidence of suspicious behavior. Even before they arrive, however, suspicions may arise. The time of day the fire began and even weather conditions may point firefighters in the direction of arson. For example, if firefighters respond to a house fire at 2 a.m., some, if not all, residents of the house will most likely be dressed in sleepwear. They should look as if they suddenly awoke due to smoke, heat, or the sound of a fire alarm. Firefighters should also consider weather. If it is winter, windows should not be open. If it is summer, it would be odd to find the furnace turned on. If called to a fire during a rainstorm or snowstorm, firefighters should be suspicious of how the fire began. Arsonists tend to use inclement weather in their favor, because it may take the company longer to respond to the call in snow or heavy rain."
+    },
+    {
+     "id": "E3-Q56",
+     "kind": "q",
+     "n": 56,
+     "stem": "Members of a fire department’s arson squad should begin looking for evidence of suspicious behavior",
+     "choices": [
+      "after an initial inspection.",
+      "on their way to the fire scene.",
+      "when they arrive on the scene.",
+      "after the fire has been contained."
+     ],
+     "passage": "When firefighters, investigators, or members of an arson squad arrive on the scene, they should be on the lookout for evidence of suspicious behavior. Even before they arrive, however, suspicions may arise. The time of day the fire began and even weather conditions may point firefighters in the direction of arson. For example, if firefighters respond to a house fire at 2 a.m., some, if not all, residents of the house will most likely be dressed in sleepwear. They should look as if they suddenly awoke due to smoke, heat, or the sound of a fire alarm. Firefighters should also consider weather. If it is winter, windows should not be open. If it is summer, it would be odd to find the furnace turned on. If called to a fire during a rainstorm or snowstorm, firefighters should be suspicious of how the fire began. Arsonists tend to use inclement weather in their favor, because it may take the company longer to respond to the call in snow or heavy rain."
+    },
+    {
+     "id": "E3-Q57",
+     "kind": "q",
+     "n": 57,
+     "stem": "If firefighters respond to a fire very late on a summer night, they may suspect arson if",
+     "choices": [
+      "the weather is warm and the air conditioning is on in the bedrooms.",
+      "the windows are open in the living room, dining room, and kitchen.",
+      "the homeowner is fully clothed in weather-appropriate attire.",
+      "the neighbors are gathered on the sidewalks and in driveways."
+     ],
+     "passage": "When firefighters, investigators, or members of an arson squad arrive on the scene, they should be on the lookout for evidence of suspicious behavior. Even before they arrive, however, suspicions may arise. The time of day the fire began and even weather conditions may point firefighters in the direction of arson. For example, if firefighters respond to a house fire at 2 a.m., some, if not all, residents of the house will most likely be dressed in sleepwear. They should look as if they suddenly awoke due to smoke, heat, or the sound of a fire alarm. Firefighters should also consider weather. If it is winter, windows should not be open. If it is summer, it would be odd to find the furnace turned on. If called to a fire during a rainstorm or snowstorm, firefighters should be suspicious of how the fire began. Arsonists tend to use inclement weather in their favor, because it may take the company longer to respond to the call in snow or heavy rain."
+    },
+    {
+     "id": "E3-Q58",
+     "kind": "q",
+     "n": 58,
+     "stem": "Of the following, which would NOT be an item that firefighters should be suspicious of when responding to a late-night fire?",
+     "choices": [
+      "open windows in the winter",
+      "a furnace on in the summer",
+      "a homeowner in her pajamas",
+      "a homeowner who has been on a walk"
+     ],
+     "passage": "When firefighters, investigators, or members of an arson squad arrive on the scene, they should be on the lookout for evidence of suspicious behavior. Even before they arrive, however, suspicions may arise. The time of day the fire began and even weather conditions may point firefighters in the direction of arson. For example, if firefighters respond to a house fire at 2 a.m., some, if not all, residents of the house will most likely be dressed in sleepwear. They should look as if they suddenly awoke due to smoke, heat, or the sound of a fire alarm. Firefighters should also consider weather. If it is winter, windows should not be open. If it is summer, it would be odd to find the furnace turned on. If called to a fire during a rainstorm or snowstorm, firefighters should be suspicious of how the fire began. Arsonists tend to use inclement weather in their favor, because it may take the company longer to respond to the call in snow or heavy rain."
+    },
+    {
+     "id": "E3-Q59",
+     "kind": "q",
+     "n": 59,
+     "stem": "If members of an engine company enter the mapped area at the intersection of Joseph Drive and 138th Street and need to get to location 5, which of the following routes will get them there fastest?",
+     "choices": [
+      "west on 138th Street, south on Franklin Street",
+      "east on 138th Street, south on Franklin Street",
+      "east on 138th Street, south on Alicia Avenue, east on 144th Street",
+      "south on Joseph Drive, east on 142nd Street, south on Carey Street"
+     ],
+     "directions": "Use the information in the following map to answer questions 59–63.",
+     "passage": "N S E W Joseph Dr. Alicia Ave. Carey St. Franklin St. 146th St. 144th St. Firehouse Mike’s Motors Bakery High school Church Diner Library City Hall Flower shop Hospital 140th St. 138th St. 142nd St. Apartment complex"
+    },
+    {
+     "id": "E3-Q60",
+     "kind": "q",
+     "n": 60,
+     "stem": "While at the firehouse, firefighters are called to a fire drill at the local high school. The quickest route to the high school is",
+     "choices": [
+      "north on Carey Street and east on 142nd Street.",
+      "east on 146th Street and north on Franklin Street.",
+      "north on Alicia Avenue and east on 140th Street.",
+      "north on Alicia Avenue and east on 138th Street."
+     ],
+     "passage": "N S E W Joseph Dr. Alicia Ave. Carey St. Franklin St. 146th St. 144th St. Firehouse Mike’s Motors Bakery High school Church Diner Library City Hall Flower shop Hospital 140th St. 138th St. 142nd St. Apartment complex"
+    },
+    {
+     "id": "E3-Q61",
+     "kind": "q",
+     "n": 61,
+     "stem": "While visiting location 6, a firefighter overhears a delivery driver’s request for directions to an apartment building on 142nd Street and Joseph Drive. The firefighter should suggest which of the following routes to the driver?",
+     "choices": [
+      "west on 140th Street, south on Joseph Drive",
+      "east on 140th Street, south on Alicia Avenue, west on 142nd Street",
+      "north through the alley, west on 138th Street, south on Joseph Drive",
+      "west on 140th Street, north on Alicia Avenue, west on 138th Street, south on Joseph Drive"
+     ],
+     "passage": "N S E W Joseph Dr. Alicia Ave. Carey St. Franklin St. 146th St. 144th St. Firehouse Mike’s Motors Bakery High school Church Diner Library City Hall Flower shop Hospital 140th St. 138th St. 142nd St. Apartment complex"
+    },
+    {
+     "id": "E3-Q62",
+     "kind": "q",
+     "n": 62,
+     "stem": "At location 7, a woman asks an off-duty firefighter for driving directions to location 6. He would be INCORRECT if he gave her which of the following directions?",
+     "choices": [
+      "south on Franklin Street, west on 146th Street, north on Carey Street, west on 140th Street",
+      "west on 144th Street, north on Carey Street, west on 138th Street, south on Joseph Drive, east on 140th Street",
+      "west on 144th Street, north on Alicia Avenue, west on 142nd Street, north on Joseph Drive, east on 140th Street",
+      "south on Franklin Street, west on 146th Street, north on Joseph Drive, east on 140th Street"
+     ],
+     "passage": "N S E W Joseph Dr. Alicia Ave. Carey St. Franklin St. 146th St. 144th St. Firehouse Mike’s Motors Bakery High school Church Diner Library City Hall Flower shop Hospital 140th St. 138th St. 142nd St. Apartment complex"
+    },
+    {
+     "id": "E3-Q63",
+     "kind": "q",
+     "n": 63,
+     "stem": "Returning from assisting with a traffic accident in a neighboring county, an engine company enters the mapped area at the intersection of 138th Street and Franklin Street. The best route back to the fire house would be",
+     "choices": [
+      "east on 138th Street and south on Carey Street.",
+      "west on 138th Street and south on Alicia Avenue.",
+      "south on Franklin Street and east on 146th Street.",
+      "south on Franklin Street and west on 146th Street."
+     ],
+     "passage": "N S E W Joseph Dr. Alicia Ave. Carey St. Franklin St. 146th St. 144th St. Firehouse Mike’s Motors Bakery High school Church Diner Library City Hall Flower shop Hospital 140th St. 138th St. 142nd St. Apartment complex"
+    },
+    {
+     "id": "E3-Q64",
+     "kind": "q",
+     "n": 64,
+     "stem": "Firefighters need to move this victim to safety. A gurney has been placed in the room. Which firefighter is NOT needed according to the preceding directions?",
+     "choices": [
+      "Firefighter 1",
+      "Firefighter 2",
+      "Firefighter 3",
+      "Firefighter 4"
+     ],
+     "directions": "Use information in the following passage and illustration to answer questions 64–68.",
+     "passage": "Sometimes firefighters have to move an unconscious or injured victim to an ambulance to transport him or her to a hospital. To do this, they often use two or three rescuers to lift the victim swiftly and carefully from the original location to a gurney. When this occurs, one firefighter takes the lead and instructs the others while simultaneously assisting them with moving the victim. After the gurney has been placed near the victim, the firefighters kneel close to one side of the victim, all while keeping their backs straight. While the lead firefighter takes responsibility for supporting the victim’s head and neck, the other two rescuers should slide their arms under the victim’s back and legs. At the same time, all three rescuers should roll the victim toward their chests and stand. When the victim is above the gurney, rescuers should slowly roll the body away from them onto the gurney."
+    },
+    {
+     "id": "E3-Q65",
+     "kind": "q",
+     "n": 65,
+     "stem": "Which firefighter should ideally be responsible for giving orders?",
+     "choices": [
+      "Firefighter 1",
+      "Firefighter 2",
+      "Firefighter 3",
+      "Firefighter 4"
+     ],
+     "passage": "Sometimes firefighters have to move an unconscious or injured victim to an ambulance to transport him or her to a hospital. To do this, they often use two or three rescuers to lift the victim swiftly and carefully from the original location to a gurney. When this occurs, one firefighter takes the lead and instructs the others while simultaneously assisting them with moving the victim. After the gurney has been placed near the victim, the firefighters kneel close to one side of the victim, all while keeping their backs straight. While the lead firefighter takes responsibility for supporting the victim’s head and neck, the other two rescuers should slide their arms under the victim’s back and legs. At the same time, all three rescuers should roll the victim toward their chests and stand. When the victim is above the gurney, rescuers should slowly roll the body away from them onto the gurney."
+    },
+    {
+     "id": "E3-Q66",
+     "kind": "q",
+     "n": 66,
+     "stem": "Which firefighters should stand simultaneously to carefully lift the victim off the floor?",
+     "choices": [
+      "Firefighters 1 and 2 only",
+      "Firefighters 2 and 3 only",
+      "Firefighters 2, 3, and 4 only",
+      "Firefighters 1, 2, and 3 only"
+     ],
+     "passage": "Sometimes firefighters have to move an unconscious or injured victim to an ambulance to transport him or her to a hospital. To do this, they often use two or three rescuers to lift the victim swiftly and carefully from the original location to a gurney. When this occurs, one firefighter takes the lead and instructs the others while simultaneously assisting them with moving the victim. After the gurney has been placed near the victim, the firefighters kneel close to one side of the victim, all while keeping their backs straight. While the lead firefighter takes responsibility for supporting the victim’s head and neck, the other two rescuers should slide their arms under the victim’s back and legs. At the same time, all three rescuers should roll the victim toward their chests and stand. When the victim is above the gurney, rescuers should slowly roll the body away from them onto the gurney."
+    },
+    {
+     "id": "E3-Q67",
+     "kind": "q",
+     "n": 67,
+     "stem": "When should the firefighters lifting the victim roll the victim toward their chests?",
+     "choices": [
+      "before the victim’s head and neck are supported",
+      "after they have lifted the victim off the floor",
+      "before they stand up with the victim",
+      "after they place the victim on the gurney"
+     ],
+     "passage": "Sometimes firefighters have to move an unconscious or injured victim to an ambulance to transport him or her to a hospital. To do this, they often use two or three rescuers to lift the victim swiftly and carefully from the original location to a gurney. When this occurs, one firefighter takes the lead and instructs the others while simultaneously assisting them with moving the victim. After the gurney has been placed near the victim, the firefighters kneel close to one side of the victim, all while keeping their backs straight. While the lead firefighter takes responsibility for supporting the victim’s head and neck, the other two rescuers should slide their arms under the victim’s back and legs. At the same time, all three rescuers should roll the victim toward their chests and stand. When the victim is above the gurney, rescuers should slowly roll the body away from them onto the gurney."
+    },
+    {
+     "id": "E3-Q68",
+     "kind": "q",
+     "n": 68,
+     "stem": "How should firefighters lift their victim off the ground?",
+     "choices": [
+      "with their heads leaning over the victim",
+      "with their backs straight",
+      "with their eyes closed",
+      "with their arms locked to support each other"
+     ],
+     "passage": "Sometimes firefighters have to move an unconscious or injured victim to an ambulance to transport him or her to a hospital. To do this, they often use two or three rescuers to lift the victim swiftly and carefully from the original location to a gurney. When this occurs, one firefighter takes the lead and instructs the others while simultaneously assisting them with moving the victim. After the gurney has been placed near the victim, the firefighters kneel close to one side of the victim, all while keeping their backs straight. While the lead firefighter takes responsibility for supporting the victim’s head and neck, the other two rescuers should slide their arms under the victim’s back and legs. At the same time, all three rescuers should roll the victim toward their chests and stand. When the victim is above the gurney, rescuers should slowly roll the body away from them onto the gurney."
+    },
+    {
+     "id": "E3-Q69",
+     "kind": "q",
+     "n": 69,
+     "stem": "If the total distance to barricade the property is 1,375 feet, what is the minimum number of rolls of tape needed?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "directions": "Use the information in the following passage to answer questions 69–74.",
+     "passage": "In an attempt to keep the scene of a fire safe for bystanders and firefighters alike, firefighters are responsible for putting up barricades around the affected area using yellow tape. The tape typically reads “FIRE LINE — DO NOT CROSS.” Each roll contains approximately 1,500 feet of tape."
+    },
+    {
+     "id": "E3-Q70",
+     "kind": "q",
+     "n": 70,
+     "stem": "If the total distance to barricade is 7,500 feet, what is the minimum number of rolls of tape needed?",
+     "choices": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "passage": "In an attempt to keep the scene of a fire safe for bystanders and firefighters alike, firefighters are responsible for putting up barricades around the affected area using yellow tape. The tape typically reads “FIRE LINE — DO NOT CROSS.” Each roll contains approximately 1,500 feet of tape."
+    },
+    {
+     "id": "E3-Q71",
+     "kind": "q",
+     "n": 71,
+     "stem": "If the total distance to barricade is 5,250 feet, what is the minimum number of rolls of tape needed?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "passage": "In an attempt to keep the scene of a fire safe for bystanders and firefighters alike, firefighters are responsible for putting up barricades around the affected area using yellow tape. The tape typically reads “FIRE LINE — DO NOT CROSS.” Each roll contains approximately 1,500 feet of tape."
+    },
+    {
+     "id": "E3-Q72",
+     "kind": "q",
+     "n": 72,
+     "stem": "If the total distance to barricade is 3,750 feet, what is the minimum number of rolls of tape needed?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "passage": "In an attempt to keep the scene of a fire safe for bystanders and firefighters alike, firefighters are responsible for putting up barricades around the affected area using yellow tape. The tape typically reads “FIRE LINE — DO NOT CROSS.” Each roll contains approximately 1,500 feet of tape."
+    },
+    {
+     "id": "E3-Q73",
+     "kind": "q",
+     "n": 73,
+     "stem": "If the total distance to barricade is 10,500 feet, what is the minimum number of rolls of tape needed?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "passage": "In an attempt to keep the scene of a fire safe for bystanders and firefighters alike, firefighters are responsible for putting up barricades around the affected area using yellow tape. The tape typically reads “FIRE LINE — DO NOT CROSS.” Each roll contains approximately 1,500 feet of tape."
+    },
+    {
+     "id": "E3-Q74",
+     "kind": "q",
+     "n": 74,
+     "stem": "If the total distance to barricade is 6,750 feet, what is the minimum number of rolls of tape needed?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "passage": "In an attempt to keep the scene of a fire safe for bystanders and firefighters alike, firefighters are responsible for putting up barricades around the affected area using yellow tape. The tape typically reads “FIRE LINE — DO NOT CROSS.” Each roll contains approximately 1,500 feet of tape."
+    },
+    {
+     "id": "E3-Q75",
+     "kind": "q",
+     "n": 75,
+     "stem": "If a firefighter’s responsibilities include laying additional hose lines and ensuring a strong water supply, the firefighter is most likely a member of which of the following?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "directions": "Use the information in the following list to answer questions 75–79. These questions concern various teams that respond to fire emergencies. Listed below are four groups, numbered 1–4, to which these firefighters may belong. For each question, choose the team that would be responsible for performing the specified task.",
+     "passage": "1. First-due engine company: Establishes incident command, initiates fire attack, reports location and conditions to dispatch, requests additional support if needed 2. Second-due engine company: Makes sure water supply is adequate to continue to fight fire, lays additional hose if needed, assists first-due engine company 3. Truck/rescue company: Performs ventilation, conducts search and rescue, sets up lighting equipment if needed 4. Rapid intervention crew: Rescues trapped firefighters"
+    },
+    {
+     "id": "E3-Q76",
+     "kind": "q",
+     "n": 76,
+     "stem": "If a firefighter’s responsibilities include rescuing a firefighter in distress, the firefighter is most likely a member of which of the following?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "passage": "1. First-due engine company: Establishes incident command, initiates fire attack, reports location and conditions to dispatch, requests additional support if needed 2. Second-due engine company: Makes sure water supply is adequate to continue to fight fire, lays additional hose if needed, assists first-due engine company 3. Truck/rescue company: Performs ventilation, conducts search and rescue, sets up lighting equipment if needed 4. Rapid intervention crew: Rescues trapped firefighters"
+    },
+    {
+     "id": "E3-Q77",
+     "kind": "q",
+     "n": 77,
+     "stem": "If a firefighter’s responsibilities include initiating incident command and fire attack, the firefighter is most likely a member of which of the following?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "passage": "1. First-due engine company: Establishes incident command, initiates fire attack, reports location and conditions to dispatch, requests additional support if needed 2. Second-due engine company: Makes sure water supply is adequate to continue to fight fire, lays additional hose if needed, assists first-due engine company 3. Truck/rescue company: Performs ventilation, conducts search and rescue, sets up lighting equipment if needed 4. Rapid intervention crew: Rescues trapped firefighters"
+    },
+    {
+     "id": "E3-Q78",
+     "kind": "q",
+     "n": 78,
+     "stem": "If a firefighter’s responsibilities include search and rescue and ventilation, the firefighter is most likely a member of which of the following?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "passage": "1. First-due engine company: Establishes incident command, initiates fire attack, reports location and conditions to dispatch, requests additional support if needed 2. Second-due engine company: Makes sure water supply is adequate to continue to fight fire, lays additional hose if needed, assists first-due engine company 3. Truck/rescue company: Performs ventilation, conducts search and rescue, sets up lighting equipment if needed 4. Rapid intervention crew: Rescues trapped firefighters"
+    },
+    {
+     "id": "E3-Q79",
+     "kind": "q",
+     "n": 79,
+     "stem": "If extra lighting is needed to attack the fire, firefighters from which of the following would most likely be contacted?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "passage": "1. First-due engine company: Establishes incident command, initiates fire attack, reports location and conditions to dispatch, requests additional support if needed 2. Second-due engine company: Makes sure water supply is adequate to continue to fight fire, lays additional hose if needed, assists first-due engine company 3. Truck/rescue company: Performs ventilation, conducts search and rescue, sets up lighting equipment if needed 4. Rapid intervention crew: Rescues trapped firefighters"
+    },
+    {
+     "id": "E3-Q80",
+     "kind": "q",
+     "n": 80,
+     "stem": "An elderly woman comes to the firehouse and tells the firefighters on duty that she is having terrible chest pain. Of the following, it would be best for firefighters to",
+     "choices": [
+      "guide the woman to a chair and call for assistance.",
+      "tell the woman to go to a nearby hospital.",
+      "help her leave the firehouse because this is not a problem for firefighters.",
+      "tell her she can use the phone in the firehouse to call for help."
+     ],
+     "directions": "Use the information provided to answer questions 80 and 81."
+    },
+    {
+     "id": "E3-Q81",
+     "kind": "q",
+     "n": 81,
+     "stem": "Before firefighters can return to the fire station after responding to a small oven fire, the homeowner bursts out of the house and yells at the firefighters gathered around the engine. She accuses them of stealing a $20 bill she keeps on the side of her fridge for emergencies. What should the firefighters do?",
+     "choices": [
+      "Chip in and offer her $20 to make up for the money she thinks they stole from her.",
+      "Tell her they would not steal from her and ask her to report the theft to the supervisor.",
+      "Tell her the side of a refrigerator is a stupid place to hang money; it could have fallen anytime.",
+      "Empty their pockets in front of her to prove that they did not take her money."
+     ]
+    },
+    {
+     "id": "E3-Q82",
+     "kind": "q",
+     "n": 82,
+     "stem": "Which image depicts firefighters taking all precautions to maintain a thermal balance in the room?",
+     "choices": [],
+     "directions": "Use the information in the following passage to answer question 82.",
+     "passage": "Taking care not to disrupt a fire’s thermal balance is one of the most critical tasks firefighters perform while attacking a fire. Thermal layers are comprised of gases. The hottest gases, including smoke, rise to the ceiling of a room, and the cooler gases fall to the floor. Naturally, firefighters attack fires from the floor of the room, crouched on their knees by the doorway. If firefighters have not yet ventilated a room that has filled with smoke and if flames shoot upward toward the ceiling, it will disrupt the thermal balance of the room. The thermal gases will mix, and the firefighters in the room, regardless of their position on the ground, will find themselves in sudden extreme heat. If the thermal balance is interrupted, firefighters will need to resort to forced ventilation.",
+     "svg": "E3-Q82.svg"
+    },
+    {
+     "id": "E3-Q83",
+     "kind": "q",
+     "n": 83,
+     "stem": "Pictured below is an illustration of the gauges firefighters use to check how much air is in their cylinders. This particular gauge shows that the cylinder is ½ Air gauge ¾ ¼ Full Empty",
+     "choices": [
+      "empty",
+      "full",
+      "less then 1⁄4 full",
+      "more than 1⁄2 full"
+     ],
+     "directions": "Use the information in the following passage to answer questions 83 and 84.",
+     "passage": "Firefighters use SCBAs (self-contained breathing apparatuses) to breathe during a fire. The mask enables a firefighter to breathe clean air, rather than air filled with smoke and particles from the fire, into his or her lungs. Before donning SCBA gear, a firefighter must ensure that his or her air cylinder is full and that the remote pressure gauge reads within 100 psi of the cylinder gauge.",
+     "svg": "E3-Q83.svg"
+    },
+    {
+     "id": "E3-Q84",
+     "kind": "q",
+     "n": 84,
+     "stem": "A typical cylinder holds 45 minutes’ worth of air, measuring 4,500 psi. If the air cylinder contains 4,200 psi, which of the following gauges shows a safe measurement for the remote pressure gauge?",
+     "choices": [],
+     "passage": "Firefighters use SCBAs (self-contained breathing apparatuses) to breathe during a fire. The mask enables a firefighter to breathe clean air, rather than air filled with smoke and particles from the fire, into his or her lungs. Before donning SCBA gear, a firefighter must ensure that his or her air cylinder is full and that the remote pressure gauge reads within 100 psi of the cylinder gauge.",
+     "svg": "E3-Q84.svg"
+    },
+    {
+     "id": "E3-Q85",
+     "kind": "q",
+     "n": 85,
+     "stem": "Of the following, which duty is NOT one of the truck/rescue company’s first responsibilities when it arrives on the scene?",
+     "choices": [
+      "assisting in the rescue of victims",
+      "placing ladders",
+      "attacking the fire",
+      "creating ventilation"
+     ],
+     "directions": "Use the information in the following passage to answer questions 85 and 86.",
+     "passage": "The truck/rescue company often arrives with the first-due engine company. While the engine company prepares to attack the flames, the truck/rescue company is responsible for entering the building to rescue victims, conduct salvage, ventilate, and place ladders where they are needed. Those members of the company who do not enter the building keep watch from outside, looking for victims who may not have escaped or watching to see whether the fire has spread to other sections of the building. They may set up lighting equipment and control other utilities. If the fire is a challenge to the engine company, the truck/rescue company may be asked to assist with attacking the fire. After placing the necessary ladders and communicating with members of the interior team to ensure their safe exit from the building, members of the truck/rescue company raise the aerial master stream device to the height of the fire. It is crucial that the truck/rescue company contact any firefighters who may remain inside the building, because the aerial master device’s aim is powerful and may injure any firefighters who are in the path of the stream. In addition, flowing water into a building while other firefighters are inside could push superheated gases onto the interior crews, which could seriously harm them. After the fire is extinguished, the truck/rescue company may also perform overhaul duties such as checking for hidden fire, removing debris, and preserving evidence."
+    },
+    {
+     "id": "E3-Q86",
+     "kind": "q",
+     "n": 86,
+     "stem": "All of the following tasks must be performed before using the aerial master device EXCEPT",
+     "choices": [
+      "communicating with the interior team.",
+      "placing ladders.",
+      "performing overhaul.",
+      "rescuing victims."
+     ],
+     "passage": "The truck/rescue company often arrives with the first-due engine company. While the engine company prepares to attack the flames, the truck/rescue company is responsible for entering the building to rescue victims, conduct salvage, ventilate, and place ladders where they are needed. Those members of the company who do not enter the building keep watch from outside, looking for victims who may not have escaped or watching to see whether the fire has spread to other sections of the building. They may set up lighting equipment and control other utilities. If the fire is a challenge to the engine company, the truck/rescue company may be asked to assist with attacking the fire. After placing the necessary ladders and communicating with members of the interior team to ensure their safe exit from the building, members of the truck/rescue company raise the aerial master stream device to the height of the fire. It is crucial that the truck/rescue company contact any firefighters who may remain inside the building, because the aerial master device’s aim is powerful and may injure any firefighters who are in the path of the stream. In addition, flowing water into a building while other firefighters are inside could push superheated gases onto the interior crews, which could seriously harm them. After the fire is extinguished, the truck/rescue company may also perform overhaul duties such as checking for hidden fire, removing debris, and preserving evidence."
+    },
+    {
+     "id": "E3-Q87",
+     "kind": "q",
+     "n": 87,
+     "stem": "The firefighters in Illustration A are attacking the fire using a(n)",
+     "choices": [
+      "indirect attack.",
+      "T pattern.",
+      "Z pattern.",
+      "O pattern."
+     ],
+     "directions": "Use the information in the following passage and image to answer questions 87–90.",
+     "passage": "If the fire conditions inside a building or a room in a building are too extreme for firefighters to enter, firefighters often take an indirect approach to attacking the flames. From the entrance of the room or building, firefighters aim the nozzle at the ceiling above the burning area. The water attacks the heated gases atop the flames and then drips down onto the fire from above. Firefighters then shift their aim to the ground level where the fire is. They typically follow three patterns when altering their aim. These patterns resemble the letters T, Z, and O. The most commonly used pattern is O. This mixture of direct and indirect aiming is called a combination attack. It is imperative that firefighters ventilate the room before taking aim at any smoke, gases, or flames near the ceiling.",
+     "svg": "E3-Q87.svg"
+    },
+    {
+     "id": "E3-Q88",
+     "kind": "q",
+     "n": 88,
+     "stem": "The firefighters in Illustration B are attacking the fire using a(n)",
+     "choices": [
+      "indirect attack.",
+      "T pattern.",
+      "Z pattern.",
+      "O pattern."
+     ],
+     "passage": "If the fire conditions inside a building or a room in a building are too extreme for firefighters to enter, firefighters often take an indirect approach to attacking the flames. From the entrance of the room or building, firefighters aim the nozzle at the ceiling above the burning area. The water attacks the heated gases atop the flames and then drips down onto the fire from above. Firefighters then shift their aim to the ground level where the fire is. They typically follow three patterns when altering their aim. These patterns resemble the letters T, Z, and O. The most commonly used pattern is O. This mixture of direct and indirect aiming is called a combination attack. It is imperative that firefighters ventilate the room before taking aim at any smoke, gases, or flames near the ceiling.",
+     "svg": "E3-Q88.svg"
+    },
+    {
+     "id": "E3-Q89",
+     "kind": "q",
+     "n": 89,
+     "stem": "In Illustration A and Illustration B, firefighters performed which of the following duties before attacking the fire?",
+     "choices": [
+      "aiming at the ceiling",
+      "ventilating the room",
+      "checking the heat levels",
+      "aiming at the floor"
+     ],
+     "passage": "If the fire conditions inside a building or a room in a building are too extreme for firefighters to enter, firefighters often take an indirect approach to attacking the flames. From the entrance of the room or building, firefighters aim the nozzle at the ceiling above the burning area. The water attacks the heated gases atop the flames and then drips down onto the fire from above. Firefighters then shift their aim to the ground level where the fire is. They typically follow three patterns when altering their aim. These patterns resemble the letters T, Z, and O. The most commonly used pattern is O. This mixture of direct and indirect aiming is called a combination attack. It is imperative that firefighters ventilate the room before taking aim at any smoke, gases, or flames near the ceiling.",
+     "svg": "E3-Q89.svg"
+    },
+    {
+     "id": "E3-Q90",
+     "kind": "q",
+     "n": 90,
+     "stem": "If a firefighter is using a combination attack to fight a fire, the firefighter is",
+     "choices": [
+      "alternating between foam and water.",
+      "alternating aim between the floor and the ceiling.",
+      "switching the type of hose nozzle every few minutes.",
+      "alternating between crouching and standing."
+     ],
+     "passage": "If the fire conditions inside a building or a room in a building are too extreme for firefighters to enter, firefighters often take an indirect approach to attacking the flames. From the entrance of the room or building, firefighters aim the nozzle at the ceiling above the burning area. The water attacks the heated gases atop the flames and then drips down onto the fire from above. Firefighters then shift their aim to the ground level where the fire is. They typically follow three patterns when altering their aim. These patterns resemble the letters T, Z, and O. The most commonly used pattern is O. This mixture of direct and indirect aiming is called a combination attack. It is imperative that firefighters ventilate the room before taking aim at any smoke, gases, or flames near the ceiling."
+    },
+    {
+     "id": "E3-Q91",
+     "kind": "q",
+     "n": 91,
+     "stem": "If four people are trapped in an elevator and are not experiencing any medical emergencies, firefighters on the scene should do all of the following EXCEPT",
+     "choices": [
+      "call them on the emergency phone.",
+      "reassure them that they will be okay.",
+      "attempt to pull them from the elevator.",
+      "wait for an elevator technician to arrive."
+     ],
+     "directions": "Use the information in the following passage to answer questions 91 and 92.",
+     "passage": "The most common emergency concerning elevators involves the elevator car’s malfunctioning and becoming stuck between two floors. In this situation, passengers are trapped inside, but they should not suffer any physical injury. When responding to an elevator malfunction where people are trapped inside the car, the first thing firefighters should do is ensure that an elevator technician has also been alerted and is on the way to the scene. If the fire company arrives before the technician, firefighters should not attempt to move the elevator in any way. They should not apply pressure, play with the wires, or try to open the doors unless a medical emergency arises. Even then, only firefighters specially trained in performing elevator rescues should try to enter the car or remove someone from it. Whether a medical emergency exists or not, a firefighter should remember to make continuous contact with the passengers who are stuck in the car. When a car is stuck but visible from an open set of doors, firefighters can attempt to speak or shout to those trapped, assuring them that help is on the way. If the car is too far from the doors or the doors are not yet open, firefighters can make contact using the emergency phone. They should inquire as to how many people are trapped and whether anyone is injured or has become ill. Firefighters may also keep the passengers updated on the status of the elevator technician."
+    },
+    {
+     "id": "E3-Q92",
+     "kind": "q",
+     "n": 92,
+     "stem": "When responding to an elevator emergency, it is critical that firefighters",
+     "choices": [
+      "do everything they can to remove those trapped from the elevator.",
+      "maintain constant communication with those trapped in the elevator.",
+      "pry open the doors as soon as they get there to check on those inside.",
+      "send at least one firefighter into the elevator to wait with the passengers."
+     ],
+     "passage": "The most common emergency concerning elevators involves the elevator car’s malfunctioning and becoming stuck between two floors. In this situation, passengers are trapped inside, but they should not suffer any physical injury. When responding to an elevator malfunction where people are trapped inside the car, the first thing firefighters should do is ensure that an elevator technician has also been alerted and is on the way to the scene. If the fire company arrives before the technician, firefighters should not attempt to move the elevator in any way. They should not apply pressure, play with the wires, or try to open the doors unless a medical emergency arises. Even then, only firefighters specially trained in performing elevator rescues should try to enter the car or remove someone from it. Whether a medical emergency exists or not, a firefighter should remember to make continuous contact with the passengers who are stuck in the car. When a car is stuck but visible from an open set of doors, firefighters can attempt to speak or shout to those trapped, assuring them that help is on the way. If the car is too far from the doors or the doors are not yet open, firefighters can make contact using the emergency phone. They should inquire as to how many people are trapped and whether anyone is injured or has become ill. Firefighters may also keep the passengers updated on the status of the elevator technician."
+    },
+    {
+     "id": "E3-Q93",
+     "kind": "q",
+     "n": 93,
+     "stem": "If a firefighter has no choice but to move evidence from its original location, the firefighter should do all of the following EXCEPT",
+     "choices": [
+      "pass the evidence on to others for an opinion.",
+      "write a report detailing what he or she did.",
+      "attend a trial if he or she is needed to testify.",
+      "stand guard to ensure that it is not disturbed."
+     ],
+     "directions": "Use the information in the following passage to answer questions 93–96.",
+     "passage": "If an investigator or member of an arson team is not on the scene when firefighters discover an item that they think is evidence of a crime, firefighters should do what they must to protect and preserve the area. While attacking a fire, firefighters should be careful not to step on or wash away any evidence. They should leave all burned papers in trash cans and fireplaces for the arson team to investigate. Firefighters should touch or move evidence only when removal of the evidence is essential to extinguishing the fire or if conditions of the area in which the evidence was found may eventually result in destruction of the evidence. Upon moving evidence, firefighters should document their actions in a detailed report. If the evidence is in a secure location, firefighters should set up a protective barrier around the item in question or should stand guard so other firefighters and investigators do not disturb the area. Typically, departments or companies would like their firefighters not to touch evidence in an arson case. After a firefighter moves the evidence, the firefighter becomes responsible for it and may need to appear in court to testify as to what item was found and where it was found. Not only is appearing in court expensive, but it may also keep a firefighter from working with the station for several days."
+    },
+    {
+     "id": "E3-Q94",
+     "kind": "q",
+     "n": 94,
+     "stem": "Based on the passage, fire supervisors do not like their firefighters to touch evidence they find at the scene of an arson fire because fire supervisors know that firefighters may",
+     "choices": [
+      "come to the wrong conclusions about what they find.",
+      "have to appear at a trial, which costs both time and money.",
+      "be accused of planting the evidence.",
+      "accidentally destroy the evidence, making arson hard to prove."
+     ],
+     "passage": "If an investigator or member of an arson team is not on the scene when firefighters discover an item that they think is evidence of a crime, firefighters should do what they must to protect and preserve the area. While attacking a fire, firefighters should be careful not to step on or wash away any evidence. They should leave all burned papers in trash cans and fireplaces for the arson team to investigate. Firefighters should touch or move evidence only when removal of the evidence is essential to extinguishing the fire or if conditions of the area in which the evidence was found may eventually result in destruction of the evidence. Upon moving evidence, firefighters should document their actions in a detailed report. If the evidence is in a secure location, firefighters should set up a protective barrier around the item in question or should stand guard so other firefighters and investigators do not disturb the area. Typically, departments or companies would like their firefighters not to touch evidence in an arson case. After a firefighter moves the evidence, the firefighter becomes responsible for it and may need to appear in court to testify as to what item was found and where it was found. Not only is appearing in court expensive, but it may also keep a firefighter from working with the station for several days."
+    },
+    {
+     "id": "E3-Q95",
+     "kind": "q",
+     "n": 95,
+     "stem": "Firefighters discover what they believe to be crucial evidence in a trash can of an office that has been damaged by a fire. The firefighters should do which of the following?",
+     "choices": [
+      "Remove the trash can from the office and take it outside for the arson squad.",
+      "Remove the suspicious items from the trash can and show them to an investigator.",
+      "Leave the trash and the trash can in their original location and continue overhauling.",
+      "Leave the trash and the trash can in their original location and notify an investigator."
+     ],
+     "passage": "If an investigator or member of an arson team is not on the scene when firefighters discover an item that they think is evidence of a crime, firefighters should do what they must to protect and preserve the area. While attacking a fire, firefighters should be careful not to step on or wash away any evidence. They should leave all burned papers in trash cans and fireplaces for the arson team to investigate. Firefighters should touch or move evidence only when removal of the evidence is essential to extinguishing the fire or if conditions of the area in which the evidence was found may eventually result in destruction of the evidence. Upon moving evidence, firefighters should document their actions in a detailed report. If the evidence is in a secure location, firefighters should set up a protective barrier around the item in question or should stand guard so other firefighters and investigators do not disturb the area. Typically, departments or companies would like their firefighters not to touch evidence in an arson case. After a firefighter moves the evidence, the firefighter becomes responsible for it and may need to appear in court to testify as to what item was found and where it was found. Not only is appearing in court expensive, but it may also keep a firefighter from working with the station for several days."
+    },
+    {
+     "id": "E3-Q96",
+     "kind": "q",
+     "n": 96,
+     "stem": "If a firefighter suspects that a door in a room his team is overhauling shows signs of forced entry, he should",
+     "choices": [
+      "make a note of it and discuss the evidence with his supervisor.",
+      "set up a protective barrier around the doorway to preserve any evidence.",
+      "tie a red flag on the door handle to alert investigators.",
+      "do nothing but remember to notify the investigators later on."
+     ],
+     "passage": "If an investigator or member of an arson team is not on the scene when firefighters discover an item that they think is evidence of a crime, firefighters should do what they must to protect and preserve the area. While attacking a fire, firefighters should be careful not to step on or wash away any evidence. They should leave all burned papers in trash cans and fireplaces for the arson team to investigate. Firefighters should touch or move evidence only when removal of the evidence is essential to extinguishing the fire or if conditions of the area in which the evidence was found may eventually result in destruction of the evidence. Upon moving evidence, firefighters should document their actions in a detailed report. If the evidence is in a secure location, firefighters should set up a protective barrier around the item in question or should stand guard so other firefighters and investigators do not disturb the area. Typically, departments or companies would like their firefighters not to touch evidence in an arson case. After a firefighter moves the evidence, the firefighter becomes responsible for it and may need to appear in court to testify as to what item was found and where it was found. Not only is appearing in court expensive, but it may also keep a firefighter from working with the station for several days."
+    },
+    {
+     "id": "E3-Q97",
+     "kind": "q",
+     "n": 97,
+     "stem": "The measurement of normal operating pressure depends on",
+     "choices": [
+      "how many people are taking the measurement.",
+      "the location of the hydrant in the neighborhood.",
+      "the time of day the measurement is taken.",
+      "the season in which the measurement is taken."
+     ],
+     "directions": "Use the information in the following passage to answer questions 97 and 98.",
+     "passage": "Because firefighters work with water, they should be knowledgeable of water pressure in fire hydrants. Pressure is measured in psi (pounds per square inch). Four types of water pressure directly affect the fire service: static pressure, normal operating pressure, residual pressure, and flow pressure. The pressure in hydrants before use is static, or unmoving, pressure. Taking measurements of normal operating pressure must occur during a time of day when an average amount of water in a neighborhood is in use. The water pressure that is not in use by fire hoses, adapters, or fittings is called residual pressure. Flow pressure is measured when water is released from a hydrant."
+    },
+    {
+     "id": "E3-Q98",
+     "kind": "q",
+     "n": 98,
+     "stem": "According to the passage, the measurement of the pressure in the hydrant before use is",
+     "choices": [
+      "residual pressure.",
+      "static pressure.",
+      "normal operating pressure.",
+      "flow pressure."
+     ],
+     "passage": "Because firefighters work with water, they should be knowledgeable of water pressure in fire hydrants. Pressure is measured in psi (pounds per square inch). Four types of water pressure directly affect the fire service: static pressure, normal operating pressure, residual pressure, and flow pressure. The pressure in hydrants before use is static, or unmoving, pressure. Taking measurements of normal operating pressure must occur during a time of day when an average amount of water in a neighborhood is in use. The water pressure that is not in use by fire hoses, adapters, or fittings is called residual pressure. Flow pressure is measured when water is released from a hydrant."
+    },
+    {
+     "id": "E3-Q99",
+     "kind": "q",
+     "n": 99,
+     "stem": "A second-grade class takes a field trip to the local firehouse. At the station, the students receive a tour of the house, and the firefighters show them the equipment they use while fighting fires or rescuing victims. Allowing schools to take field trips to fire stations is",
+     "choices": [
+      "good, because it gives firefighters something to do when they are not on a call.",
+      "bad, because firefighters should be resting when they are not working.",
+      "good, because it allows firefighters to teach young children about fire safety.",
+      "bad, because the children may break the equipment if they try to play with it."
+     ]
+    },
+    {
+     "id": "E3-Q100",
+     "kind": "q",
+     "n": 100,
+     "stem": "While putting the hose away after successfully attacking a fire, a firefighter’s superior tells her to use a reverse horseshoe finish instead of the triple layer load she had started. However, the firefighter feels that her method would be the most effective and efficient. In this situation, the firefighter should",
+     "choices": [
+      "follow her superior’s directions and then ask her for an explanation later.",
+      "explain to her superior why she is using the triple layer load instead.",
+      "wait until her superior walks away and continue to use her preferred technique.",
+      "demand an explanation as to why she should use the reverse horseshoe finish."
+     ]
+    }
+   ]
+  }
+ ]
+}
