@@ -12,7 +12,6 @@
   }
   function setCrossed(list) {
     localStorage.setItem('pamphletCrossed', JSON.stringify(list));
-    if (window.examSync) examSync.saveSoon();
   }
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 
@@ -89,6 +88,6 @@
   document.getElementById('pm-next').onclick = function () { if (state.page < section().pages.length - 1) { state.page++; render(); } };
   document.getElementById('pm-sec-prev').onclick = function () { if (state.sec > 0) { state.sec--; state.page = 0; render(); } };
   document.getElementById('pm-sec-next').onclick = function () { if (state.sec < state.data.sections.length - 1) { state.sec++; state.page = 0; render(); } };
-  if (window.examSync) examSync.onRemote(function () { render(); });
+  window.addEventListener('storage', function (e) { if (e.key === 'pamphletCrossed') render(); });
   loadExam(1);
 })();
