@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 740" font-family="sans-serif">
+<rect x="0" y="0" width="1000" height="740" fill="white"/>
+<text x="470" y="30" font-size="17" font-weight="bold" text-anchor="middle" fill="#111">Snowy crash scene (appendix image for questions 51-60)</text>
+
+<!-- hill road (curving, to the northeast) -->
+<path d="M512,402 C540,300 596,190 700,72" fill="none" stroke="#111" stroke-width="86" stroke-linecap="round"/>
+<path d="M512,402 C540,300 596,190 700,72" fill="none" stroke="#dedede" stroke-width="78" stroke-linecap="round"/>
+<path d="M512,402 C540,300 596,190 700,72" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="16 12"/>
+
+<!-- First Street (east-west) -->
+<rect x="0" y="402" width="1000" height="92" fill="#dedede" stroke="#111" stroke-width="2.5"/>
+<line x1="8" y1="448" x2="418" y2="448" stroke="#111" stroke-width="4" stroke-dasharray="26 18"/>
+<line x1="700" y1="448" x2="992" y2="448" stroke="#111" stroke-width="3"/>
+
+<!-- north-south road (south segment) -->
+<path d="M450,494 L450,740 L572,740 L572,494" fill="#dedede" stroke="#111" stroke-width="2.5"/>
+<line x1="504" y1="500" x2="504" y2="736" stroke="#111" stroke-width="3"/>
+<line x1="518" y1="500" x2="518" y2="736" stroke="#111" stroke-width="3"/>
+
+<!-- snowbanks -->
+<path d="M0,392 Q60,378 120,390 T240,388 T360,390 T470,386" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M640,390 Q720,378 800,388 T1000,384" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M0,506 Q80,520 160,508 T330,512 T448,506" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M580,508 Q680,522 780,510 T1000,514" fill="none" stroke="#111" stroke-width="2"/>
+
+<!-- trees, north side -->
+<polygon points="120,175 96,227 144,227" fill="#333"/><polygon points="120,193 86,290.9 154,290.9" fill="#333"/><polygon points="120,268.9 76,388 164,388" fill="#333"/><rect x="115" y="388" width="10" height="14" fill="#111"/><polygon points="262,160 238,212 286,212" fill="#333"/><polygon points="262,178 228,280.4 296,280.4" fill="#333"/><polygon points="262,258.4 218,388 306,388" fill="#333"/><rect x="257" y="388" width="10" height="14" fill="#111"/><polygon points="392,218 368,270 416,270" fill="#333"/><polygon points="392,236 358,321.0 426,321.0" fill="#333"/><polygon points="392,299.0 348,388 436,388" fill="#333"/><rect x="387" y="388" width="10" height="14" fill="#111"/><polygon points="806,175 782,227 830,227" fill="#333"/><polygon points="806,193 772,290.9 840,290.9" fill="#333"/><polygon points="806,268.9 762,388 850,388" fill="#333"/><rect x="801" y="388" width="10" height="14" fill="#111"/>
+<g stroke="#111" stroke-width="2" fill="none">
+<path d="M186,390 L186,300 M186,330 L158,296 M186,330 L214,292 M186,282 L164,244 M186,282 L210,240 M186,300 L186,238"/>
+<path d="M322,390 L322,318 M322,344 L298,312 M322,344 L348,308 M322,300 L322,258"/>
+</g>
+<ellipse cx="668" cy="352" rx="26" ry="16" fill="white" stroke="#111" stroke-width="2"/>
+<text x="668" y="330" font-size="10.5" text-anchor="middle" fill="#111">bush</text>
+
+<!-- signs -->
+<g>
+<rect x="196" y="272" width="104" height="30" fill="#111"/>
+<text x="212" y="293" font-size="16" fill="white" font-weight="bold">ONE WAY</text>
+<path d="M286,280 L298,287 L286,294 Z" fill="white"/>
+<line x1="248" y1="302" x2="248" y2="392" stroke="#111" stroke-width="3.5"/>
+</g>
+<g>
+<polygon points="378,269 393,278 399,293 399,307 393,322 378,331 363,322 357,307 357,293 363,278" fill="#ccc" stroke="#111" stroke-width="2.5"/>
+<line x1="378" y1="331" x2="378" y2="398" stroke="#111" stroke-width="3.5"/>
+<circle cx="338" cy="292" r="17" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="323" y="287" width="30" height="9" fill="#111"/>
+<line x1="338" y1="309" x2="338" y2="392" stroke="#111" stroke-width="3.5"/>
+<text x="338" y="266" font-size="9.5" text-anchor="middle" fill="#111">DO NOT ENTER</text>
+</g>
+<g>
+<rect x="238" y="352" width="96" height="28" fill="#111"/>
+<text x="286" y="372" font-size="16" fill="white" font-weight="bold" text-anchor="middle">FIRST ST.</text>
+<line x1="286" y1="380" x2="286" y2="494" stroke="#111" stroke-width="3.5"/>
+</g>
+<g>
+<rect x="724" y="330" width="52" height="66" rx="8" fill="white" stroke="#111" stroke-width="2.5"/>
+<circle cx="750" cy="358" r="19" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M766,348 L747,348 L747,362" fill="none" stroke="#111" stroke-width="4"/>
+<polygon points="741,360 753,360 747,372" fill="#111"/>
+<line x1="738" y1="342" x2="764" y2="372" stroke="#111" stroke-width="4"/>
+<rect x="716" y="402" width="68" height="46" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="750" y="421" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111">NO LEFT</text>
+<text x="750" y="438" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111">TURN</text>
+<line x1="750" y1="396" x2="750" y2="402" stroke="#111" stroke-width="3.5"/>
+<line x1="750" y1="448" x2="750" y2="494" stroke="#111" stroke-width="3.5"/>
+</g>
+<ellipse cx="712" cy="318" rx="13" ry="24" fill="#ccc" stroke="#111" stroke-width="2"/>
+<line x1="712" y1="342" x2="712" y2="398" stroke="#111" stroke-width="3"/>
+
+<!-- VEHICLE 5: white car stopped at stop sign (front view, southbound) -->
+<g stroke="#111" stroke-width="2.5">
+<rect x="466" y="316" width="76" height="38" rx="7" fill="white"/>
+<rect x="478" y="296" width="52" height="24" rx="5" fill="white"/>
+<rect x="483" y="300" width="42" height="15" fill="#bbb"/>
+<circle cx="478" cy="338" r="5" fill="white"/><circle cx="530" cy="338" r="5" fill="white"/>
+<rect x="462" y="346" width="9" height="14" fill="#111"/><rect x="537" y="346" width="9" height="14" fill="#111"/>
+</g>
+<text x="564" y="386" font-size="11" fill="#111">car stopped at stop sign</text>
+
+<!-- VEHICLES 6-8: cars on the hill road -->
+<g stroke="#111" stroke-width="2">
+<rect x="584" y="200" width="46" height="30" rx="6" fill="white"/>
+<rect x="592" y="190" width="30" height="13" rx="4" fill="#bbb"/>
+<rect x="580" y="224" width="7" height="10" fill="#111"/><rect x="627" y="224" width="7" height="10" fill="#111"/>
+<rect x="628" y="142" width="40" height="26" rx="5" fill="#444"/>
+<rect x="635" y="133" width="26" height="11" rx="3" fill="#222"/>
+<rect x="664" y="94" width="36" height="23" rx="5" fill="white"/>
+<rect x="670" y="86" width="23" height="10" rx="3" fill="#bbb"/>
+</g>
+
+<!-- VEHICLE 1: dark Jeep, west segment, facing east -->
+<g stroke="#111" stroke-width="2.5">
+<rect x="58" y="424" width="148" height="42" rx="6" fill="#444"/>
+<rect x="88" y="396" width="82" height="32" rx="4" fill="#444"/>
+<rect x="96" y="401" width="28" height="21" fill="#bbb"/>
+<rect x="132" y="401" width="30" height="21" fill="#bbb"/>
+<circle cx="88" cy="468" r="14" fill="white"/><circle cx="88" cy="468" r="6" fill="#111"/>
+<circle cx="176" cy="468" r="14" fill="white"/><circle cx="176" cy="468" r="6" fill="#111"/>
+<circle cx="147" cy="411" r="7" fill="#111"/>
+</g>
+<text x="132" y="516" font-size="12" text-anchor="middle" fill="#111">dark Jeep, facing east (driver inside)</text>
+
+<!-- VEHICLE 2: white sedan, crashed, facing east; driver slumped -->
+<ellipse cx="508" cy="492" rx="46" ry="7" fill="#111"/>
+<g stroke="#111" stroke-width="2.5">
+<path d="M302,470 L302,452 Q304,442 322,440 L352,437 Q384,412 436,411 Q486,411 502,436 L518,442 L514,470 Z" fill="white"/>
+<path d="M360,436 Q390,417 432,416 L424,436 Z" fill="#bbb"/>
+<path d="M440,416 Q478,417 494,436 L446,436 Z" fill="#bbb"/>
+<circle cx="348" cy="472" r="15" fill="white"/><circle cx="348" cy="472" r="6" fill="#111"/>
+<circle cx="478" cy="472" r="15" fill="white"/><circle cx="478" cy="472" r="6" fill="#111"/>
+<path d="M514,444 L524,450 L515,455 L525,461 L513,468" fill="none" stroke-width="2.5"/>
+<circle cx="392" cy="428" r="7" fill="#111"/>
+<path d="M446,430 L458,442" stroke-width="4"/>
+<circle cx="472" cy="448" r="7" fill="none" stroke-width="2"/>
+<circle cx="460" cy="444" r="7" fill="#111"/>
+</g>
+<text x="398" y="516" font-size="12" text-anchor="middle" fill="#111">white sedan (crashed), driver slumped</text>
+<text x="410" y="532" font-size="12" text-anchor="middle" fill="#111">fluid leaking underneath</text>
+
+<!-- VEHICLE 3: light sedan (came southbound down the hill), crashed, facing west -->
+<g stroke="#111" stroke-width="2.5" transform="rotate(7 618 428)">
+<path d="M552,452 L552,436 Q554,428 568,426 L592,423 Q616,402 652,402 Q676,402 684,424 L690,430 Q694,434 692,452 Z" fill="#eee"/>
+<path d="M598,422 Q618,407 646,407 L640,422 Z" fill="#bbb"/>
+<circle cx="580" cy="454" r="13" fill="white"/><circle cx="580" cy="454" r="5" fill="#111"/>
+<circle cx="664" cy="454" r="13" fill="white"/><circle cx="664" cy="454" r="5" fill="#111"/>
+<path d="M552,430 L543,436 L552,441 L544,447 L553,452" fill="none" stroke-width="2.5"/>
+<circle cx="622" cy="416" r="7" fill="#111"/>
+</g>
+<text x="668" y="516" font-size="12" text-anchor="middle" fill="#111">southbound car (crashed)</text>
+
+<!-- VEHICLE 4: white SUV, east segment, facing west; man standing in front -->
+<g stroke="#111" stroke-width="2.5">
+<rect x="848" y="420" width="146" height="44" rx="6" fill="white"/>
+<rect x="872" y="394" width="96" height="30" rx="4" fill="white"/>
+<rect x="880" y="399" width="34" height="20" fill="#bbb"/>
+<rect x="922" y="399" width="38" height="20" fill="#bbb"/>
+<line x1="852" y1="434" x2="866" y2="434" stroke-width="3"/>
+<line x1="852" y1="444" x2="866" y2="444" stroke-width="3"/>
+<circle cx="880" cy="466" r="14" fill="white"/><circle cx="880" cy="466" r="6" fill="#111"/>
+<circle cx="962" cy="466" r="14" fill="white"/><circle cx="962" cy="466" r="6" fill="#111"/>
+</g>
+<g fill="#111">
+<circle cx="826" cy="412" r="9"/>
+<path d="M816,422 Q826,418 836,422 L838,458 L832,458 L830,486 L822,486 L820,458 L814,458 Z"/>
+</g>
+<text x="905" y="516" font-size="12" text-anchor="middle" fill="#111">white SUV, facing west</text>
+<text x="905" y="532" font-size="12" text-anchor="middle" fill="#111">man standing in front of it</text>
+
+<!-- standing man near stop sign -->
+<g fill="#111">
+<circle cx="446" cy="330" r="9"/>
+<path d="M436,340 Q446,336 456,340 L458,374 L452,374 L450,398 L442,398 L440,374 L434,374 Z"/>
+</g>
+<text x="446" y="306" font-size="11" text-anchor="middle" fill="#111">man standing</text>
+
+<!-- snowflakes -->
+<g stroke="#777" stroke-width="2">
+<path d="M150,110 l0,22 M139,121 l19,-11 M161,121 l-19,-11"/>
+<path d="M520,120 l0,20 M511,130 l18,-10 M529,130 l-18,-10"/>
+<path d="M890,150 l0,22 M879,161 l19,-11 M901,161 l-19,-11"/>
+<path d="M240,580 l0,20 M231,590 l18,-10 M249,590 l-18,-10"/>
+<path d="M700,590 l0,20 M691,600 l18,-10 M709,600 l-18,-10"/>
+<path d="M920,610 l0,18 M912,619 l16,-9 M928,619 l-16,-9"/>
+<path d="M52,220 l0,18 M44,229 l16,-9 M60,229 l-16,-9"/>
+<path d="M950,270 l0,18 M942,279 l16,-9 M958,279 l-16,-9"/>
+</g>
+<text x="985" y="730" font-size="12" text-anchor="end" fill="#111">snow falling; snowbanks along the roads</text>
+
+<!-- compass -->
+<g stroke="#111" stroke-width="2">
+<circle cx="86" cy="652" r="30" fill="white"/>
+<line x1="86" y1="622" x2="86" y2="682"/><line x1="56" y1="652" x2="116" y2="652"/>
+<path d="M86,622 L80,636 L92,636 Z" fill="#111"/>
+</g>
+<text x="86" y="612" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">N</text>
+<text x="86" y="706" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">S</text>
+<text x="126" y="657" font-size="14" font-weight="bold" fill="#111">E</text>
+<text x="34" y="657" font-size="14" font-weight="bold" fill="#111">W</text>
+</svg>

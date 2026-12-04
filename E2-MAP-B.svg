@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 700" font-family="Arial, Helvetica, sans-serif">
+  <title>Exam 2 city map B (questions 81-90)</title>
+  <rect x="0" y="0" width="1180" height="700" fill="#ffffff"/>
+
+  <!-- Map border -->
+  <rect x="72" y="70" width="958" height="530" fill="none" stroke="#111" stroke-width="2.5"/>
+
+  <!-- Blocks -->
+  <g fill="#ffffff" stroke="#111" stroke-width="2">
+    <!-- top row -->
+    <rect x="72" y="70" width="163" height="120"/>
+    <rect x="277" y="70" width="114" height="120"/>
+    <rect x="433" y="70" width="115" height="120"/>
+    <rect x="590" y="70" width="121" height="120"/>
+    <rect x="753" y="70" width="115" height="120"/>
+    <rect x="910" y="70" width="120" height="120"/>
+    <!-- middle row -->
+    <rect x="72" y="230" width="163" height="120"/>
+    <rect x="277" y="230" width="114" height="120"/>
+    <rect x="433" y="230" width="115" height="120"/>
+    <rect x="590" y="230" width="121" height="120"/>
+    <rect x="753" y="230" width="115" height="120"/>
+    <rect x="910" y="230" width="120" height="120"/>
+    <!-- south row -->
+    <rect x="72" y="390" width="78" height="170"/>
+    <rect x="200" y="390" width="120" height="170"/>
+    <rect x="368" y="390" width="138" height="170"/>
+    <rect x="548" y="390" width="247" height="170"/>
+  </g>
+
+  <!-- Buildings, houses, apartments -->
+  <g fill="#ffffff" stroke="#111" stroke-width="1.8">
+    <!-- Clinic block -->
+    <rect x="150" y="100" width="65" height="50"/>
+    <rect x="88" y="158" width="16" height="16"/><rect x="118" y="158" width="16" height="16"/><rect x="148" y="158" width="16" height="16"/>
+    <!-- Houses A -->
+    <rect x="292" y="86" width="16" height="16"/><rect x="292" y="114" width="16" height="16"/>
+    <rect x="292" y="150" width="60" height="18"/>
+    <rect x="358" y="86" width="16" height="16"/><rect x="358" y="114" width="16" height="16"/><rect x="358" y="142" width="16" height="16"/>
+    <!-- Houses B -->
+    <rect x="606" y="86" width="16" height="16"/><rect x="606" y="114" width="16" height="16"/><rect x="606" y="142" width="16" height="16"/>
+    <rect x="678" y="86" width="16" height="16"/><rect x="678" y="114" width="16" height="16"/><rect x="678" y="142" width="16" height="16"/>
+    <rect x="634" y="142" width="16" height="16"/><rect x="656" y="142" width="16" height="16"/>
+    <!-- Auto -->
+    <rect x="773" y="95" width="75" height="55"/>
+    <!-- Houses C -->
+    <rect x="926" y="86" width="16" height="16"/><rect x="926" y="114" width="16" height="16"/><rect x="926" y="142" width="16" height="16"/>
+    <rect x="962" y="142" width="16" height="16"/><rect x="996" y="142" width="16" height="16"/>
+    <!-- Hair / Bar block -->
+    <rect x="88" y="244" width="15" height="15"/><rect x="114" y="244" width="15" height="15"/><rect x="140" y="244" width="15" height="15"/>
+    <rect x="150" y="262" width="65" height="42"/>
+    <rect x="150" y="308" width="65" height="36"/>
+    <rect x="88" y="318" width="58" height="16"/>
+    <!-- Drug store block -->
+    <rect x="292" y="244" width="15" height="15"/><rect x="322" y="244" width="15" height="15"/><rect x="356" y="244" width="15" height="15"/>
+    <rect x="292" y="272" width="15" height="15"/><rect x="292" y="300" width="15" height="15"/>
+    <rect x="358" y="270" width="15" height="38"/>
+    <rect x="358" y="312" width="15" height="15"/><rect x="358" y="331" width="15" height="15"/>
+    <rect x="290" y="318" width="62" height="30"/>
+    <!-- Houses D -->
+    <rect x="446" y="244" width="15" height="15"/><rect x="473" y="244" width="15" height="15"/><rect x="500" y="244" width="15" height="15"/><rect x="522" y="244" width="15" height="15"/>
+    <rect x="446" y="268" width="15" height="15"/><rect x="446" y="290" width="15" height="15"/><rect x="446" y="312" width="15" height="15"/><rect x="446" y="334" width="15" height="15"/>
+    <rect x="522" y="268" width="15" height="50"/>
+    <rect x="473" y="330" width="64" height="15"/>
+    <!-- Convenience store block -->
+    <rect x="606" y="244" width="16" height="52"/>
+    <rect x="638" y="244" width="15" height="15"/><rect x="666" y="244" width="15" height="15"/><rect x="694" y="244" width="15" height="15"/>
+    <rect x="606" y="300" width="95" height="42"/>
+    <!-- Fire dept. block -->
+    <rect x="768" y="244" width="15" height="15"/><rect x="796" y="244" width="15" height="15"/><rect x="824" y="244" width="15" height="15"/>
+    <rect x="768" y="272" width="62" height="52"/>
+    <rect x="838" y="272" width="14" height="14"/><rect x="838" y="296" width="14" height="14"/><rect x="838" y="320" width="14" height="14"/>
+    <rect x="768" y="330" width="58" height="15"/>
+    <rect x="834" y="330" width="14" height="14"/><rect x="852" y="330" width="14" height="14"/>
+    <!-- Church block -->
+    <rect x="926" y="244" width="15" height="15"/><rect x="954" y="244" width="15" height="15"/><rect x="982" y="244" width="15" height="15"/>
+    <rect x="926" y="270" width="15" height="15"/><rect x="926" y="296" width="15" height="15"/>
+    <rect x="940" y="308" width="75" height="36"/>
+    <!-- Day care block -->
+    <rect x="214" y="404" width="15" height="15"/><rect x="243" y="404" width="15" height="15"/><rect x="288" y="404" width="15" height="15"/>
+    <rect x="288" y="430" width="15" height="15"/><rect x="288" y="456" width="15" height="15"/><rect x="288" y="482" width="15" height="15"/>
+    <rect x="214" y="432" width="16" height="50"/>
+    <rect x="214" y="500" width="92" height="48"/>
+    <!-- Pizza block: parking lot -->
+    <rect x="456" y="404" width="42" height="52"/>
+    <path d="M456,416 L498,416 M456,428 L498,428 M456,440 L498,440" stroke-width="1.2"/>
+    <!-- School building -->
+    <rect x="665" y="404" width="110" height="146"/>
+    <!-- basketball court -->
+    <rect x="565" y="505" width="70" height="45"/>
+    <path d="M600,505 L600,550 M565,518 A13,13 0 0 1 565,537 M635,518 A13,13 0 0 0 635,537" fill="none" stroke-width="1.4"/>
+    <circle cx="600" cy="527" r="9" fill="none" stroke-width="1.4"/>
+  </g>
+
+  <!-- Trees: Map B wooded block (point 2) and west strip -->
+  <g fill="none" stroke="#111" stroke-width="1.8">
+    <path d="M457,97 a13,11 0 1,1 26,0 a13,11 0 1,1 -26,0 M470,105 L470,117"/>
+    <path d="M520,97 a13,11 0 1,1 26,0 a13,11 0 1,1 -26,0 M533,105 L533,117"/>
+    <path d="M457,148 a13,11 0 1,1 26,0 a13,11 0 1,1 -26,0 M470,156 L470,168"/>
+    <path d="M520,148 a13,11 0 1,1 26,0 a13,11 0 1,1 -26,0 M533,156 L533,168"/>
+    <path d="M98,420 a13,11 0 1,1 26,0 a13,11 0 1,1 -26,0 M111,428 L111,440"/>
+    <path d="M98,462 a13,11 0 1,1 26,0 a13,11 0 1,1 -26,0 M111,470 L111,482"/>
+    <path d="M98,504 a13,11 0 1,1 26,0 a13,11 0 1,1 -26,0 M111,512 L111,524"/>
+    <path d="M98,542 a13,11 0 1,1 26,0 a13,11 0 1,1 -26,0 M111,550 L111,558"/>
+  </g>
+
+  <!-- Baseball field -->
+  <g fill="none" stroke="#111" stroke-width="1.8">
+    <path d="M384,552 L384,478 A112,112 0 0 1 506,552"/>
+    <path d="M425,532 L447,510 L425,488 L403,510 Z"/>
+    <circle cx="425" cy="510" r="3.5"/>
+  </g>
+
+  <!-- Playground: seesaws and swings -->
+  <g fill="none" stroke="#111" stroke-width="1.8">
+    <path d="M562,438 L596,428 M579,433 L572,446 L586,446 Z"/>
+    <path d="M562,488 L596,478 M579,483 L572,496 L586,496 Z"/>
+    <path d="M618,446 L618,424 L652,424 L652,446 M626,424 L626,438 L644,438 L644,424"/>
+    <path d="M618,496 L618,474 L652,474 L652,496 M626,474 L626,488 L644,488 L644,474"/>
+  </g>
+
+  <!-- Traffic arrows -->
+  <g stroke="#111" stroke-width="1.8" fill="none">
+    <!-- top-row 1-way streets -->
+    <path d="M256,160 L256,105 M256,105 L251,115 M256,105 L261,115"/>
+    <path d="M412,105 L412,160 M412,160 L407,150 M412,160 L417,150"/>
+    <path d="M569,160 L569,105 M569,105 L564,115 M569,105 L574,115"/>
+    <path d="M732,105 L732,160 M732,160 L727,150 M732,160 L737,150"/>
+    <path d="M889,160 L889,105 M889,105 L884,115 M889,105 L894,115"/>
+    <!-- River 2-way x2 -->
+    <path d="M300,202 L360,202 M360,202 L350,197 M360,202 L350,207 M360,218 L300,218 M300,218 L310,213 M300,218 L310,223"/>
+    <path d="M620,202 L680,202 M680,202 L670,197 M680,202 L670,207 M680,218 L620,218 M620,218 L630,213 M620,218 L630,223"/>
+    <!-- middle-row 1-way streets -->
+    <path d="M246,320 L246,265 M246,265 L241,275 M246,265 L251,275"/>
+    <path d="M404,265 L404,320 M404,320 L399,310 M404,320 L409,310"/>
+    <path d="M569,344 L569,326 M569,326 L564,336 M569,326 L574,336"/>
+    <path d="M724,265 L724,320 M724,320 L719,310 M724,320 L729,310"/>
+    <path d="M881,320 L881,265 M881,265 L876,275 M881,265 L886,275"/>
+    <!-- Joseph 2-way x2 -->
+    <path d="M300,362 L360,362 M360,362 L350,357 M360,362 L350,367 M360,378 L300,378 M300,378 L310,373 M300,378 L310,383"/>
+    <path d="M620,362 L680,362 M680,362 L670,357 M680,362 L670,367 M680,378 L620,378 M620,378 L630,373 M620,378 L630,383"/>
+    <!-- First 1-way north -->
+    <path d="M167,520 L167,450 M167,450 L162,460 M167,450 L172,460"/>
+    <!-- Third / Fifth / Maple 2-way (vertical) -->
+    <path d="M338,440 L338,510 M338,440 L333,450 M338,440 L343,450 M352,510 L352,440 M352,510 L347,500 M352,510 L357,500"/>
+    <path d="M532,440 L532,510 M532,440 L527,450 M532,440 L537,450 M546,510 L546,440 M546,510 L541,500 M546,510 L551,500"/>
+    <path d="M810,440 L810,510 M810,440 L805,450 M810,440 L815,450 M824,510 L824,440 M824,510 L819,500 M824,510 L829,500"/>
+    <!-- Sterling 2-way x2 -->
+    <path d="M230,572 L290,572 M290,572 L280,567 M290,572 L280,577 M290,588 L230,588 M230,588 L240,583 M230,588 L240,593"/>
+    <path d="M610,572 L670,572 M670,572 L660,567 M670,572 L660,577 M670,588 L610,588 M610,588 L620,583 M610,588 L620,593"/>
+  </g>
+
+  <!-- Street labels -->
+  <g fill="#111" font-size="17" text-anchor="middle">
+    <text x="490" y="216">River</text>
+    <text x="490" y="376">Joseph</text>
+    <text x="430" y="586">Sterling</text>
+  </g>
+  <g fill="#111" font-size="16">
+    <text transform="translate(185,482) rotate(-90)" text-anchor="middle">First</text>
+    <text transform="translate(266,296) rotate(-90)" text-anchor="middle">Second</text>
+    <text transform="translate(347,482) rotate(-90)" text-anchor="middle">Third</text>
+    <text transform="translate(422,296) rotate(-90)" text-anchor="middle">Fourth</text>
+    <text transform="translate(541,482) rotate(-90)" text-anchor="middle">Fifth</text>
+    <text transform="translate(572,262) rotate(-90)" text-anchor="middle">Sixth</text>
+    <text transform="translate(742,296) rotate(-90)" text-anchor="middle">Seventh</text>
+    <text transform="translate(899,296) rotate(-90)" text-anchor="middle">Birch</text>
+    <text transform="translate(819,482) rotate(-90)" text-anchor="middle">Maple</text>
+  </g>
+
+  <!-- Building labels -->
+  <g fill="#111" font-size="14" text-anchor="middle">
+    <text x="182" y="129">Clinic</text>
+    <text x="810" y="129">Auto</text>
+    <text x="182" y="287">Hair</text>
+    <text x="182" y="331">Bar</text>
+    <text x="321" y="333" font-size="11">Drug store</text>
+    <text x="653" y="322" font-size="13">Convenience</text>
+    <text x="653" y="338" font-size="13">store</text>
+    <text x="796" y="293" font-size="12">Fire</text>
+    <text x="796" y="308" font-size="12">dept.</text>
+    <text x="977" y="331">Church</text>
+    <text x="252" y="522" font-size="13">Day</text>
+    <text x="252" y="537" font-size="13">care</text>
+    <text x="413" y="432">Pizza</text>
+    <text x="720" y="482">School</text>
+  </g>
+
+  <!-- Numbered points -->
+  <g fill="#ffffff" stroke="#111" stroke-width="1.5">
+    <circle cx="690" cy="428" r="11"/>
+    <circle cx="501" cy="150" r="10"/>
+    <circle cx="292" cy="524" r="11"/>
+    <circle cx="962" cy="282" r="11"/>
+    <circle cx="185" cy="248" r="11"/>
+    <circle cx="566" cy="312" r="11"/>
+    <circle cx="468" cy="470" r="11"/>
+    <circle cx="884" cy="342" r="11"/>
+  </g>
+  <g fill="#111" font-size="13" text-anchor="middle">
+    <text x="690" y="432">1</text>
+    <text x="501" y="154">2</text>
+    <text x="292" y="528">3</text>
+    <text x="962" y="286">4</text>
+    <text x="185" y="252">5</text>
+    <text x="566" y="316">6</text>
+    <text x="468" y="474">7</text>
+    <text x="884" y="346">8</text>
+  </g>
+
+  <!-- KEY box -->
+  <g stroke="#111" fill="none" stroke-width="2">
+    <rect x="837" y="390" width="193" height="210"/>
+    <path d="M862,432 L900,432 M900,432 L892,427 M900,432 L892,437 M900,444 L862,444 M862,444 L870,439 M862,444 L870,449"/>
+    <path d="M862,472 L900,472 M900,472 L892,467 M900,472 L892,477"/>
+    <rect x="862" y="492" width="36" height="15"/>
+    <rect x="862" y="522" width="16" height="16"/>
+    <path d="M933,540 L933,584 M911,562 L955,562" stroke-width="1.8"/>
+  </g>
+  <g fill="#111" font-size="14">
+    <text x="933" y="412" text-anchor="middle" font-size="15">KEY</text>
+    <text x="908" y="437">2-way</text>
+    <text x="908" y="477">1-way</text>
+    <text x="908" y="504">Apartment</text>
+    <text x="908" y="535">House</text>
+    <text x="933" y="532" text-anchor="middle" font-size="12">N</text>
+    <text x="933" y="598" text-anchor="middle" font-size="12">S</text>
+    <text x="896" y="566" font-size="12">W</text>
+    <text x="960" y="566" font-size="12">E</text>
+  </g>
+</svg>

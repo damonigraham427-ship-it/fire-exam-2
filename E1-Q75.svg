@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 580" font-family="sans-serif" fill="#111">
+<rect x="0" y="0" width="660" height="580" fill="white"/>
+<!-- Shelby St -->
+<path d="M40 110 H620" stroke="#111" stroke-width="2"/>
+<text x="180" y="102" font-size="13" text-anchor="middle">Shelby St.</text>
+<!-- Lily St -->
+<path d="M290 15 V110" stroke="#111" stroke-width="2"/>
+<text x="282" y="70" font-size="12" text-anchor="middle" transform="rotate(-90 282 70)">Lily St.</text>
+<rect x="70" y="35" width="200" height="60" fill="white" stroke="#111" stroke-width="2"/><text x="170.0" y="69.33333333333333" font-size="13" text-anchor="middle">Townhouses</text>
+<rect x="310" y="35" width="120" height="60" fill="white" stroke="#111" stroke-width="2"/><text x="370.0" y="69.33333333333333" font-size="13" text-anchor="middle">Hospital</text>
+<rect x="445" y="55" width="88" height="40" fill="white" stroke="#111" stroke-width="2"/><text x="489.0" y="79.0" font-size="12" text-anchor="middle">Pharmacy</text>
+<!-- Prince St / Baron Blvd -->
+<path d="M110 140 V470" stroke="#111" stroke-width="2"/>
+<text x="102" y="300" font-size="12" text-anchor="middle" transform="rotate(-90 102 300)">Prince St.</text>
+<path d="M390 140 V290" stroke="#111" stroke-width="2"/>
+<text x="382" y="215" font-size="12" text-anchor="middle" transform="rotate(-90 382 215)">Baron Blvd.</text>
+<rect x="35" y="165" width="60" height="85" fill="white" stroke="#111" stroke-width="2"/><text x="65.0" y="211.5" font-size="12" text-anchor="middle">Fire</text>
+<text x="65" y="222" font-size="12" text-anchor="middle">Dept.</text>
+<!-- Dog Park triangle + King Blvd -->
+<path d="M130 140 L345 300 L130 300 Z" fill="white" stroke="#111" stroke-width="2"/>
+<text x="185" y="235" font-size="13" text-anchor="middle">Dog</text>
+<text x="185" y="252" font-size="13" text-anchor="middle">Park</text>
+<text x="245" y="205" font-size="12" text-anchor="middle" transform="rotate(37 245 205)">King Blvd.</text>
+<text x="330" y="160" font-size="12" text-anchor="middle">Walking trail</text>
+<path d="M322 175 Q345 162 362 178 Q372 196 355 208 Q332 214 320 198 Q314 184 322 175 Z" fill="white" stroke="#111" stroke-width="2"/>
+<text x="342" y="196" font-size="12" text-anchor="middle">Pond</text>
+<!-- Mall -->
+<path d="M410 160 H565 V245 H505 V215 H470 V245 H410 Z" fill="white" stroke="#111" stroke-width="2"/>
+<text x="487" y="195" font-size="13" text-anchor="middle">Mall</text>
+<!-- Bailey Ave -->
+<path d="M390 268 H620" stroke="#111" stroke-width="2"/>
+<path d="M600 261 L620 268 L600 275 Z" fill="#111"/>
+<text x="520" y="260" font-size="12" text-anchor="middle">Bailey Ave.</text>
+<!-- Brian Rd -->
+<path d="M40 300 H390" stroke="#111" stroke-width="2"/>
+<text x="255" y="292" font-size="13" text-anchor="middle">Brian Rd.</text>
+<rect x="35" y="330" width="60" height="70" fill="white" stroke="#111" stroke-width="2"/><text x="65.0" y="369.3333333333333" font-size="13" text-anchor="middle">Pub</text>
+<!-- Cafe / Post Office / Library -->
+<rect x="125" y="330" width="55" height="38" fill="white" stroke="#111" stroke-width="2"/>
+<text x="152" y="354" font-size="12" text-anchor="middle">Cafe</text>
+<rect x="125" y="368" width="62" height="52" fill="white" stroke="#111" stroke-width="2"/>
+<text x="156" y="389" font-size="11" text-anchor="middle">Post</text>
+<text x="156" y="404" font-size="11" text-anchor="middle">Office</text>
+<path d="M200 300 V470" stroke="#111" stroke-width="2"/>
+<text x="192" y="385" font-size="11" text-anchor="middle" transform="rotate(-90 192 385)">Mazie Way</text>
+<rect x="215" y="330" width="80" height="90" fill="white" stroke="#111" stroke-width="2"/><text x="255.0" y="379.3333333333333" font-size="13" text-anchor="middle">Library</text>
+<!-- Church / Cooper Ave / Grocery -->
+<rect x="395" y="282" width="85" height="66" fill="white" stroke="#111" stroke-width="2"/><text x="437.5" y="319.3333333333333" font-size="13" text-anchor="middle">Church</text>
+<path d="M215 362 H620" stroke="#111" stroke-width="2"/>
+<text x="540" y="354" font-size="12" text-anchor="middle">Cooper Ave.</text>
+<rect x="410" y="382" width="95" height="58" fill="white" stroke="#111" stroke-width="2"/><text x="457.5" y="415.3333333333333" font-size="13" text-anchor="middle">Grocery</text>
+<!-- Kira Ave -->
+<path d="M40 450 H620" stroke="#111" stroke-width="2"/>
+<path d="M60 443 L40 450 L60 457 Z" fill="#111"/>
+<text x="330" y="442" font-size="13" text-anchor="middle">Kira Ave.</text>
+<!-- Chance Ct -->
+<path d="M300 450 V545" stroke="#111" stroke-width="2"/>
+<text x="292" y="500" font-size="12" text-anchor="middle" transform="rotate(-90 292 500)">Chance Ct.</text>
+<!-- compass -->
+<g stroke="#111" stroke-width="2"><path d="M575 490 V550 M545 520 H605"/></g>
+<text x="575" y="482" font-size="13" text-anchor="middle">N</text>
+<text x="575" y="568" font-size="13" text-anchor="middle">S</text>
+<text x="615" y="525" font-size="13">E</text>
+<text x="528" y="525" font-size="13">W</text>
+</svg>

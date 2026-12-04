@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" font-family="sans-serif" fill="#111">
+<rect x="0" y="0" width="400" height="280" fill="#fff"/>
+<!-- Right triangle: top-left (110,30), bottom-left (110,210), bottom-right (350,210) -->
+<path d="M110,30 L110,210 L350,210 Z" fill="none" stroke="#111" stroke-width="2"/>
+<!-- Right angle mark -->
+<path d="M110,192 L128,192 L128,210" fill="none" stroke="#111" stroke-width="1.5"/>
+<!-- Vertical dimension (8 in.) -->
+<line x1="70" y1="30" x2="70" y2="210" stroke="#111" stroke-width="1"/>
+<path d="M70,30 L65,42 L75,42 Z" fill="#111"/>
+<path d="M70,210 L65,198 L75,198 Z" fill="#111"/>
+<line x1="60" y1="30" x2="118" y2="30" stroke="#111" stroke-width="0.75"/>
+<line x1="60" y1="210" x2="118" y2="210" stroke="#111" stroke-width="0.75"/>
+<text x="8" y="125" font-size="16">8 in.</text>
+<!-- Horizontal dimension (10 in.) -->
+<line x1="110" y1="240" x2="350" y2="240" stroke="#111" stroke-width="1"/>
+<path d="M110,240 L122,235 L122,245 Z" fill="#111"/>
+<path d="M350,240 L338,235 L338,245 Z" fill="#111"/>
+<line x1="110" y1="218" x2="110" y2="248" stroke="#111" stroke-width="0.75"/>
+<line x1="350" y1="218" x2="350" y2="248" stroke="#111" stroke-width="0.75"/>
+<text x="230" y="232" font-size="16" text-anchor="middle">10 in.</text>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 920" font-family="Arial, Helvetica, sans-serif">
+  <title>Davis Street fire scene</title>
+  <rect x="0" y="0" width="760" height="920" fill="#ffffff"/>
+
+  <defs>
+    <g id="person" fill="#111">
+      <circle cx="0" cy="-14" r="5.5"/>
+      <path d="M-6,-8 L6,-8 L7,5 L3.5,5 L4.5,20 L1.5,20 L0,8 L-1.5,20 L-4.5,20 L-3.5,5 L-7,5 Z"/>
+    </g>
+    <g id="pine" fill="#111">
+      <path d="M0,-48 L13,-22 L6,-22 L19,0 L9,0 L23,24 L-23,24 L-9,0 L-19,0 L-6,-22 L-13,-22 Z"/>
+      <rect x="-3" y="24" width="6" height="11"/>
+    </g>
+    <path id="flame" fill="#111" d="M0,0 C-9,-8 -7,-18 -3,-26 C-1,-30 0,-34 0,-38 C3,-30 10,-24 9,-14 C8,-6 5,-2 0,0 Z"/>
+  </defs>
+
+  <!-- Sidewalk and street -->
+  <g stroke="#111" fill="none" stroke-width="2.5">
+    <path d="M400,40 L400,890"/>
+    <path d="M735,40 L735,890"/>
+  </g>
+  <!-- Angled parking lines on the street (east side, south portion) -->
+  <g stroke="#111" stroke-width="1.8">
+    <path d="M655,470 L715,520 M655,550 L715,600 M655,630 L715,680 M655,710 L715,760 M655,790 L715,840"/>
+  </g>
+
+  <!-- DAVIS ST. street sign at the north end -->
+  <g>
+    <path d="M352,32 L352,86" stroke="#111" stroke-width="4"/>
+    <rect x="238" y="14" width="118" height="36" fill="#fff" stroke="#111" stroke-width="2.5"/>
+    <text x="297" y="39" font-size="19" fill="#111" text-anchor="middle" font-weight="bold">DAVIS ST.</text>
+  </g>
+
+  <!-- Midtown Movies -->
+  <g stroke="#111" fill="none" stroke-width="2.5">
+    <rect x="50" y="70" width="280" height="230"/>
+    <rect x="238" y="96" width="52" height="34"/>
+    <rect x="238" y="146" width="52" height="34"/>
+    <rect x="238" y="252" width="52" height="34"/>
+    <!-- entrance doors on the east face -->
+    <rect x="298" y="196" width="32" height="46"/>
+    <path d="M314,196 L314,242"/>
+  </g>
+  <rect x="118" y="118" width="66" height="140" fill="#fff" stroke="#111" stroke-width="3"/>
+  <text x="151" y="188" font-size="19" fill="#111" text-anchor="middle" font-weight="bold" transform="rotate(-90 151 188)">MIDTOWN MOVIES</text>
+
+  <!-- Troy's Hardware -->
+  <g stroke="#111" fill="none" stroke-width="2.5">
+    <rect x="50" y="300" width="280" height="130"/>
+    <rect x="185" y="348" width="62" height="66"/>
+    <rect x="255" y="348" width="62" height="66"/>
+  </g>
+  <rect x="58" y="306" width="42" height="118" fill="#111"/>
+  <text x="79" y="365" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold" transform="rotate(-90 79 365)">TROY'S HARDWARE</text>
+
+  <!-- Bella Maria Dance Studio (on fire) -->
+  <g stroke="#111" fill="none" stroke-width="2.5">
+    <rect x="50" y="430" width="280" height="150"/>
+    <rect x="66" y="446" width="40" height="30"/>
+    <rect x="120" y="446" width="40" height="30"/>
+  </g>
+  <rect x="168" y="452" width="146" height="96" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <text x="241" y="488" font-size="14" font-style="italic" fill="#111" text-anchor="middle">Bella Maria</text>
+  <text x="241" y="522" font-size="17" fill="#111" text-anchor="middle" font-weight="bold">DANCE STUDIO</text>
+  <!-- flames and smoke above the dance studio -->
+  <use href="#flame" transform="translate(86,442) scale(1.1)"/>
+  <use href="#flame" transform="translate(140,438) scale(1.35)"/>
+  <use href="#flame" transform="translate(196,444) scale(0.95)"/>
+  <path d="M70,398 C100,378 130,398 160,382 C195,364 225,386 258,372" stroke="#111" fill="none" stroke-width="3"/>
+  <path d="M96,378 C126,360 156,378 190,362" stroke="#111" fill="none" stroke-width="2.5"/>
+
+  <!-- Davis Street Apartments (brick building) -->
+  <g stroke="#111" fill="none" stroke-width="2.5">
+    <rect x="50" y="580" width="280" height="220"/>
+    <rect x="298" y="688" width="32" height="52"/>
+  </g>
+  <g stroke="#111" fill="none" stroke-width="1.8">
+    <rect x="86" y="604" width="46" height="26"/><rect x="152" y="604" width="46" height="26"/><rect x="218" y="604" width="46" height="26"/>
+    <rect x="86" y="650" width="46" height="26"/><rect x="152" y="650" width="46" height="26"/><rect x="218" y="650" width="46" height="26"/>
+    <rect x="86" y="696" width="46" height="26"/><rect x="152" y="696" width="46" height="26"/><rect x="218" y="696" width="46" height="26"/>
+    <rect x="86" y="742" width="46" height="26"/><rect x="152" y="742" width="46" height="26"/><rect x="218" y="742" width="46" height="26"/>
+  </g>
+
+  <!-- Pine trees and apartment sign at the south end -->
+  <use href="#pine" transform="translate(105,838) scale(1.15)"/>
+  <use href="#pine" transform="translate(180,852) scale(0.95)"/>
+  <rect x="222" y="800" width="112" height="66" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <g font-size="13.5" fill="#111" text-anchor="middle" font-weight="bold">
+    <text x="278" y="822">DAVIS</text>
+    <text x="278" y="839">STREET</text>
+    <text x="278" y="856">APARTMENTS</text>
+  </g>
+  <path d="M278,866 L278,884" stroke="#111" stroke-width="3"/>
+
+  <!-- Parked car on the street, north end -->
+  <g stroke="#111" fill="none" stroke-width="2.2">
+    <rect x="478" y="92" width="98" height="128" rx="16"/>
+    <rect x="494" y="122" width="66" height="52" rx="8"/>
+    <path d="M494,122 L478,140 M560,122 L576,140 M494,174 L480,196 M560,174 L574,196"/>
+  </g>
+  <g fill="#111">
+    <rect x="472" y="112" width="7" height="18"/><rect x="575" y="112" width="7" height="18"/>
+    <rect x="472" y="182" width="7" height="18"/><rect x="575" y="182" width="7" height="18"/>
+  </g>
+
+  <!-- People -->
+  <use href="#person" transform="translate(364,222)"/>
+  <use href="#person" transform="translate(384,230) scale(0.55)"/>
+  <use href="#person" transform="translate(364,302)"/>
+  <use href="#person" transform="translate(360,706)"/>
+  <use href="#person" transform="translate(380,720)"/>
+  <use href="#person" transform="translate(528,326)"/>
+  <use href="#person" transform="translate(528,370)"/>
+
+  <!-- Compass rose -->
+  <g stroke="#111" fill="none" stroke-width="1.8">
+    <circle cx="665" cy="845" r="16"/>
+    <path d="M665,822 L665,868 M642,845 L688,845"/>
+    <path d="M665,822 L661,832 L669,832 Z" fill="#111"/>
+    <path d="M665,868 L661,858 L669,858 Z" fill="#111"/>
+    <path d="M642,845 L652,841 L652,849 Z" fill="#111"/>
+    <path d="M688,845 L678,841 L678,849 Z" fill="#111"/>
+  </g>
+  <g fill="#111" font-size="13" text-anchor="middle">
+    <text x="665" y="816">N</text>
+    <text x="665" y="884">S</text>
+    <text x="628" y="849">W</text>
+    <text x="702" y="849">E</text>
+  </g>
+</svg>

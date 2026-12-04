@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 500" font-family="sans-serif" fill="#111">
+<rect x="0" y="0" width="470" height="500" fill="#fff"/>
+<!-- (A) Pick-head axe -->
+<text x="14" y="70" font-size="16">(A)</text>
+<line x1="104" y1="48" x2="346" y2="94" stroke="#111" stroke-width="7"/>
+<line x1="302" y1="85" x2="352" y2="96" stroke="#111" stroke-width="12" stroke-linecap="round"/>
+<path d="M104,26 L56,20 L44,66 L100,74 Z" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M106,28 L176,16 L112,50 Z" fill="none" stroke="#111" stroke-width="2"/>
+<!-- (B) Flat pry bar (wrecking bar) with claw end -->
+<text x="14" y="195" font-size="16">(B)</text>
+<path d="M66,140 C48,152 46,178 62,194 L78,182 C66,170 66,158 78,148 Z" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M74,146 L352,222" stroke="#111" stroke-width="11" stroke-linecap="round"/>
+<path d="M352,222 L372,214 M352,222 L374,230" stroke="#111" stroke-width="5"/>
+<ellipse cx="238" cy="192" rx="12" ry="4" fill="none" stroke="#111" stroke-width="1.5" transform="rotate(15 238 192)"/>
+<!-- (C) Ball-peen hammer -->
+<text x="14" y="320" font-size="16">(C)</text>
+<circle cx="86" cy="278" r="14" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="76" y="290" width="18" height="16" fill="none" stroke="#111" stroke-width="2"/>
+<ellipse cx="66" cy="322" rx="10" ry="16" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="72" y="304" width="26" height="22" fill="none" stroke="#111" stroke-width="2"/>
+<line x1="96" y1="318" x2="346" y2="348" stroke="#111" stroke-width="11" stroke-linecap="round"/>
+<!-- (D) Bolt cutters -->
+<text x="14" y="445" font-size="16">(D)</text>
+<path d="M44,420 L108,432 L44,448 Z" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M52,408 L112,428 M52,456 L112,436" stroke="#111" stroke-width="4"/>
+<circle cx="116" cy="432" r="8" fill="none" stroke="#111" stroke-width="2"/>
+<line x1="120" y1="424" x2="306" y2="398" stroke="#111" stroke-width="6"/>
+<line x1="120" y1="440" x2="306" y2="466" stroke="#111" stroke-width="6"/>
+<line x1="300" y1="399" x2="362" y2="391" stroke="#111" stroke-width="12" stroke-linecap="round"/>
+<line x1="300" y1="465" x2="362" y2="473" stroke="#111" stroke-width="12" stroke-linecap="round"/>
+</svg>

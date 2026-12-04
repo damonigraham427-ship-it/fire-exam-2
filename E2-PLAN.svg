@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 760" font-family="Arial, Helvetica, sans-serif">
+  <title>Exam 2 house floor plan (questions 76-80)</title>
+  <rect x="0" y="0" width="980" height="760" fill="#ffffff"/>
+
+  <!-- Compass -->
+  <g stroke="#111" stroke-width="2">
+    <path d="M85,60 L85,160 M35,110 L135,110"/>
+  </g>
+  <g fill="#111" font-size="16" text-anchor="middle">
+    <text x="85" y="48">N</text>
+    <text x="85" y="185">S</text>
+    <text x="20" y="116">W</text>
+    <text x="150" y="116">E</text>
+  </g>
+
+  <!-- Legend -->
+  <g stroke="#111" fill="none" stroke-width="2">
+    <rect x="25" y="230" width="185" height="128"/>
+    <path d="M45,262 L45,242 L65,242"/>
+    <path d="M65,242 A20,20 0 0 1 45,262" stroke-width="1.5"/>
+    <path d="M38,292 L72,292 M45,285 L45,299 M65,285 L65,299" stroke-width="1.8"/>
+    <path d="M38,330 L52,330 M52,323 L52,337 M58,330 L72,330 M58,323 L58,337"/>
+  </g>
+  <g fill="#111" font-size="15">
+    <text x="82" y="258">= Door</text>
+    <text x="82" y="297">= Window</text>
+    <text x="82" y="335">= Opening</text>
+  </g>
+
+  <!-- Walls -->
+  <g stroke="#111" stroke-width="4" fill="none" stroke-linecap="square">
+    <!-- outer outline -->
+    <path d="M240,700 L240,190 L475,190 L475,60 L960,60 L960,700 L730,700"/>
+    <path d="M620,700 L240,700"/>
+    <!-- study south wall + dining north wall -->
+    <path d="M425,190 L620,190"/>
+    <!-- kitchen/dining divider (with opening) -->
+    <path d="M425,190 L425,265 M425,310 L425,405"/>
+    <!-- kitchen/living wall -->
+    <path d="M330,405 L560,405"/>
+    <!-- dining east wall / living east wall (opening between) -->
+    <path d="M620,190 L620,330 M620,480 L620,700"/>
+    <!-- study south + dining north line is the y=190 outline; study east wall handled below -->
+    <path d="M620,60 L620,95 M620,135 L620,190"/>
+    <!-- hallway east wall segments -->
+    <path d="M730,60 L730,85 M730,150 L730,230 M730,270 L730,335 M730,392 L730,480 M730,585 L730,700"/>
+    <!-- bedroom dividers -->
+    <path d="M730,205 L960,205"/>
+    <path d="M730,335 L960,335"/>
+    <!-- bath south wall with step -->
+    <path d="M730,480 L830,480 L830,440 L850,440 M890,440 L915,440 L915,480 L960,480"/>
+    <!-- bath door recess steps -->
+    <path d="M730,352 L750,352 M750,392 L730,392"/>
+    <!-- BR1 door recess steps -->
+    <path d="M730,545 L750,545 M750,585 L730,585"/>
+    <!-- study door return -->
+    <path d="M620,135 L600,135 L600,190"/>
+    <!-- BR3 door step -->
+    <path d="M730,125 L745,125 L745,150 L730,150"/>
+  </g>
+
+  <!-- Opening ticks -->
+  <g stroke="#111" stroke-width="3.5">
+    <path d="M417,265 L433,265 M417,310 L433,310"/>
+    <path d="M246,405 L262,405 M322,405 L338,405"/>
+    <path d="M552,405 L568,405 M612,330 L628,330 M612,480 L628,480"/>
+  </g>
+  <!-- "I" opening symbol in dining/living-to-hallway opening -->
+  <g stroke="#111" stroke-width="2.5">
+    <path d="M620,382 L620,428 M607,382 L633,382 M607,428 L633,428"/>
+  </g>
+
+  <!-- Windows (white breaks with center line) -->
+  <g stroke="#111" stroke-width="1.6">
+    <g>
+      <rect x="503" y="55" width="56" height="10" fill="#ffffff" stroke="none"/>
+      <path d="M503,60 L559,60 M503,55 L503,65 M559,55 L559,65"/>
+      <rect x="622" y="55" width="28" height="10" fill="#ffffff" stroke="none"/>
+      <path d="M622,60 L650,60 M622,55 L622,65 M650,55 L650,65"/>
+      <rect x="235" y="215" width="10" height="42" fill="#ffffff" stroke="none"/>
+      <path d="M240,215 L240,257 M235,215 L245,215 M235,257 L245,257"/>
+      <rect x="235" y="353" width="10" height="42" fill="#ffffff" stroke="none"/>
+      <path d="M240,353 L240,395 M235,353 L245,353 M235,395 L245,395"/>
+      <rect x="330" y="695" width="230" height="10" fill="#ffffff" stroke="none"/>
+      <path d="M330,700 L560,700 M330,695 L330,705 M560,695 L560,705"/>
+      <rect x="622" y="695" width="28" height="10" fill="#ffffff" stroke="none"/>
+      <path d="M622,700 L650,700 M622,695 L622,705 M650,695 L650,705"/>
+      <rect x="800" y="695" width="80" height="10" fill="#ffffff" stroke="none"/>
+      <path d="M800,700 L880,700 M800,695 L800,705 M880,695 L880,705"/>
+    </g>
+    <g>
+      <rect x="955" y="85" width="10" height="42" fill="#ffffff" stroke="none"/>
+      <path d="M960,85 L960,127 M955,85 L965,85 M955,127 L965,127"/>
+      <rect x="955" y="140" width="10" height="42" fill="#ffffff" stroke="none"/>
+      <path d="M960,140 L960,182 M955,140 L965,140 M955,182 L965,182"/>
+      <rect x="955" y="253" width="10" height="52" fill="#ffffff" stroke="none"/>
+      <path d="M960,253 L960,305 M955,253 L965,253 M955,305 L965,305"/>
+      <rect x="955" y="358" width="10" height="48" fill="#ffffff" stroke="none"/>
+      <path d="M960,358 L960,406 M955,358 L965,358 M955,406 L965,406"/>
+      <rect x="955" y="422" width="10" height="44" fill="#ffffff" stroke="none"/>
+      <path d="M960,422 L960,466 M955,422 L965,422 M955,466 L965,466"/>
+      <rect x="955" y="545" width="10" height="66" fill="#ffffff" stroke="none"/>
+      <path d="M960,545 L960,611 M955,545 L965,545 M955,611 L965,611"/>
+      <rect x="955" y="628" width="10" height="56" fill="#ffffff" stroke="none"/>
+      <path d="M960,628 L960,684 M955,628 L965,628 M955,684 L965,684"/>
+    </g>
+  </g>
+
+  <!-- Doors: leaf + swing arc -->
+  <g stroke="#111" stroke-width="1.8" fill="none">
+    <!-- kitchen west exterior door: hinge north, swings into kitchen -->
+    <path d="M240,285 L285,285"/>
+    <path d="M285,285 A45,45 0 0 1 240,330"/>
+    <!-- study door: hinge north, swings into study -->
+    <path d="M620,95 L580,95"/>
+    <path d="M580,95 A40,40 0 0 0 620,135"/>
+    <!-- hallway north exterior door: hinge east, swings into hallway -->
+    <path d="M695,60 L695,100"/>
+    <path d="M695,100 A40,40 0 0 1 655,60"/>
+    <!-- Bedroom 3 door: hinge north, swings into BR3 -->
+    <path d="M730,85 L770,85"/>
+    <path d="M770,85 A40,40 0 0 1 730,125"/>
+    <!-- Bedroom 2 door: hinge north, swings into BR2 -->
+    <path d="M730,230 L770,230"/>
+    <path d="M770,230 A40,40 0 0 1 730,270"/>
+    <!-- Bath door (from hallway): hinge north, swings into bath -->
+    <path d="M750,352 L790,352"/>
+    <path d="M790,352 A40,40 0 0 1 750,392"/>
+    <!-- Bath-to-BR1 door: hinge west at raised segment, swings into bath -->
+    <path d="M850,440 L850,400"/>
+    <path d="M850,400 A40,40 0 0 1 890,440"/>
+    <!-- Bedroom 1 door: hinge south, swings into BR1 -->
+    <path d="M750,585 L790,585"/>
+    <path d="M790,585 A40,40 0 0 0 750,545"/>
+    <!-- hallway south exterior door: hinge west, swings into hallway -->
+    <path d="M655,700 L655,660"/>
+    <path d="M655,660 A40,40 0 0 1 695,700"/>
+  </g>
+  <!-- door wall gaps (erase wall under leaves) -->
+  <g stroke="#ffffff" stroke-width="5">
+    <path d="M240,287 L240,328"/>
+    <path d="M620,97 L620,133"/>
+    <path d="M657,60 L693,60"/>
+    <path d="M730,87 L730,123"/>
+    <path d="M730,232 L730,268"/>
+    <path d="M750,354 L750,390"/>
+    <path d="M852,440 L888,440"/>
+    <path d="M750,547 L750,583"/>
+    <path d="M657,700 L693,700"/>
+  </g>
+
+  <!-- Room labels -->
+  <g fill="#111" font-size="17" text-anchor="middle">
+    <text x="522" y="128">Study</text>
+    <text x="330" y="322">Kitchen</text>
+    <text x="520" y="292">Dining</text>
+    <text x="520" y="314">room</text>
+    <text x="675" y="408">Hallway</text>
+    <text x="400" y="552">Living</text>
+    <text x="400" y="574">room</text>
+    <text x="845" y="128">Bedroom</text>
+    <text x="845" y="150">3</text>
+    <text x="845" y="268">Bedroom</text>
+    <text x="845" y="290">2</text>
+    <text x="812" y="418">Bath</text>
+    <text x="845" y="592">Bedroom</text>
+    <text x="845" y="614">1</text>
+  </g>
+</svg>

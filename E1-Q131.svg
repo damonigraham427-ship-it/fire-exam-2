@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 560" font-family="sans-serif" fill="#111">
+<rect x="0" y="0" width="300" height="560" fill="#fff"/>
+<!-- (A) Flathead screwdriver, diagonal -->
+<text x="18" y="80" font-size="16">(A)</text>
+<path d="M44,118 L58,106 L64,114 L50,124 Z" fill="none" stroke="#111" stroke-width="2"/>
+<line x1="60" y1="110" x2="162" y2="58" stroke="#111" stroke-width="5"/>
+<line x1="162" y1="58" x2="232" y2="28" stroke="#111" stroke-width="17" stroke-linecap="round"/>
+<line x1="180" y1="44" x2="192" y2="62" stroke="#fff" stroke-width="2"/>
+<line x1="198" y1="36" x2="210" y2="54" stroke="#fff" stroke-width="2"/>
+<!-- (B) Pliers -->
+<text x="18" y="225" font-size="16">(B)</text>
+<g fill="none" stroke="#111" stroke-width="2">
+<path d="M48,205 L132,213 L130,226 L52,224 Z"/>
+<path d="M48,248 L132,238 L130,226 L52,230 Z"/>
+</g>
+<circle cx="138" cy="226" r="7" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M142,216 C180,200 215,188 252,182" fill="none" stroke="#111" stroke-width="9" stroke-linecap="round"/>
+<path d="M142,238 C180,252 215,262 252,268" fill="none" stroke="#111" stroke-width="9" stroke-linecap="round"/>
+<!-- (C) Adjustable (crescent) wrench, jaw lower-left, handle up-right -->
+<text x="18" y="375" font-size="16">(C)</text>
+<path d="M92,352 A24,24 0 1 0 92,398" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M84,358 L64,344 M84,392 L64,404" stroke="#111" stroke-width="6"/>
+<circle cx="98" cy="378" r="7" fill="none" stroke="#111" stroke-width="3"/>
+<line x1="102" y1="368" x2="248" y2="306" stroke="#111" stroke-width="11" stroke-linecap="round"/>
+<!-- (D) Sledgehammer, vertical, head at bottom -->
+<text x="18" y="480" font-size="16">(D)</text>
+<rect x="143" y="428" width="11" height="88" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="112" y="514" width="74" height="30" rx="5" fill="none" stroke="#111" stroke-width="2"/>
+</svg>

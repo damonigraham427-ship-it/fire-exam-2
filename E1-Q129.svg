@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" font-family="sans-serif" fill="#111">
+<rect x="0" y="0" width="620" height="190" fill="#fff"/>
+<!-- Stem graphic: improper fraction 27/5 to convert -->
+<g font-size="26" text-anchor="middle">
+<text x="50" y="48">27</text>
+<text x="50" y="84">5</text>
+</g>
+<line x1="28" y1="60" x2="72" y2="60" stroke="#111" stroke-width="2"/>
+<!-- Choices -->
+<g font-size="18" text-anchor="middle">
+<text x="56" y="158">4</text>
+<text x="84" y="140">2</text>
+<text x="84" y="168">3</text>
+<text x="196" y="158">5</text>
+<text x="224" y="140">2</text>
+<text x="224" y="168">5</text>
+<text x="336" y="158">6</text>
+<text x="364" y="140">1</text>
+<text x="364" y="168">3</text>
+<text x="476" y="158">5</text>
+<text x="504" y="140">1</text>
+<text x="504" y="168">2</text>
+</g>
+<line x1="72" y1="148" x2="96" y2="148" stroke="#111" stroke-width="1.5"/>
+<line x1="212" y1="148" x2="236" y2="148" stroke="#111" stroke-width="1.5"/>
+<line x1="352" y1="148" x2="376" y2="148" stroke="#111" stroke-width="1.5"/>
+<line x1="492" y1="148" x2="516" y2="148" stroke="#111" stroke-width="1.5"/>
+<text x="76" y="112" font-size="14" text-anchor="middle">(A)</text>
+<text x="216" y="112" font-size="14" text-anchor="middle">(B)</text>
+<text x="356" y="112" font-size="14" text-anchor="middle">(C)</text>
+<text x="496" y="112" font-size="14" text-anchor="middle">(D)</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 120" font-family="sans-serif" fill="#111">
+<rect x="0" y="0" width="780" height="120" fill="#fff"/>
+<g stroke="#111" stroke-width="2" fill="none">
+<!-- Panel 1: apex up -->
+<path d="M25,92 L55,38 L85,92"/>
+<!-- Panel 2: apex left -->
+<path d="M160,38 L118,65 L160,92"/>
+<!-- Panel 3: apex down -->
+<path d="M205,38 L235,92 L265,38"/>
+</g>
+<text x="318" y="72" font-size="22">?</text>
+<line x1="448" y1="15" x2="448" y2="105" stroke="#111" stroke-width="1"/>
+<!-- Choices -->
+<g stroke="#111" stroke-width="2" fill="none">
+<path d="M478,42 L502,88 L526,42"/>
+<path d="M586,42 L556,65 L586,88"/>
+<path d="M624,42 L654,65 L624,88"/>
+<path d="M692,88 L716,42 L740,88"/>
+</g>
+<text x="502" y="30" font-size="14" text-anchor="middle">(A)</text>
+<text x="571" y="30" font-size="14" text-anchor="middle">(B)</text>
+<text x="639" y="30" font-size="14" text-anchor="middle">(C)</text>
+<text x="716" y="30" font-size="14" text-anchor="middle">(D)</text>
+</svg>

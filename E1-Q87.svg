@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 490" font-family="sans-serif" fill="#111">
+<rect x="0" y="0" width="700" height="490" fill="white"/>
+<rect x="60" y="30" width="600" height="390" fill="white" stroke="#111" stroke-width="3"/>
+<!-- north band -->
+<rect x="60" y="30" width="90" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="105.0" y="71.5" font-size="12" text-anchor="middle">Lounge</text>
+<rect x="150" y="30" width="90" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="195.0" y="71.5" font-size="12" text-anchor="middle">Lavatory</text>
+<rect x="265" y="30" width="80" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="305.0" y="71.83333333333333" font-size="13" text-anchor="middle">11</text>
+<rect x="345" y="30" width="80" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="385.0" y="71.83333333333333" font-size="13" text-anchor="middle">10</text>
+<rect x="425" y="30" width="80" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="465.0" y="71.83333333333333" font-size="13" text-anchor="middle">9</text>
+<rect x="505" y="30" width="80" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="545.0" y="71.83333333333333" font-size="13" text-anchor="middle">8</text>
+<rect x="585" y="30" width="75" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="622.5" y="71.83333333333333" font-size="13" text-anchor="middle">7</text>
+<path d="M240 30 H265" stroke="white" stroke-width="7"/>
+<text x="252" y="20" font-size="11" text-anchor="middle">Northern Entrance</text>
+<!-- cafeteria west strip -->
+<rect x="60" y="105" width="110" height="315" fill="white" stroke="#111" stroke-width="2"/><text x="115.0" y="262.5" font-size="13" text-anchor="middle" transform="rotate(-90 115.0 262.5)">Cafeteria</text>
+<!-- Hall 3 -->
+<text x="415" y="128" font-size="12" text-anchor="middle">Hall 3</text>
+<!-- conference room -->
+<rect x="170" y="145" width="110" height="145" fill="white" stroke="#111" stroke-width="2"/><text x="225.0" y="217.5" font-size="12" text-anchor="middle" transform="rotate(-90 225.0 217.5)">Conference Room</text>
+<!-- center block -->
+<rect x="280" y="145" width="80" height="70" fill="white" stroke="#111" stroke-width="2"/><text x="320.0" y="184.33333333333334" font-size="13" text-anchor="middle">12</text>
+<rect x="360" y="145" width="80" height="70" fill="white" stroke="#111" stroke-width="2"/><text x="400.0" y="184.33333333333334" font-size="13" text-anchor="middle">13</text>
+<rect x="440" y="145" width="80" height="70" fill="white" stroke="#111" stroke-width="2"/><text x="480.0" y="184.33333333333334" font-size="13" text-anchor="middle">14</text>
+<rect x="280" y="215" width="80" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="320.0" y="256.8333333333333" font-size="13" text-anchor="middle">17</text>
+<rect x="360" y="215" width="80" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="400.0" y="256.8333333333333" font-size="13" text-anchor="middle">16</text>
+<rect x="440" y="215" width="80" height="75" fill="white" stroke="#111" stroke-width="2"/><text x="480.0" y="256.8333333333333" font-size="13" text-anchor="middle">15</text>
+<!-- Hall 2 + east column -->
+<text x="540" y="245" font-size="12" text-anchor="middle" transform="rotate(-90 540 245)">Hall 2</text>
+<rect x="560" y="145" width="100" height="70" fill="white" stroke="#111" stroke-width="2"/><text x="610.0" y="184.33333333333334" font-size="13" text-anchor="middle">6</text>
+<rect x="560" y="215" width="100" height="50" fill="white" stroke="#111" stroke-width="2"/><text x="610.0" y="244.0" font-size="12" text-anchor="middle">Storage</text>
+<rect x="560" y="265" width="100" height="70" fill="white" stroke="#111" stroke-width="2"/><text x="610.0" y="304.3333333333333" font-size="13" text-anchor="middle">5</text>
+<!-- Hall 1 -->
+<text x="400" y="318" font-size="12" text-anchor="middle">Hall 1</text>
+<!-- south row -->
+<rect x="170" y="335" width="110" height="85" fill="white" stroke="#111" stroke-width="2"/><text x="225.0" y="381.8333333333333" font-size="13" text-anchor="middle">Lobby</text>
+<rect x="280" y="335" width="80" height="85" fill="white" stroke="#111" stroke-width="2"/><text x="320.0" y="381.1666666666667" font-size="11" text-anchor="middle"></text>
+<text x="320" y="372" font-size="11" text-anchor="middle">Vending</text>
+<text x="320" y="387" font-size="11" text-anchor="middle">Machines</text>
+<rect x="360" y="335" width="70" height="85" fill="white" stroke="#111" stroke-width="2"/><text x="395.0" y="381.1666666666667" font-size="11" text-anchor="middle">Office 1</text>
+<rect x="430" y="335" width="70" height="85" fill="white" stroke="#111" stroke-width="2"/><text x="465.0" y="381.8333333333333" font-size="13" text-anchor="middle">2</text>
+<rect x="500" y="335" width="70" height="85" fill="white" stroke="#111" stroke-width="2"/><text x="535.0" y="381.8333333333333" font-size="13" text-anchor="middle">3</text>
+<rect x="570" y="335" width="90" height="85" fill="white" stroke="#111" stroke-width="2"/><text x="615.0" y="381.8333333333333" font-size="13" text-anchor="middle">4</text>
+<!-- doors -->
+<path d="M285 105 H305" stroke="white" stroke-width="6"/><path d="M285 105 V125 M285 125 A 20 20 0 0 0 305 105" stroke="#111" stroke-width="1.3" fill="none"/><path d="M365 105 H385" stroke="white" stroke-width="6"/><path d="M365 105 V125 M365 125 A 20 20 0 0 0 385 105" stroke="#111" stroke-width="1.3" fill="none"/><path d="M445 105 H465" stroke="white" stroke-width="6"/><path d="M445 105 V125 M445 125 A 20 20 0 0 0 465 105" stroke="#111" stroke-width="1.3" fill="none"/><path d="M525 105 H545" stroke="white" stroke-width="6"/><path d="M525 105 V125 M525 125 A 20 20 0 0 0 545 105" stroke="#111" stroke-width="1.3" fill="none"/><path d="M605 105 H625" stroke="white" stroke-width="6"/><path d="M605 105 V125 M605 125 A 20 20 0 0 0 625 105" stroke="#111" stroke-width="1.3" fill="none"/>
+<path d="M100 105 H120" stroke="white" stroke-width="6"/><path d="M100 105 V125 M100 125 A 20 20 0 0 0 120 105" stroke="#111" stroke-width="1.3" fill="none"/><path d="M185 105 H205" stroke="white" stroke-width="6"/><path d="M185 105 V125 M185 125 A 20 20 0 0 0 205 105" stroke="#111" stroke-width="1.3" fill="none"/>
+<path d="M300 145 H320" stroke="white" stroke-width="6"/><path d="M300 145 V165 M300 165 A 20 20 0 0 0 320 145" stroke="#111" stroke-width="1.3" fill="none"/><path d="M380 145 H400" stroke="white" stroke-width="6"/><path d="M380 145 V165 M380 165 A 20 20 0 0 0 400 145" stroke="#111" stroke-width="1.3" fill="none"/><path d="M460 145 H480" stroke="white" stroke-width="6"/><path d="M460 145 V165 M460 165 A 20 20 0 0 0 480 145" stroke="#111" stroke-width="1.3" fill="none"/>
+<path d="M300 290 H320" stroke="white" stroke-width="6"/><path d="M300 290 V270 M300 270 A 20 20 0 0 1 320 290" stroke="#111" stroke-width="1.3" fill="none"/><path d="M380 290 H400" stroke="white" stroke-width="6"/><path d="M380 290 V270 M380 270 A 20 20 0 0 1 400 290" stroke="#111" stroke-width="1.3" fill="none"/><path d="M460 290 H480" stroke="white" stroke-width="6"/><path d="M460 290 V270 M460 270 A 20 20 0 0 1 480 290" stroke="#111" stroke-width="1.3" fill="none"/>
+<path d="M560 165 V185" stroke="white" stroke-width="6"/><path d="M560 165 H540 M540 165 A 20 20 0 0 1 560 185" stroke="#111" stroke-width="1.3" fill="none"/><path d="M560 228 V248" stroke="white" stroke-width="6"/><path d="M560 228 H540 M540 228 A 20 20 0 0 1 560 248" stroke="#111" stroke-width="1.3" fill="none"/><path d="M560 285 V305" stroke="white" stroke-width="6"/><path d="M560 285 H540 M540 285 A 20 20 0 0 1 560 305" stroke="#111" stroke-width="1.3" fill="none"/>
+<path d="M300 335 H320" stroke="white" stroke-width="6"/><path d="M300 335 V355 M300 355 A 20 20 0 0 0 320 335" stroke="#111" stroke-width="1.3" fill="none"/><path d="M455 335 H475" stroke="white" stroke-width="6"/><path d="M455 335 V355 M455 355 A 20 20 0 0 0 475 335" stroke="#111" stroke-width="1.3" fill="none"/><path d="M525 335 H545" stroke="white" stroke-width="6"/><path d="M525 335 V355 M525 355 A 20 20 0 0 0 545 335" stroke="#111" stroke-width="1.3" fill="none"/><path d="M600 335 H620" stroke="white" stroke-width="6"/><path d="M600 335 V355 M600 355 A 20 20 0 0 0 620 335" stroke="#111" stroke-width="1.3" fill="none"/>
+<path d="M280 262 V282" stroke="white" stroke-width="6"/><path d="M280 262 H300 M300 262 A 20 20 0 0 0 280 282" stroke="#111" stroke-width="1.3" fill="none"/>
+<path d="M170 388 V408" stroke="white" stroke-width="6"/><path d="M170 388 H150 M150 388 A 20 20 0 0 1 170 408" stroke="#111" stroke-width="1.3" fill="none"/>
+<path d="M205 420 H230" stroke="white" stroke-width="7"/>
+<path d="M205 420 V398 M205 398 A 22 22 0 0 1 227 420" stroke="#111" stroke-width="1.3" fill="none"/>
+<text x="217" y="438" font-size="11" text-anchor="middle">Front Entrance</text>
+<!-- standpipes -->
+<path d="M540 150 L548 158 L540 166 L532 158 Z" fill="white" stroke="#111" stroke-width="1.5"/><text x="553" y="162" font-size="12">C</text>
+<path d="M540 314 L548 322 L540 330 L532 322 Z" fill="white" stroke="#111" stroke-width="1.5"/><text x="553" y="326" font-size="12">B</text>
+<path d="M292 298 L300 306 L292 314 L284 306 Z" fill="white" stroke="#111" stroke-width="1.5"/><text x="305" y="310" font-size="12">A</text>
+<path d="M180 274 L188 282 L180 290 L172 282 Z" fill="white" stroke="#111" stroke-width="1.5"/><text x="193" y="286" font-size="12">D</text>
+<!-- compass -->
+<g stroke="#111" stroke-width="2"><path d="M622 428 V472 M600 450 H644"/></g>
+<text x="622" y="420" font-size="12" text-anchor="middle">N</text>
+<text x="622" y="488" font-size="12" text-anchor="middle">S</text>
+<text x="652" y="455" font-size="12">E</text>
+<text x="582" y="455" font-size="12">W</text>
+<text x="60" y="455" font-size="12">◆ = Standpipe   ·   arc = Door   ·   thick bar = Opening   ·   thin line = Window</text>
+</svg>

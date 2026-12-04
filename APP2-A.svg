@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 920" font-family="Arial, Helvetica, sans-serif">
+  <title>Snowy crash scene</title>
+  <rect x="0" y="0" width="760" height="920" fill="#ffffff"/>
+
+  <defs>
+    <g id="person" fill="#111">
+      <circle cx="0" cy="-14" r="5.5"/>
+      <path d="M-6,-8 L6,-8 L7,5 L3.5,5 L4.5,20 L1.5,20 L0,8 L-1.5,20 L-4.5,20 L-3.5,5 L-7,5 Z"/>
+    </g>
+    <g id="pine" fill="#111">
+      <path d="M0,-48 L13,-22 L6,-22 L19,0 L9,0 L23,24 L-23,24 L-9,0 L-19,0 L-6,-22 L-13,-22 Z"/>
+      <rect x="-3" y="24" width="6" height="11"/>
+    </g>
+    <g id="flake" stroke="#111" stroke-width="1.6" fill="none">
+      <path d="M-9,0 L9,0 M-4.5,-8 L4.5,8 M4.5,-8 L-4.5,8"/>
+    </g>
+    <!-- top-view car, front pointing south (down), length along y -->
+    <g id="car">
+      <rect x="-27" y="-56" width="54" height="112" rx="13" fill="#fff" stroke="#111" stroke-width="2.2"/>
+      <rect x="-19" y="-14" width="38" height="44" rx="6" fill="none" stroke="#111" stroke-width="1.8"/>
+      <path d="M-19,-14 L-27,-30 M19,-14 L27,-30 M-19,30 L-25,44 M19,30 L25,44" stroke="#111" stroke-width="1.8" fill="none"/>
+      <rect x="-31" y="-40" width="6" height="17" fill="#111"/><rect x="25" y="-40" width="6" height="17" fill="#111"/>
+      <rect x="-31" y="24" width="6" height="17" fill="#111"/><rect x="25" y="24" width="6" height="17" fill="#111"/>
+    </g>
+  </defs>
+
+  <!-- West road (curving in from the northwest) -->
+  <path d="M20,118 C170,170 300,290 432,408 L432,528 C295,430 165,320 12,262 Z" fill="#f0f0f0" stroke="#111" stroke-width="2.5"/>
+  <!-- Main road (north-south) -->
+  <rect x="430" y="30" width="180" height="860" fill="#f0f0f0" stroke="#111" stroke-width="2.5"/>
+  <path d="M520,36 L520,300 M520,640 L520,884" stroke="#111" stroke-width="2" stroke-dasharray="14 10"/>
+
+  <!-- Snow drifts on the east side -->
+  <g stroke="#111" fill="none" stroke-width="2">
+    <path d="M640,300 C690,330 660,370 706,398 C748,424 700,452 736,486"/>
+    <path d="M636,520 C684,548 656,586 700,612 C740,636 700,664 732,694"/>
+  </g>
+
+  <!-- North SUV, stopped facing south -->
+  <use href="#car" transform="translate(520,140)"/>
+  <use href="#person" transform="translate(520,238)"/>
+
+  <!-- No-left-turn signs, east side of the road at the north end -->
+  <path d="M648,268 L648,196" stroke="#111" stroke-width="4"/>
+  <rect x="618" y="140" width="60" height="60" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <circle cx="648" cy="170" r="19" fill="none" stroke="#111" stroke-width="3"/>
+  <path d="M640,160 L640,178 M640,160 L630,160 M640,178 L634,172" stroke="#111" stroke-width="3" fill="none"/>
+  <path d="M634,184 L662,156" stroke="#111" stroke-width="3.5"/>
+  <rect x="612" y="206" width="72" height="46" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <text x="648" y="225" font-size="12.5" fill="#111" text-anchor="middle" font-weight="bold">NO LEFT</text>
+  <text x="648" y="241" font-size="12.5" fill="#111" text-anchor="middle" font-weight="bold">TURN</text>
+
+  <!-- Crash at the intersection: pickup truck into the rear of a sedan -->
+  <g>
+    <rect x="468" y="318" width="92" height="66" rx="8" fill="#fff" stroke="#111" stroke-width="2.2"/>
+    <rect x="468" y="384" width="92" height="56" rx="8" fill="#fff" stroke="#111" stroke-width="2.2"/>
+    <path d="M476,384 L552,384 M482,440 L546,440" stroke="#111" stroke-width="1.8"/>
+    <rect x="462" y="336" width="6" height="17" fill="#111"/><rect x="560" y="336" width="6" height="17" fill="#111"/>
+    <rect x="462" y="404" width="6" height="17" fill="#111"/><rect x="560" y="404" width="6" height="17" fill="#111"/>
+  </g>
+  <g stroke="#111" stroke-width="2">
+    <path d="M486,446 L496,456 M512,444 L520,454 M540,446 L532,456 M500,458 L508,448"/>
+  </g>
+  <use href="#car" transform="translate(514,528) scale(0.98)"/>
+
+  <!-- Wrecked cars on the west road -->
+  <g transform="translate(128,222)">
+    <rect x="-38" y="-20" width="76" height="42" rx="10" fill="#fff" stroke="#111" stroke-width="2.2"/>
+    <circle cx="-22" cy="-24" r="8" fill="#fff" stroke="#111" stroke-width="2.2"/>
+    <circle cx="22" cy="-24" r="8" fill="#fff" stroke="#111" stroke-width="2.2"/>
+    <path d="M-30,22 L30,22" stroke="#111" stroke-width="1.8"/>
+  </g>
+  <use href="#car" transform="translate(238,308) rotate(38) scale(0.92)"/>
+
+  <!-- Sign (back) on the west road's south edge -->
+  <path d="M338,352 L338,318" stroke="#111" stroke-width="3.5"/>
+  <path d="M322,318 L354,318 L346,292 L330,292 Z" fill="#fff" stroke="#111" stroke-width="2"/>
+
+  <!-- Car stopped at the west approach (front view) -->
+  <g>
+    <rect x="330" y="442" width="66" height="52" rx="7" fill="#fff" stroke="#111" stroke-width="2.2"/>
+    <path d="M338,442 L344,424 L382,424 L388,442" fill="none" stroke="#111" stroke-width="2"/>
+    <circle cx="342" cy="478" r="5" fill="none" stroke="#111" stroke-width="1.8"/>
+    <circle cx="384" cy="478" r="5" fill="none" stroke="#111" stroke-width="1.8"/>
+    <path d="M352,462 L374,462" stroke="#111" stroke-width="1.8"/>
+  </g>
+
+  <!-- Stop sign (back) and a person, west side of the intersection -->
+  <path d="M402,548 L402,584" stroke="#111" stroke-width="4"/>
+  <polygon points="402,494 421,503 430,522 421,541 402,550 383,541 374,522 383,503" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <use href="#person" transform="translate(452,548)"/>
+
+  <!-- Oval sign on a post (text not legible in source) -->
+  <path d="M386,626 L386,660" stroke="#111" stroke-width="3.5"/>
+  <rect x="350" y="580" width="72" height="46" rx="10" fill="#fff" stroke="#111" stroke-width="2.2"/>
+  <ellipse cx="386" cy="603" rx="27" ry="15" fill="none" stroke="#111" stroke-width="2"/>
+  <path d="M359,603 L413,603" stroke="#111" stroke-width="2"/>
+
+  <!-- FIRST ST. sign, west edge of the main road south of the intersection -->
+  <rect x="434" y="586" width="30" height="86" fill="#fff" stroke="#111" stroke-width="2.2"/>
+  <text x="449" y="629" font-size="14" fill="#111" text-anchor="middle" font-weight="bold" transform="rotate(-90 449 629)">FIRST ST.</text>
+
+  <!-- ONE WAY sign, west side, arrow pointing north -->
+  <rect x="302" y="636" width="48" height="92" fill="#111"/>
+  <path d="M326,646 L314,668 L322,668 L322,690 L330,690 L330,668 L338,668 Z" fill="#fff"/>
+  <text x="338" y="706" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold" transform="rotate(-90 338 706)">ONE WAY</text>
+
+  <!-- South vehicle (dark SUV/jeep), stopped facing north -->
+  <g>
+    <rect x="466" y="700" width="104" height="122" rx="14" fill="#111"/>
+    <rect x="482" y="726" width="72" height="46" rx="7" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M482,726 L470,748 M554,726 L566,748 M482,772 L472,796 M554,772 L564,796" stroke="#fff" stroke-width="2" fill="none"/>
+    <rect x="459" y="720" width="7" height="18" fill="#111"/><rect x="570" y="720" width="7" height="18" fill="#111"/>
+    <rect x="459" y="784" width="7" height="18" fill="#111"/><rect x="570" y="784" width="7" height="18" fill="#111"/>
+  </g>
+
+  <!-- Trees -->
+  <use href="#pine" transform="translate(112,96) scale(1.5)"/>
+  <use href="#pine" transform="translate(88,448) scale(1.2)"/>
+  <use href="#pine" transform="translate(158,540) scale(1.45)"/>
+  <use href="#pine" transform="translate(84,636) scale(1.05)"/>
+  <use href="#pine" transform="translate(180,690) scale(1.3)"/>
+  <g stroke="#111" stroke-width="2.5" fill="none">
+    <path d="M222,352 L222,300 M222,318 L204,300 M222,318 L240,298 M222,332 L206,318 M222,332 L238,316"/>
+    <path d="M112,762 L112,712 M112,728 L96,712 M112,728 L128,710"/>
+  </g>
+
+  <!-- Snowflakes -->
+  <use href="#flake" transform="translate(258,116) scale(1.2)"/>
+  <use href="#flake" transform="translate(636,84)"/>
+  <use href="#flake" transform="translate(196,468) scale(0.8)"/>
+  <use href="#flake" transform="translate(664,428) scale(1.25)"/>
+  <use href="#flake" transform="translate(292,772) scale(0.9)"/>
+  <use href="#flake" transform="translate(592,646) scale(0.8)"/>
+  <use href="#flake" transform="translate(96,318) scale(0.7)"/>
+  <use href="#flake" transform="translate(706,566) scale(0.9)"/>
+  <use href="#flake" transform="translate(392,180) scale(0.7)"/>
+  <use href="#flake" transform="translate(240,596) scale(1.1)"/>
+
+  <!-- Compass rose -->
+  <g stroke="#111" fill="none" stroke-width="1.8">
+    <circle cx="665" cy="845" r="16"/>
+    <path d="M665,822 L665,868 M642,845 L688,845"/>
+    <path d="M665,822 L661,832 L669,832 Z" fill="#111"/>
+    <path d="M665,868 L661,858 L669,858 Z" fill="#111"/>
+    <path d="M642,845 L652,841 L652,849 Z" fill="#111"/>
+    <path d="M688,845 L678,841 L678,849 Z" fill="#111"/>
+  </g>
+  <g fill="#111" font-size="13" text-anchor="middle">
+    <text x="665" y="816">N</text>
+    <text x="665" y="884">S</text>
+    <text x="628" y="849">W</text>
+    <text x="702" y="849">E</text>
+  </g>
+</svg>

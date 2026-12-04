@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 720" font-family="Arial, Helvetica, sans-serif">
+  <title>Exam 2 city map A (questions 71-75)</title>
+  <rect x="0" y="0" width="920" height="720" fill="#ffffff"/>
+
+  <!-- Compass -->
+  <g stroke="#111" stroke-width="2">
+    <path d="M80,255 L80,345 M35,300 L125,300"/>
+  </g>
+  <g fill="#111" font-size="16" text-anchor="middle">
+    <text x="80" y="240">N</text>
+    <text x="80" y="372">S</text>
+    <text x="20" y="306">W</text>
+    <text x="140" y="306">E</text>
+  </g>
+
+  <!-- Legend -->
+  <g stroke="#111" fill="none" stroke-width="2">
+    <rect x="15" y="420" width="150" height="118"/>
+    <rect x="28" y="436" width="34" height="14"/>
+    <rect x="28" y="464" width="15" height="15"/>
+    <path d="M28,497 L58,497 M58,497 L50,492 M58,497 L50,502 M58,508 L28,508 M28,508 L36,503 M28,508 L36,513"/>
+    <path d="M28,527 L58,527 M58,527 L50,522 M58,527 L50,532"/>
+  </g>
+  <g fill="#111" font-size="14">
+    <text x="70" y="448">Apartments</text>
+    <text x="70" y="477">Houses</text>
+    <text x="70" y="503">2-way</text>
+    <text x="70" y="531">1-way</text>
+  </g>
+
+  <!-- Map border -->
+  <rect x="190" y="50" width="690" height="630" fill="none" stroke="#111" stroke-width="2.5"/>
+
+  <!-- Blocks -->
+  <g fill="#ffffff" stroke="#111" stroke-width="2">
+    <!-- NW block: Hospital + soccer field -->
+    <rect x="190" y="90" width="305" height="150"/>
+    <!-- west column blocks -->
+    <rect x="190" y="275" width="65" height="65"/>
+    <rect x="190" y="375" width="65" height="70"/>
+    <rect x="190" y="480" width="65" height="65"/>
+    <rect x="190" y="580" width="65" height="100"/>
+    <!-- First-Third blocks -->
+    <path d="M290,275 L495,275 L495,308 L463,340 L290,340 Z"/>
+    <path d="M290,375 L463,375 L495,407 L495,445 L290,445 Z"/>
+    <rect x="290" y="480" width="205" height="65"/>
+    <rect x="290" y="580" width="205" height="100"/>
+    <!-- Hardware block (triangle) -->
+    <path d="M550,90 L735,90 L735,180 L550,325 Z"/>
+    <!-- High School block -->
+    <path d="M550,380 L735,235 L735,545 L550,425 Z"/>
+    <!-- block south of E. Oak -->
+    <path d="M550,475 L680,545 L550,545 Z"/>
+    <!-- east strip: top block -->
+    <rect x="790" y="90" width="90" height="75"/>
+    <!-- east strip: Deli / Comics / Nursery -->
+    <rect x="790" y="220" width="90" height="325"/>
+    <!-- SE block -->
+    <rect x="790" y="580" width="90" height="100"/>
+    <!-- south-middle block -->
+    <rect x="550" y="580" width="185" height="100"/>
+  </g>
+
+  <!-- Buildings and houses -->
+  <g fill="#ffffff" stroke="#111" stroke-width="1.8">
+    <rect x="215" y="120" width="200" height="90"/>
+    <!-- soccer field -->
+    <rect x="435" y="125" width="50" height="80"/>
+    <path d="M435,165 L485,165" fill="none"/>
+    <circle cx="460" cy="165" r="8" fill="none"/>
+    <path d="M448,125 L448,138 L472,138 L472,125 M448,205 L448,192 L472,192 L472,205" fill="none"/>
+    <!-- Hardware + apartment -->
+    <rect x="570" y="120" width="110" height="85"/>
+    <rect x="690" y="118" width="40" height="22"/>
+    <!-- High School -->
+    <rect x="615" y="295" width="85" height="170"/>
+    <!-- Deli / Comics / Nursery -->
+    <rect x="800" y="240" width="70" height="60"/>
+    <rect x="800" y="330" width="70" height="65"/>
+    <rect x="800" y="430" width="70" height="60"/>
+    <!-- houses: Willow-Pine block (6) -->
+    <rect x="318" y="490" width="20" height="20"/><rect x="383" y="490" width="20" height="20"/><rect x="448" y="490" width="20" height="20"/>
+    <rect x="318" y="518" width="20" height="20"/><rect x="383" y="518" width="20" height="20"/><rect x="448" y="518" width="20" height="20"/>
+    <!-- houses: south of Pine, First-Third (3) -->
+    <rect x="318" y="590" width="20" height="20"/><rect x="383" y="590" width="20" height="20"/><rect x="448" y="590" width="20" height="20"/>
+    <!-- south-middle block: apartment, 4 houses, vertical apartment -->
+    <rect x="562" y="592" width="52" height="20"/>
+    <rect x="624" y="592" width="16" height="16"/><rect x="648" y="592" width="16" height="16"/><rect x="672" y="592" width="16" height="16"/><rect x="696" y="592" width="16" height="16"/>
+    <rect x="716" y="592" width="14" height="52"/>
+    <!-- SE block: apartment + 2 houses -->
+    <rect x="800" y="590" width="70" height="20"/>
+    <rect x="800" y="620" width="20" height="20"/>
+    <rect x="800" y="648" width="20" height="20"/>
+  </g>
+
+  <!-- Fork island triangles -->
+  <g fill="#ffffff" stroke="#111" stroke-width="1.8">
+    <path d="M548,338 L548,378 L586,358 Z"/>
+    <path d="M552,430 L552,452 L570,441 Z"/>
+  </g>
+
+  <!-- Traffic arrows -->
+  <g stroke="#111" stroke-width="1.8" fill="none">
+    <!-- Stanton 2-way x2 -->
+    <path d="M600,66 L650,66 M650,66 L640,61 M650,66 L640,71 M650,79 L600,79 M600,79 L610,74 M600,79 L610,84"/>
+    <path d="M810,66 L855,66 M855,66 L845,61 M855,66 L845,71 M855,79 L810,79 M810,79 L820,74 M810,79 L820,84"/>
+    <!-- Third upper 2-way -->
+    <path d="M515,140 L515,190 M515,140 L510,150 M515,140 L520,150 M535,190 L535,140 M535,190 L530,180 M535,190 L540,180"/>
+    <!-- Pike 1-way west -->
+    <path d="M420,257 L360,257 M360,257 L370,252 M360,257 L370,262"/>
+    <!-- First 1-way south (Pike-Oak) -->
+    <path d="M272,285 L272,330 M272,330 L267,320 M272,330 L277,320"/>
+    <!-- Oak 2-way -->
+    <path d="M360,350 L420,350 M420,350 L410,345 M420,350 L410,355 M420,363 L360,363 M360,363 L370,358 M360,363 L370,368"/>
+    <!-- W. Oak 1-way southwest x2 -->
+    <path d="M665,232 L625,262 M625,262 L638,260 M625,262 L628,249"/>
+    <path d="M615,275 L575,305 M575,305 L588,303 M575,305 L578,292"/>
+    <!-- unnamed segment east of Main: 1-way west -->
+    <path d="M862,193 L812,193 M812,193 L822,188 M812,193 L822,198"/>
+    <!-- Main middle 2-way -->
+    <path d="M752,400 L752,460 M752,400 L747,410 M752,400 L757,410 M772,460 L772,400 M772,460 L767,450 M772,460 L777,450"/>
+    <!-- Willow 1-way east -->
+    <path d="M350,462 L420,462 M420,462 L410,457 M420,462 L410,467"/>
+    <!-- First 1-way south (Willow-Pine) -->
+    <path d="M272,488 L272,535 M272,535 L267,525 M272,535 L277,525"/>
+    <!-- First 1-way south (below Pine) -->
+    <path d="M272,600 L272,650 M272,650 L267,640 M272,650 L277,640"/>
+    <!-- Pine 1-way east x3 -->
+    <path d="M340,562 L420,562 M420,562 L410,557 M420,562 L410,567"/>
+    <path d="M590,562 L670,562 M670,562 L660,557 M670,562 L660,567"/>
+    <path d="M805,562 L865,562 M865,562 L855,557 M865,562 L855,567"/>
+    <!-- Third lower 2-way -->
+    <path d="M515,600 L515,655 M515,600 L510,610 M515,600 L520,610 M535,655 L535,600 M535,655 L530,645 M535,655 L540,645"/>
+    <!-- E. Oak 1-way southeast x2 -->
+    <path d="M600,455 L640,482 M640,482 L626,480 M640,482 L634,469"/>
+    <path d="M650,490 L690,517 M690,517 L676,515 M690,517 L684,504"/>
+  </g>
+
+  <!-- Street labels -->
+  <g fill="#111" font-size="17">
+    <text x="655" y="76">Stanton</text>
+    <text x="228" y="259">Pike</text>
+    <text x="222" y="464">Willow</text>
+    <text x="228" y="565">Pine</text>
+    <text x="238" y="362">Oak</text>
+  </g>
+  <g fill="#111" font-size="17">
+    <text transform="translate(526,215) rotate(-90)" text-anchor="middle">Third</text>
+    <text transform="translate(526,520) rotate(-90)" text-anchor="middle">Third</text>
+    <text transform="translate(276,430) rotate(-90)" text-anchor="middle">First</text>
+    <text transform="translate(766,345) rotate(-90)" text-anchor="middle">Main</text>
+    <text transform="translate(766,645) rotate(-90)" text-anchor="middle">Main</text>
+    <text transform="translate(635,288) rotate(-38)" text-anchor="middle" font-size="16">W. Oak</text>
+    <text transform="translate(622,492) rotate(33)" text-anchor="middle" font-size="16">E. Oak</text>
+  </g>
+
+  <!-- Building labels -->
+  <g fill="#111" font-size="16" text-anchor="middle">
+    <text x="315" y="163">Hospital</text>
+    <text x="625" y="168">Hardware</text>
+    <text x="835" y="275">Deli</text>
+    <text x="835" y="360">Comics</text>
+    <text x="835" y="465">Nursery</text>
+  </g>
+  <text transform="translate(672,385) rotate(-90)" text-anchor="middle" font-size="16" fill="#111">High School</text>
+
+  <!-- Numbered points -->
+  <g fill="#ffffff" stroke="#111" stroke-width="1.5">
+    <circle cx="207" cy="357" r="12"/>
+    <circle cx="835" cy="382" r="12"/>
+    <circle cx="722" cy="106" r="12"/>
+    <circle cx="848" cy="640" r="12"/>
+    <circle cx="640" cy="382" r="12"/>
+    <circle cx="582" cy="638" r="12"/>
+    <circle cx="315" cy="192" r="12"/>
+  </g>
+  <g fill="#111" font-size="14" text-anchor="middle">
+    <text x="207" y="362">1</text>
+    <text x="835" y="387">2</text>
+    <text x="722" y="111">3</text>
+    <text x="848" y="645">4</text>
+    <text x="640" y="387">5</text>
+    <text x="582" y="643">6</text>
+    <text x="315" y="197">7</text>
+  </g>
+</svg>

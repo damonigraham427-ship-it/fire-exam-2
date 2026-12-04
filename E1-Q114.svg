@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" font-family="sans-serif" fill="#111">
+<rect x="0" y="0" width="620" height="190" fill="#fff"/>
+<!-- Stem: 2/3 ÷ 1/4 = -->
+<g font-size="24" text-anchor="middle">
+<text x="45" y="45">2</text>
+<text x="45" y="79">3</text>
+<text x="130" y="45">1</text>
+<text x="130" y="79">4</text>
+</g>
+<line x1="28" y1="56" x2="62" y2="56" stroke="#111" stroke-width="2"/>
+<line x1="113" y1="56" x2="147" y2="56" stroke="#111" stroke-width="2"/>
+<text x="88" y="66" font-size="24" text-anchor="middle">÷</text>
+<text x="172" y="66" font-size="24">=</text>
+<!-- Choices -->
+<g font-size="18" text-anchor="middle">
+<text x="70" y="140">1</text>
+<text x="70" y="168">6</text>
+<text x="212" y="158">2</text>
+<text x="240" y="140">2</text>
+<text x="240" y="168">3</text>
+<text x="370" y="158">4</text>
+<text x="480" y="158">8</text>
+</g>
+<line x1="57" y1="148" x2="83" y2="148" stroke="#111" stroke-width="1.5"/>
+<line x1="228" y1="148" x2="252" y2="148" stroke="#111" stroke-width="1.5"/>
+<text x="70" y="112" font-size="14" text-anchor="middle">(A)</text>
+<text x="226" y="112" font-size="14" text-anchor="middle">(B)</text>
+<text x="370" y="112" font-size="14" text-anchor="middle">(C)</text>
+<text x="480" y="112" font-size="14" text-anchor="middle">(D)</text>
+</svg>

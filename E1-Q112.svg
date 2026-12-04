@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" font-family="monospace" fill="#111">
+<rect x="0" y="0" width="300" height="120" fill="#fff"/>
+<text x="15" y="52" font-size="28">15 + √49 − 4</text>
+<line x1="118" y1="30" x2="152" y2="30" stroke="#111" stroke-width="1.5"/>
+<line x1="10" y1="64" x2="212" y2="64" stroke="#111" stroke-width="2"/>
+<text x="111" y="98" font-size="28" text-anchor="middle">3</text>
+<text x="228" y="58" font-size="28">=</text>
+</svg>

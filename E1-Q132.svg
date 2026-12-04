@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 500" font-family="sans-serif" fill="#111">
+<rect x="0" y="0" width="470" height="500" fill="#fff"/>
+<!-- (A) Handsaw: tapered blade, teeth on lower edge, closed handle at right -->
+<text x="14" y="70" font-size="16">(A)</text>
+<path d="M48,32 L322,32 L322,58 L48,88 Z" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M48,88 L60,80 L70,87 L82,79 L94,86 L106,78 L118,85 L130,77 L142,84 L154,76 L166,83 L178,75 L190,82 L202,74 L214,81 L226,73 L238,80 L250,72 L262,79 L274,71 L286,78 L298,70 L310,77 L322,58" fill="none" stroke="#111" stroke-width="1.5"/>
+<path d="M330,26 L392,26 L404,44 L396,86 L336,86 L330,58 Z" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M348,42 L384,42 L388,56 L382,72 L352,72 L346,56 Z" fill="none" stroke="#111" stroke-width="2"/>
+<!-- (B) Circular saw -->
+<text x="14" y="195" font-size="16">(B)</text>
+<circle cx="135" cy="200" r="34" fill="none" stroke="#111" stroke-width="2"/>
+<circle cx="135" cy="200" r="5" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M101,200 A34,34 0 0 1 169,200" fill="none" stroke="#111" stroke-width="9"/>
+<rect x="160" y="160" width="72" height="36" rx="8" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M172,160 C182,140 212,140 222,160" fill="none" stroke="#111" stroke-width="6"/>
+<circle cx="108" cy="170" r="6" fill="none" stroke="#111" stroke-width="2"/>
+<line x1="112" y1="176" x2="122" y2="188" stroke="#111" stroke-width="3"/>
+<line x1="70" y1="240" x2="270" y2="240" stroke="#111" stroke-width="5"/>
+<!-- (C) Chainsaw -->
+<text x="14" y="320" font-size="16">(C)</text>
+<rect x="55" y="278" width="98" height="58" rx="10" fill="none" stroke="#111" stroke-width="2"/>
+<circle cx="102" cy="307" r="14" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M70,278 C76,254 128,250 146,270" fill="none" stroke="#111" stroke-width="6"/>
+<path d="M55,296 L32,308 L55,324" fill="none" stroke="#111" stroke-width="5"/>
+<rect x="150" y="294" width="282" height="17" rx="8" fill="none" stroke="#111" stroke-width="2"/>
+<line x1="156" y1="316" x2="426" y2="316" stroke="#111" stroke-width="1.5" stroke-dasharray="5,4"/>
+<!-- (D) Jigsaw -->
+<text x="14" y="445" font-size="16">(D)</text>
+<path d="M92,382 L146,382 L154,398 L154,448 L92,448 Z" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="104" y="396" width="36" height="15" rx="6" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M154,414 L178,414" stroke="#111" stroke-width="6"/>
+<circle cx="192" cy="414" r="12" fill="none" stroke="#111" stroke-width="2"/>
+<line x1="70" y1="456" x2="218" y2="456" stroke="#111" stroke-width="5"/>
+<line x1="124" y1="456" x2="124" y2="482" stroke="#111" stroke-width="3"/>
+</svg>
