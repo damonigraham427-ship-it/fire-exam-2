@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topics</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.tp-exam{margin:36px 0 6px;font-size:1.45em}
+.tp-section{margin:26px 0 10px;font-size:1.15em}
+.tp-count{color:#666;font-weight:400;font-size:.75em}
+.pm-page{position:relative;border:1px solid #ddd;border-radius:10px;padding:14px 16px 16px;margin:14px auto;max-width:720px;background:#fff}
+.pm-page.crossed{opacity:.38}
+.pm-page.crossed .pm-x{opacity:1}
+.pm-x{position:absolute;top:6px;right:8px;width:28px;height:28px;border:1px solid #bbb;border-radius:50%;background:#fff;font-size:18px;line-height:1;cursor:pointer;opacity:.55}
+.pm-qn{font-weight:700;margin:2px 0 10px}
+.pm-dir{font-size:.92em;color:#444}
+.pm-stem{margin:10px 0}
+.pm-fig{margin:12px 0;text-align:center}
+.pm-fig img{max-width:100%;height:auto}
+.pm-choices{list-style:none;padding:0;margin:10px 0}
+.pm-choices li{padding:3px 0}
+.pm-table{border-collapse:collapse;margin:10px 0;width:100%}
+.pm-table th,.pm-table td{border:1px solid #ccc;padding:6px 8px;text-align:left}
+.pm-read{white-space:pre-wrap}
+</style>
+</head>
+<body>
+<main>
+<p><a href="https://damonigraham427-ship-it.github.io/exams/exams.html">&larr; Exams</a></p>
+<h1 id="tp-title">Topics</h1>
+<p class="check-note" id="tp-note">The four practice exams from <i>Firefighter Exam For Dummies</i>, all on one page. Reading Comprehension (Part 1 of Exams 1–2) is not included. No answering here — tap the X on a page to cross it out; tap again to restore. Crossed pages save and sync.</p>
+<div id="tp-all"><p class="check-note">Loading all four practice exams…</p></div>
+</main>
+<script>
+(function(){
+var KEY='pamphletCrossed';
+var LETTERS=['A','B','C','D','E'];
+function getCrossed(){try{var v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}}
+function setCrossed(list){localStorage.setItem(KEY,JSON.stringify(list))}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function pageHTML(p,crossed){
+  var h='';
+  if(p.kind==='reading'){
+    h='<p class="pm-qn">'+esc(p.title)+'</p><div class="pm-read">'+esc(p.text)+'</div>';
+  }else if(p.kind==='illustration'){
+    h='<p class="pm-qn">'+esc(p.title)+'</p>';
+    if(p.svg)h+='<div class="pm-fig"><img src="'+esc(p.svg)+'" alt=""></div>';
+  }else{
+    h='<p class="pm-qn">Question '+p.n+'</p>';
+    if(p.directions)h+='<p class="pm-dir">'+esc(p.directions)+'</p>';
+    if(p.passage)h+='<div class="pm-read pm-dir" style="border-left:3px solid #8884;padding-left:10px">'+esc(p.passage)+'</div>';
+    if(p.stem)h+='<p class="pm-stem">'+esc(p.stem)+'</p>';
+    if(p.table){
+      h+='<table class="pm-table"><tr>';
+      p.table.head.forEach(function(c){h+='<th>'+esc(c)+'</th>'});
+      h+='</tr>';
+      p.table.rows.forEach(function(r){h+='<tr>';r.forEach(function(c){h+='<td>'+esc(c)+'</td>'});h+='</tr>'});
+      h+='</table>';
+    }
+    if(p.svg)h+='<div class="pm-fig"><img src="'+esc(p.svg)+'" alt=""></div>';
+    if(p.choices){h+='<ul class="pm-choices">';p.choices.forEach(function(c,i){h+='<li>('+LETTERS[i]+') '+esc(c)+'</li>'});h+='</ul>'}
+  }
+  return '<div class="pm-page'+(crossed?' crossed':'')+'" data-id="'+esc(p.id)+'"><button type="button" class="pm-x" title="Cross out this page" aria-label="Cross out this page" data-id="'+esc(p.id)+'">\u00d7</button>'+h+'</div>';
+}
+function applyCrossed(){
+  var list=getCrossed();
+  document.querySelectorAll('#tp-all .pm-page').forEach(function(box){
+    box.classList.toggle('crossed',list.indexOf(box.getAttribute('data-id'))>=0);
+  });
+}
+async function load(){
+  var wrap=document.getElementById('tp-all');
+  wrap.innerHTML='';
+  for(var n=1;n<=4;n++){
+    try{
+      var d=await (await fetch('pamphlet-'+n+'.json')).json();
+      var crossed=getCrossed();
+      var count=0,body='';
+      d.sections.forEach(function(s){
+        body+='<h3 class="tp-section">'+esc(s.name)+'</h3>';
+        s.pages.forEach(function(p){count++;body+=pageHTML(p,crossed.indexOf(p.id)>=0)});
+      });
+      wrap.insertAdjacentHTML('beforeend','<h2 class="tp-exam">'+esc(d.title)+' <span class="tp-count">\u00b7 '+count+' pages</span></h2>'+body);
+    }catch(e){
+      wrap.insertAdjacentHTML('beforeend','<h2 class="tp-exam">Practice Exam '+n+'</h2><p class="check-note">Could not load pamphlet-'+n+'.json.</p>');
+    }
+  }
+  applyCrossed();
+}
+document.getElementById('tp-all').addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('.pm-x'):null;
+  if(!b)return;
+  var id=b.getAttribute('data-id');
+  var list=getCrossed();
+  var i=list.indexOf(id);
+  if(i>=0)list.splice(i,1);else list.push(id);
+  setCrossed(list);
+  var box=b.closest('.pm-page');
+  if(box)box.classList.toggle('crossed',i<0);
+});
+window.addEventListener('storage',function(e){if(e.key===KEY)applyCrossed()});
+load();
+setTimeout(applyCrossed,2000);
+})();
+</script>
+<script src="sync.js?v=1"></script>
+</body>
+</html>
