@@ -128,7 +128,8 @@ function renderTabs(list){
       panel.setAttribute('role','tabpanel');
       panel.setAttribute('aria-labelledby','tp-tab-'+index);
       panel.hidden=index!==0;
-      var h='<h2 class="tp-exam">'+esc(d.title)+' \u2014 '+esc(s.name)+' <span class="tp-count">\u00b7 '+s.pages.length+' pages</span></h2>';
+      var heading=s.name.indexOf(d.title)===0?esc(s.name):esc(d.title)+' \u2014 '+esc(s.name);
+      var h='<h2 class="tp-exam">'+heading+' <span class="tp-count">\u00b7 '+s.pages.length+' pages</span></h2>';
       s.pages.forEach(function(p){h+=pageHTML(p,crossed.indexOf(p.id)>-1)});
       panel.innerHTML=h;
       panelsEl.appendChild(panel);
