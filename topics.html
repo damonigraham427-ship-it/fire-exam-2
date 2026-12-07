@@ -9,6 +9,12 @@
 .tp-exam{margin:36px 0 6px;font-size:1.45em}
 .tp-section{margin:26px 0 10px;font-size:1.15em}
 .tp-count{color:#666;font-weight:400;font-size:.75em}
+.tp-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.tp-tab{font:inherit;font-size:.92em;text-align:left;padding:8px 12px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#0f172a;cursor:pointer}
+.tp-tab:hover{border-color:#0f172a}
+.tp-tab[aria-selected="true"]{background:#0f172a;color:#fff;border-color:#0f172a}
+.tp-tab:focus-visible{outline:2px solid #0f172a;outline-offset:2px}
+.tp-panel[hidden]{display:none}
 .pm-page{position:relative;border:1px solid #ddd;border-radius:10px;padding:14px 16px 16px;margin:14px auto;max-width:720px;background:#fff}
 .pm-page.crossed{opacity:.38}
 .pm-page.crossed .pm-x{opacity:1}
@@ -30,6 +36,7 @@
 <p><a href="https://damonigraham427-ship-it.github.io/exams/exams.html">&larr; Exams</a></p>
 <h1 id="tp-title">Topics</h1>
 <p class="check-note" id="tp-note">The four practice exams from <i>Firefighter Exam For Dummies</i>, all on one page. Reading Comprehension (Part 1 of Exams 1–2) is not included. No answering here — tap the X on a page to cross it out; tap again to restore. Crossed pages save and sync.</p>
+<div class="tp-tabs" id="tp-tabs" role="tablist" aria-label="Practice exam sections"></div>
 <div id="tp-all"><p class="check-note">Loading all four practice exams…</p></div>
 </main>
 <script>
@@ -65,42 +72,83 @@ function pageHTML(p,crossed){
 }
 function applyCrossed(){
   var list=getCrossed();
-  document.querySelectorAll('#tp-all .pm-page').forEach(function(box){
-    box.classList.toggle('crossed',list.indexOf(box.getAttribute('data-id'))>=0);
+  document.querySelectorAll('#tp-all .pm-page').forEach(function(el){
+    el.classList.toggle('crossed',list.indexOf(el.getAttribute('data-id'))>-1);
+  });
+}
+document.getElementById('tp-all').addEventListener('click',function(e){
+  var b=e.target.closest('.pm-x');if(!b)return;
+  var id=b.getAttribute('data-id');var list=getCrossed();var i=list.indexOf(id);
+  if(i>-1)list.splice(i,1);else list.push(id);
+  setCrossed(list);applyCrossed();
+});
+var tabsEl=document.getElementById('tp-tabs');
+var panels=[];
+function showTab(index){
+  panels.forEach(function(panel,i){
+    var selected=i===index;
+    panel.tab.setAttribute('aria-selected',selected?'true':'false');
+    panel.tab.tabIndex=selected?0:-1;
+    panel.el.hidden=!selected;
   });
 }
 async function load(){
-  var wrap=document.getElementById('tp-all');
-  wrap.innerHTML='';
-  for(var n=1;n<=4;n++){
-    try{
-      var d=await (await fetch('pamphlet-'+n+'.json')).json();
-      var crossed=getCrossed();
-      var count=0,body='';
-      d.sections.forEach(function(s){
-        body+='<h3 class="tp-section">'+esc(s.name)+'</h3>';
-        s.pages.forEach(function(p){count++;body+=pageHTML(p,crossed.indexOf(p.id)>=0)});
-      });
-      wrap.insertAdjacentHTML('beforeend','<h2 class="tp-exam">'+esc(d.title)+' <span class="tp-count">\u00b7 '+count+' pages</span></h2>'+body);
-    }catch(e){
-      wrap.insertAdjacentHTML('beforeend','<h2 class="tp-exam">Practice Exam '+n+'</h2><p class="check-note">Could not load pamphlet-'+n+'.json.</p>');
-    }
+  var files=['pamphlet-1.json','pamphlet-2.json','pamphlet-3.json','pamphlet-4.json'];
+  var all=[];
+  for(var i=0;i<files.length;i++){
+    var r=await fetch(files[i]);var d=await r.json();all.push(d);
   }
+  renderTabs(all);
+}
+function renderTabs(list){
+  var crossed=getCrossed();
+  tabsEl.innerHTML='';
+  var panelsEl=document.getElementById('tp-all');
+  panelsEl.innerHTML='';
+  panels=[];
+  list.forEach(function(d,examIndex){
+    var examNo=d.exam||(examIndex+1);
+    d.sections.forEach(function(s){
+      var index=panels.length;
+      var label='Exam '+examNo+' \u00b7 '+s.name;
+      var tab=document.createElement('button');
+      tab.type='button';
+      tab.className='tp-tab';
+      tab.id='tp-tab-'+index;
+      tab.setAttribute('role','tab');
+      tab.setAttribute('aria-selected',index===0?'true':'false');
+      tab.setAttribute('aria-controls','tp-panel-'+index);
+      tab.tabIndex=index===0?0:-1;
+      tab.textContent=label;
+      tab.addEventListener('click',function(){showTab(index)});
+      tabsEl.appendChild(tab);
+      var panel=document.createElement('section');
+      panel.className='tp-panel';
+      panel.id='tp-panel-'+index;
+      panel.setAttribute('role','tabpanel');
+      panel.setAttribute('aria-labelledby','tp-tab-'+index);
+      panel.hidden=index!==0;
+      var h='<h2 class="tp-exam">'+esc(d.title)+' \u2014 '+esc(s.name)+' <span class="tp-count">\u00b7 '+s.pages.length+' pages</span></h2>';
+      s.pages.forEach(function(p){h+=pageHTML(p,crossed.indexOf(p.id)>-1)});
+      panel.innerHTML=h;
+      panelsEl.appendChild(panel);
+      panels.push({tab:tab,el:panel});
+    });
+  });
   applyCrossed();
 }
-document.getElementById('tp-all').addEventListener('click',function(e){
-  var b=e.target.closest?e.target.closest('.pm-x'):null;
-  if(!b)return;
-  var id=b.getAttribute('data-id');
-  var list=getCrossed();
-  var i=list.indexOf(id);
-  if(i>=0)list.splice(i,1);else list.push(id);
-  setCrossed(list);
-  var box=b.closest('.pm-page');
-  if(box)box.classList.toggle('crossed',i<0);
+tabsEl.addEventListener('keydown',function(e){
+  if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
+  var current=-1;
+  panels.forEach(function(panel,i){if(panel.tab.getAttribute('aria-selected')==='true')current=i});
+  if(current<0)return;
+  var next=e.key==='ArrowRight'?(current+1)%panels.length:(current-1+panels.length)%panels.length;
+  e.preventDefault();
+  showTab(next);
+  panels[next].tab.focus();
 });
-window.addEventListener('storage',function(e){if(e.key===KEY)applyCrossed()});
 load();
+window.addEventListener('storage',function(e){if(e.key===KEY)applyCrossed()});
 setTimeout(applyCrossed,2000);
 })();
 </script>
